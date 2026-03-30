@@ -2,6 +2,22 @@
 
 MEB ortaokul İngilizce çizgisiyle uyumlu, statik **Simply Learn English** sitesi: 6–7–8 üniteleri, LGS bölümü, oyunlar ve konuşma pratiği. Üyelik yok; çıktı tamamen statik (`dist/`), **Cloudflare Pages** ile uyumludur.
 
+## GitHub’a yükleme (bu makinede)
+
+SSH ile hesap doğrulandıysa (`git@github.com`), depo oluşturup push için:
+
+1. [Classic PAT](https://github.com/settings/tokens) oluşturun: **repo** yetkisi.
+2. Proje kökünde:
+
+   ```bash
+   export GITHUB_TOKEN=ghp_xxxxxxxx
+   bash scripts/github-create-and-push.sh
+   ```
+
+   Script `LapushBaby/godgive.us` reposunu yoksa oluşturur ve `main` dalını push eder.
+
+Uzak depo: `git@github.com:LapushBaby/godgive.us.git`
+
 ## Geliştirme
 
 ```bash
