@@ -1,0 +1,38 @@
+---
+import GamesLayout from '../../layouts/GamesLayout.astro';
+import GamesHero from '../../components/games/GamesHero.astro';
+import VocabMatch from '../../components/react/VocabMatch.tsx';
+import { getAllVocabPairs, getUnitVocabPairMap } from '../../lib/content';
+
+const pairs = getAllVocabPairs();
+const pairMap = getUnitVocabPairMap();
+---
+
+<GamesLayout title="Kelime köprüsü" description="İngilizce — Türkçe eşleştirme oyunu.">
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-teal-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href="/oyunlar" class="text-teal-700 hover:underline">Oyunlar</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Kelime eşleştirme</span>
+  </nav>
+
+  <GamesHero
+    compact
+    eyebrow="Hafıza & dikkat"
+    title="Kelime köprüsü"
+    subtitle="Soldan İngilizce kelimeye, sağdan Türkçe anlamına dokun. Her doğru eşleşme yıldız kazandırır — çubuğu doldur!"
+  />
+
+  <p
+    class="mt-6 max-w-2xl rounded-2xl border border-teal-200/80 bg-teal-50/90 px-4 py-3 text-sm leading-relaxed text-teal-950"
+  >
+    <strong>Ünite filtresi:</strong>
+    <code class="mx-1 rounded bg-white/80 px-1.5 py-0.5 font-mono text-xs">?sinif=7&amp;unite=television</code>
+    ile sadece o ünite çiftleri gelir; parametre yoksa tüm havuz karışık kullanılır.
+  </p>
+
+  <div class="mt-10 max-w-4xl">
+    <VocabMatch client:load pairs={pairs} pairMap={pairMap} />
+  </div>
+</GamesLayout>

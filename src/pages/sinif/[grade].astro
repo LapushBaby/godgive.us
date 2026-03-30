@@ -1,0 +1,101 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getAllGradePaths, getGrade } from '../../lib/content';
+
+export function getStaticPaths() {
+  return getAllGradePaths();
+}
+
+const { grade } = Astro.params;
+const data = getGrade(grade!);
+if (!data) throw new Error('Invalid grade');
+---
+
+<Layout title={data.title} description={data.description}>
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-indigo-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">{data.title}</span>
+  </nav>
+
+  <header class="mb-10 rounded-3xl border-2 border-white/90 bg-gradient-to-br from-indigo-50 via-white to-teal-50 p-6 shadow-xl md:p-10">
+    <p class="text-xs font-bold uppercase tracking-widest text-indigo-600">Sınıf merkezi</p>
+    <h1 class="mt-2 font-display text-4xl font-black text-slate-900 md:text-5xl">{data.title}</h1>
+    <p class="mt-4 max-w-2xl text-lg text-slate-700">{data.description}</p>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a
+        href="/sinavlar"
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-indigo-300 bg-indigo-50 px-6 py-3 text-base font-bold text-indigo-950 touch-manipulation hover:bg-indigo-100"
+        >Tüm sınavlar menüsü</a
+      >
+      <a
+        href={`/sinif/${grade}/tekrar-testi`}
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-slate-900 px-6 py-3 text-base font-bold text-white shadow-lg touch-manipulation hover:bg-slate-800"
+        >Karışık tekrar testi</a
+      >
+      <a
+        href={`/sinif/${grade}/deneme`}
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-violet-400 bg-violet-50 px-6 py-3 text-base font-bold text-violet-950 touch-manipulation hover:bg-violet-100"
+        >10 dk deneme sınavı</a
+      >
+      <a
+        href={`/sinif/${grade}/takim-yarisi`}
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-amber-400 bg-amber-50 px-6 py-3 text-base font-bold text-amber-950 touch-manipulation hover:bg-amber-100"
+        >İki takım yarışı</a
+      >
+      <a
+        href={`/oyunlar/adam-asmaca/${grade}`}
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-sky-300 bg-sky-50 px-6 py-3 text-base font-bold text-sky-900 touch-manipulation hover:bg-sky-100"
+        >Oyunlar (bu sınıf kelimeleri)</a
+      >
+      <a
+        href="/lgs"
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-violet-200 bg-violet-50 px-6 py-3 text-base font-bold text-violet-900 touch-manipulation"
+        >LGS Merkezi</a
+      >
+      <a
+        href="/konusma"
+        class="inline-flex min-h-[52px] items-center justify-center rounded-2xl border-2 border-teal-200 bg-teal-50 px-6 py-3 text-base font-bold text-teal-900 touch-manipulation"
+        >Konuşma pratiği</a
+      >
+    </div>
+  </header>
+
+  <h2 class="mb-5 font-display text-2xl font-bold text-slate-900">Üniteler</h2>
+  <p class="mb-6 text-slate-600">Her ünite için konu anlatımı, kelimeler, dinleme, oyunlar, roleplay, format soruları ve testler sekmelerinde toplanır.</p>
+
+  <div class="grid gap-5 md:grid-cols-2">
+    {
+      data.units.map((u) => (
+        <a
+          href={`/sinif/${grade}/${u.slug}`}
+          class:list={[
+            'group flex min-h-[100px] flex-col justify-center rounded-2xl border-4 p-6 transition hover:-translate-y-1 hover:shadow-xl touch-manipulation',
+            u.stub
+              ? 'border-dashed border-amber-300 bg-amber-50/80'
+              : 'border-white bg-white/95 shadow-lg',
+          ]}
+        >
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-indigo-800">{u.title}</h3>
+            {u.stub && (
+              <span class="shrink-0 rounded-full bg-amber-200 px-3 py-1 text-xs font-bold text-amber-950">Yakında</span>
+            )}
+          </div>
+          <p class="mt-1 text-sm font-medium text-slate-500">{u.titleTr}</p>
+          {u.mebTheme && (
+            <p class="mt-2 text-xs font-semibold leading-snug text-teal-800">
+              MEB Tema {u.mebTheme}
+              {u.mebThemeTitle ? `: ${u.mebThemeTitle}` : ''}
+            </p>
+          )}
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">{u.summary}</p>
+          {!u.stub && u.grammarTopics && (
+            <p class="mt-3 text-xs font-semibold text-indigo-700">{u.grammarTopics.slice(0, 2).join(' · ')}</p>
+          )}
+        </a>
+      ))
+    }
+  </div>
+</Layout>

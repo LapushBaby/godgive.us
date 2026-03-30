@@ -1,0 +1,3060 @@
+{
+  "6": [
+    {
+      "question": "She _______ breakfast at seven.",
+      "options": [
+        "eats",
+        "eat",
+        "eating",
+        "is eat"
+      ],
+      "correct": 0,
+      "explanationTr": "Present Simple üçüncü tekil.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "They _______ football after school.",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "is play"
+      ],
+      "correct": 0,
+      "explanationTr": "Çoğul özne + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ not like carrots.",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "does not like.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It _______ raining now.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "It is raining.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We _______ watching a film.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "We are watching.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ from Turkey.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "I am.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ very kind.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "You are.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The children _______ tired.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "Çoğul → are.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "There _______ a problem.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "have"
+      ],
+      "correct": 0,
+      "explanationTr": "There is.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "There _______ two doors.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "have"
+      ],
+      "correct": 1,
+      "explanationTr": "There are.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ there any milk?",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "correct": 0,
+      "explanationTr": "Is there + sayılamayan.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "How _______ students are there?",
+      "options": [
+        "many",
+        "much",
+        "long",
+        "often"
+      ],
+      "correct": 0,
+      "explanationTr": "How many + sayılabilen.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "How _______ water do you need?",
+      "options": [
+        "many",
+        "much",
+        "long",
+        "often"
+      ],
+      "correct": 1,
+      "explanationTr": "How much.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I have _______ friends.",
+      "options": [
+        "much",
+        "many",
+        "a little",
+        "a few"
+      ],
+      "correct": 3,
+      "explanationTr": "sayılabilen → a few.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I need _______ advice.",
+      "options": [
+        "a few",
+        "a little",
+        "many",
+        "much"
+      ],
+      "correct": 1,
+      "explanationTr": "advice sayılamaz → a little.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "This bag is _______ than that one.",
+      "options": [
+        "heavy",
+        "heavier",
+        "heaviest",
+        "more heavy"
+      ],
+      "correct": 1,
+      "explanationTr": "karşılaştırma -er.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is the _______ student.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correct": 2,
+      "explanationTr": "the tallest.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He runs _______ than me.",
+      "options": [
+        "fast",
+        "faster",
+        "fastest",
+        "more fast"
+      ],
+      "correct": 1,
+      "explanationTr": "faster than.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ to school yesterday.",
+      "options": [
+        "walk",
+        "walked",
+        "walking",
+        "have walked"
+      ],
+      "correct": 1,
+      "explanationTr": "Past Simple.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ her leg last week.",
+      "options": [
+        "hurt",
+        "hurts",
+        "hurting",
+        "is hurting"
+      ],
+      "correct": 0,
+      "explanationTr": "hurt/hurt.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We _______ a great time.",
+      "options": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "correct": 1,
+      "explanationTr": "had a great time.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Did you _______ your homework?",
+      "options": [
+        "finish",
+        "finished",
+        "finishing",
+        "finishes"
+      ],
+      "correct": 0,
+      "explanationTr": "Did + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you see the email?",
+      "options": [
+        "Did",
+        "Do",
+        "Have",
+        "Are"
+      ],
+      "correct": 0,
+      "explanationTr": "Did you see.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ not go to the party.",
+      "options": [
+        "do",
+        "did",
+        "does",
+        "have"
+      ],
+      "correct": 1,
+      "explanationTr": "did not.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "They were _______ when I arrived.",
+      "options": [
+        "happy",
+        "happily",
+        "happiness",
+        "more happy"
+      ],
+      "correct": 0,
+      "explanationTr": "were + sıfat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "While I _______, the phone rang.",
+      "options": [
+        "cook",
+        "cooked",
+        "was cooking",
+        "am cooking"
+      ],
+      "correct": 2,
+      "explanationTr": "Past Continuous.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I have _______ this book before.",
+      "options": [
+        "read",
+        "reads",
+        "reading",
+        "have read"
+      ],
+      "correct": 3,
+      "explanationTr": "Present Perfect.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She has _______ lived here.",
+      "options": [
+        "never",
+        "ever",
+        "yet",
+        "already"
+      ],
+      "correct": 0,
+      "explanationTr": "never.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Have you _______ breakfast?",
+      "options": [
+        "eat",
+        "ate",
+        "eaten",
+        "eating"
+      ],
+      "correct": 2,
+      "explanationTr": "Have you eaten.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ English for two years.",
+      "options": [
+        "study",
+        "studied",
+        "have studied",
+        "am studying"
+      ],
+      "correct": 2,
+      "explanationTr": "for two years.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "By next week, I _______ the project.",
+      "options": [
+        "finish",
+        "will finish",
+        "finished",
+        "finishes"
+      ],
+      "correct": 1,
+      "explanationTr": "Future.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "If it rains, we _______ inside.",
+      "options": [
+        "stay",
+        "stayed",
+        "will stay",
+        "staying"
+      ],
+      "correct": 2,
+      "explanationTr": "1st conditional.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ wear a helmet.",
+      "options": [
+        "must",
+        "must not",
+        "can",
+        "may"
+      ],
+      "correct": 0,
+      "explanationTr": "must = zorunlu.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ eat in the lab.",
+      "options": [
+        "must",
+        "must not",
+        "should",
+        "can"
+      ],
+      "correct": 1,
+      "explanationTr": "yasak → must not.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ I borrow your pen?",
+      "options": [
+        "May",
+        "Must",
+        "Should",
+        "Have"
+      ],
+      "correct": 0,
+      "explanationTr": "May I borrow.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Birds _______ fly.",
+      "options": [
+        "can",
+        "must",
+        "should",
+        "have"
+      ],
+      "correct": 0,
+      "explanationTr": "ability.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Could you _______ me the salt?",
+      "options": [
+        "pass",
+        "passing",
+        "to pass",
+        "passed"
+      ],
+      "correct": 0,
+      "explanationTr": "Could you + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Would you like _______ tea?",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "much"
+      ],
+      "correct": 0,
+      "explanationTr": "teklif → some.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Let's _______ to the park.",
+      "options": [
+        "go",
+        "going",
+        "to go",
+        "went"
+      ],
+      "correct": 0,
+      "explanationTr": "Let's + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Why _______ you late?",
+      "options": [
+        "are",
+        "is",
+        "do",
+        "does"
+      ],
+      "correct": 0,
+      "explanationTr": "Why are you.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ bag is this?",
+      "options": [
+        "Who",
+        "Whose",
+        "Whom",
+        "Which"
+      ],
+      "correct": 1,
+      "explanationTr": "Whose bag.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ do you usually get up?",
+      "options": [
+        "What time",
+        "How long",
+        "How often",
+        "How much"
+      ],
+      "correct": 0,
+      "explanationTr": "What time.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The cat is _______ the table.",
+      "options": [
+        "under",
+        "on",
+        "at",
+        "to"
+      ],
+      "correct": 0,
+      "explanationTr": "under the table.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The picture is _______ the wall.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 1,
+      "explanationTr": "on the wall.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We travel _______ train.",
+      "options": [
+        "by",
+        "on",
+        "in",
+        "with"
+      ],
+      "correct": 0,
+      "explanationTr": "by train.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "See you _______ the morning.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 0,
+      "explanationTr": "in the morning.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ Monday, I have maths.",
+      "options": [
+        "In",
+        "On",
+        "At",
+        "By"
+      ],
+      "correct": 1,
+      "explanationTr": "On Monday.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I was born _______ 2011.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 0,
+      "explanationTr": "in + yıl.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Choose the correct spelling.",
+      "options": [
+        "beautiful",
+        "beautifull",
+        "beutiful",
+        "beautyful"
+      ],
+      "correct": 0,
+      "explanationTr": "beautiful.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Which is a month?",
+      "options": [
+        "Monday",
+        "March",
+        "Morning",
+        "Minute"
+      ],
+      "correct": 1,
+      "explanationTr": "March.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Which is a job?",
+      "options": [
+        "kitchen",
+        "teacher",
+        "breakfast",
+        "window"
+      ],
+      "correct": 1,
+      "explanationTr": "teacher.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "'Cheap' means not _______.",
+      "options": [
+        "big",
+        "expensive",
+        "small",
+        "heavy"
+      ],
+      "correct": 1,
+      "explanationTr": "cheap ↔ expensive.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "'Start' is similar to _______.",
+      "options": [
+        "finish",
+        "begin",
+        "stop",
+        "close"
+      ],
+      "correct": 1,
+      "explanationTr": "start ≈ begin.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The weather is _______ today.",
+      "options": [
+        "nice",
+        "nicely",
+        "badly",
+        "worse"
+      ],
+      "correct": 0,
+      "explanationTr": "is + sıfat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "My shoes are _______ the bed.",
+      "options": [
+        "under",
+        "on",
+        "in",
+        "at"
+      ],
+      "correct": 0,
+      "explanationTr": "under the bed.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Turn _______ at the corner.",
+      "options": [
+        "left",
+        "the left",
+        "to left",
+        "on left"
+      ],
+      "correct": 0,
+      "explanationTr": "Turn left.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Excuse _______, where is the bank?",
+      "options": [
+        "me",
+        "I",
+        "my",
+        "mine"
+      ],
+      "correct": 0,
+      "explanationTr": "Excuse me.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ me to call you later.",
+      "options": [
+        "Remember",
+        "Remind",
+        "Say",
+        "Tell"
+      ],
+      "correct": 1,
+      "explanationTr": "Remind me to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Don't forget _______ your ticket.",
+      "options": [
+        "bring",
+        "to bring",
+        "bringing",
+        "brought"
+      ],
+      "correct": 1,
+      "explanationTr": "forget to + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I enjoy _______ to music.",
+      "options": [
+        "listen",
+        "listening",
+        "to listen",
+        "listens"
+      ],
+      "correct": 1,
+      "explanationTr": "enjoy + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is good _______ maths.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correct": 1,
+      "explanationTr": "good at.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We're proud _______ our school.",
+      "options": [
+        "of",
+        "for",
+        "with",
+        "about"
+      ],
+      "correct": 0,
+      "explanationTr": "proud of.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It's _______ to help people.",
+      "options": [
+        "kind",
+        "kindly",
+        "kindness",
+        "kinder"
+      ],
+      "correct": 0,
+      "explanationTr": "It's + sıfat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "There isn't _______ sugar.",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "much"
+      ],
+      "correct": 1,
+      "explanationTr": "isn't any.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'd like _______ apple juice.",
+      "options": [
+        "an",
+        "a",
+        "some",
+        "any"
+      ],
+      "correct": 2,
+      "explanationTr": "some juice.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "How _______ does the lesson last?",
+      "options": [
+        "long",
+        "much",
+        "many",
+        "often"
+      ],
+      "correct": 0,
+      "explanationTr": "How long.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ students are in your class?",
+      "options": [
+        "How many",
+        "How much",
+        "How long",
+        "How often"
+      ],
+      "correct": 0,
+      "explanationTr": "How many.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He speaks English _______.",
+      "options": [
+        "good",
+        "well",
+        "better",
+        "best"
+      ],
+      "correct": 1,
+      "explanationTr": "speak well (zarf).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She runs very _______.",
+      "options": [
+        "quick",
+        "quickly",
+        "quickness",
+        "quicker"
+      ],
+      "correct": 1,
+      "explanationTr": "runs quickly.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The exam was _______ difficult.",
+      "options": [
+        "very",
+        "too",
+        "enough",
+        "such"
+      ],
+      "correct": 0,
+      "explanationTr": "very + sıfat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'm _______ tired to walk.",
+      "options": [
+        "so",
+        "too",
+        "very",
+        "enough"
+      ],
+      "correct": 1,
+      "explanationTr": "too tired to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She has _______ hair than her sister.",
+      "options": [
+        "long",
+        "longer",
+        "longest",
+        "more long"
+      ],
+      "correct": 1,
+      "explanationTr": "longer than.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "This is the _______ day of my life.",
+      "options": [
+        "happy",
+        "happier",
+        "happiest",
+        "most happy"
+      ],
+      "correct": 2,
+      "explanationTr": "the happiest.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you help me carry this?",
+      "options": [
+        "Can",
+        "Must",
+        "Should",
+        "Have"
+      ],
+      "correct": 0,
+      "explanationTr": "Can you help.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ be joking!",
+      "options": [
+        "must",
+        "can't",
+        "should",
+        "may"
+      ],
+      "correct": 1,
+      "explanationTr": "can't believe (tahmin).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you like to join us?",
+      "options": [
+        "Would",
+        "Do",
+        "Are",
+        "Will"
+      ],
+      "correct": 0,
+      "explanationTr": "Would you like.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ playing football now.",
+      "options": [
+        "like",
+        "likes",
+        "am liking",
+        "liked"
+      ],
+      "correct": 0,
+      "explanationTr": "like + -ing (genel).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ does your father do?",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "How"
+      ],
+      "correct": 0,
+      "explanationTr": "What do you do? iş.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "My birthday is _______ May.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 0,
+      "explanationTr": "in May.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We meet _______ Fridays.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 1,
+      "explanationTr": "on Fridays.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The bus leaves _______ five past eight.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "correct": 0,
+      "explanationTr": "at + saat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'm _______ in science.",
+      "options": [
+        "interesting",
+        "interested",
+        "interest",
+        "interests"
+      ],
+      "correct": 1,
+      "explanationTr": "interested in.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is afraid _______ dogs.",
+      "options": [
+        "of",
+        "from",
+        "for",
+        "about"
+      ],
+      "correct": 0,
+      "explanationTr": "afraid of.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Let's _______ a pizza.",
+      "options": [
+        "order",
+        "ordering",
+        "to order",
+        "ordered"
+      ],
+      "correct": 0,
+      "explanationTr": "Let's + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ about going to the cinema?",
+      "options": [
+        "How",
+        "What",
+        "When",
+        "Why"
+      ],
+      "correct": 0,
+      "explanationTr": "How about…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ up at six every day.",
+      "options": [
+        "get",
+        "gets",
+        "getting",
+        "got"
+      ],
+      "correct": 0,
+      "explanationTr": "Present Simple.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ his teeth every morning.",
+      "options": [
+        "brush",
+        "brushes",
+        "brushing",
+        "brushed"
+      ],
+      "correct": 1,
+      "explanationTr": "He + brushes.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "They _______ live here anymore.",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "correct": 0,
+      "explanationTr": "don't live anymore.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you know the answer?",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "correct": 0,
+      "explanationTr": "Do you know.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The children _______ playing outside.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "children are.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Each student _______ a notebook.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "haves"
+      ],
+      "correct": 1,
+      "explanationTr": "Each + tekil fiil.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Every day _______ a new chance.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "were"
+      ],
+      "correct": 0,
+      "explanationTr": "Every day is.",
+      "tags": [
+        "weekly_extra"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "question": "She _______ in London since 2020.",
+      "options": [
+        "lives",
+        "lived",
+        "has lived",
+        "is living"
+      ],
+      "correct": 2,
+      "explanationTr": "since → Present Perfect.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ my phone. I can't find it.",
+      "options": [
+        "lose",
+        "lost",
+        "have lost",
+        "am losing"
+      ],
+      "correct": 2,
+      "explanationTr": "have lost.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you ever _______ to Rome?",
+      "options": [
+        "Have / been",
+        "Did / go",
+        "Are / going",
+        "Do / go"
+      ],
+      "correct": 0,
+      "explanationTr": "Have you been.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "By the time we arrived, the film _______.",
+      "options": [
+        "starts",
+        "started",
+        "had started",
+        "was starting"
+      ],
+      "correct": 2,
+      "explanationTr": "Past Perfect.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "While she _______ dinner, the lights went out.",
+      "options": [
+        "cooked",
+        "was cooking",
+        "cooks",
+        "is cooking"
+      ],
+      "correct": 1,
+      "explanationTr": "While + Past Cont.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The bridge _______ in 1999.",
+      "options": [
+        "built",
+        "was built",
+        "is built",
+        "builds"
+      ],
+      "correct": 1,
+      "explanationTr": "was built passive.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "English _______ in many countries.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "spoke",
+        "speaking"
+      ],
+      "correct": 1,
+      "explanationTr": "is spoken.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The homework must _______ tomorrow.",
+      "options": [
+        "finish",
+        "finishes",
+        "be finished",
+        "finished"
+      ],
+      "correct": 2,
+      "explanationTr": "must be finished.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "If I _______ you, I would rest.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "had been"
+      ],
+      "correct": 2,
+      "explanationTr": "If I were you.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I wish I _______ speak German.",
+      "options": [
+        "can",
+        "could",
+        "will",
+        "should"
+      ],
+      "correct": 1,
+      "explanationTr": "wish + could.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You'd better _______ now.",
+      "options": [
+        "leave",
+        "to leave",
+        "leaving",
+        "left"
+      ],
+      "correct": 0,
+      "explanationTr": "had better + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It's time we _______ home.",
+      "options": [
+        "go",
+        "went",
+        "gone",
+        "going"
+      ],
+      "correct": 1,
+      "explanationTr": "It's time + past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'd rather _______ at home.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying",
+        "stayed"
+      ],
+      "correct": 0,
+      "explanationTr": "rather + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The room was _______ dark _______ I couldn't see.",
+      "options": [
+        "so / that",
+        "such / that",
+        "too / to",
+        "enough / to"
+      ],
+      "correct": 0,
+      "explanationTr": "so… that.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He is old _______ drive.",
+      "options": [
+        "so",
+        "such",
+        "enough",
+        "too"
+      ],
+      "correct": 3,
+      "explanationTr": "too… to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ interesting book!",
+      "options": [
+        "What",
+        "What an",
+        "How",
+        "Such"
+      ],
+      "correct": 1,
+      "explanationTr": "What a/an.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Neither answer _______ correct.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "Neither + tekil.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Both answers _______ wrong.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "correct": 1,
+      "explanationTr": "Both + çoğul.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The news _______ shocking.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "news tekil.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The police _______ here.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "correct": 1,
+      "explanationTr": "police çoğul.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She suggested _______ a taxi.",
+      "options": [
+        "take",
+        "taking",
+        "to take",
+        "took"
+      ],
+      "correct": 1,
+      "explanationTr": "suggest + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I look forward to _______ you.",
+      "options": [
+        "see",
+        "seeing",
+        "saw",
+        "seen"
+      ],
+      "correct": 1,
+      "explanationTr": "to + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He apologized for _______ late.",
+      "options": [
+        "be",
+        "being",
+        "been",
+        "to be"
+      ],
+      "correct": 1,
+      "explanationTr": "for + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Although it was cold, _______.",
+      "options": [
+        "but we went",
+        "we went",
+        "we go",
+        "went we"
+      ],
+      "correct": 1,
+      "explanationTr": "Although without but.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Unless you study, you _______.",
+      "options": [
+        "fail",
+        "will fail",
+        "failed",
+        "failing"
+      ],
+      "correct": 1,
+      "explanationTr": "Unless… will.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I used to _______ cartoons.",
+      "options": [
+        "watch",
+        "watching",
+        "watched",
+        "watches"
+      ],
+      "correct": 0,
+      "explanationTr": "used to + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'm used to _______ early.",
+      "options": [
+        "get up",
+        "getting up",
+        "got up",
+        "gets up"
+      ],
+      "correct": 1,
+      "explanationTr": "be used to + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The letter _______ yesterday.",
+      "options": [
+        "sends",
+        "sent",
+        "was sent",
+        "is sending"
+      ],
+      "correct": 2,
+      "explanationTr": "was sent.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Someone _______ my umbrella.",
+      "options": [
+        "takes",
+        "took",
+        "has taken",
+        "taking"
+      ],
+      "correct": 2,
+      "explanationTr": "has taken.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "This time next week I _______ on holiday.",
+      "options": [
+        "sit",
+        "will sit",
+        "will be sitting",
+        "sat"
+      ],
+      "correct": 2,
+      "explanationTr": "Future Continuous.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ her leg while she was skiing.",
+      "options": [
+        "breaks",
+        "broke",
+        "has broken",
+        "was breaking"
+      ],
+      "correct": 1,
+      "explanationTr": "Past while Past Cont.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Hardly _______ sat down when the phone rang.",
+      "options": [
+        "I had",
+        "had I",
+        "I have",
+        "have I"
+      ],
+      "correct": 1,
+      "explanationTr": "Hardly had I…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Not only _______ late, but he forgot the book.",
+      "options": [
+        "he was",
+        "was he",
+        "he is",
+        "is he"
+      ],
+      "correct": 1,
+      "explanationTr": "Not only was he…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ you mind waiting?",
+      "options": [
+        "Would",
+        "Could",
+        "Should",
+        "Do"
+      ],
+      "correct": 0,
+      "explanationTr": "Would you mind.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'd appreciate it if you _______ quiet.",
+      "options": [
+        "are",
+        "were",
+        "will be",
+        "would be"
+      ],
+      "correct": 1,
+      "explanationTr": "if + past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It's important that he _______ there.",
+      "options": [
+        "is",
+        "be",
+        "will be",
+        "being"
+      ],
+      "correct": 1,
+      "explanationTr": "subjunctive be.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The more you read, _______ you learn.",
+      "options": [
+        "much",
+        "more",
+        "the more",
+        "most"
+      ],
+      "correct": 2,
+      "explanationTr": "the more… the more.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is _______ intelligent _______ kind.",
+      "options": [
+        "both / and",
+        "either / or",
+        "neither / nor",
+        "not only / but also"
+      ],
+      "correct": 3,
+      "explanationTr": "not only… but also.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Neither Tom nor his parents _______ ready.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "correct": 1,
+      "explanationTr": "nor + plural nearest.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Either the teacher or the students _______ wrong.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "correct": 1,
+      "explanationTr": "students plural.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The number of errors _______ small.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "the number of → is.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "A number of problems _______ reported.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "a number of → were.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Despite _______ tired, she continued.",
+      "options": [
+        "feel",
+        "feeling",
+        "felt",
+        "to feel"
+      ],
+      "correct": 1,
+      "explanationTr": "Despite + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I prefer tea _______ coffee.",
+      "options": [
+        "than",
+        "to",
+        "over",
+        "from"
+      ],
+      "correct": 1,
+      "explanationTr": "prefer X to Y.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is keen _______ learning English.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "correct": 1,
+      "explanationTr": "keen on.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "We're planning _______ Izmir next month.",
+      "options": [
+        "visit",
+        "to visit",
+        "visiting",
+        "visited"
+      ],
+      "correct": 1,
+      "explanationTr": "plan to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He stopped _______ because he was tired.",
+      "options": [
+        "work",
+        "working",
+        "to work",
+        "worked"
+      ],
+      "correct": 1,
+      "explanationTr": "stop + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ here for years before she moved to Izmir.",
+      "options": [
+        "had lived",
+        "has lived",
+        "lived",
+        "lives"
+      ],
+      "correct": 0,
+      "explanationTr": "Past Perfect önce, sonra Past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ the film if I had known it was boring.",
+      "options": [
+        "wouldn't watch",
+        "won't watch",
+        "didn't watch",
+        "haven't watched"
+      ],
+      "correct": 0,
+      "explanationTr": "third conditional.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The car _______ repaired by a mechanic.",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "is being"
+      ],
+      "correct": 2,
+      "explanationTr": "has been repaired.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ see a doctor.",
+      "options": [
+        "ought",
+        "ought to",
+        "should to",
+        "must to"
+      ],
+      "correct": 1,
+      "explanationTr": "ought to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It's no use _______ about it.",
+      "options": [
+        "complain",
+        "complaining",
+        "to complain",
+        "complained"
+      ],
+      "correct": 1,
+      "explanationTr": "no use + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ me that she was busy.",
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "correct": 0,
+      "explanationTr": "tell + kişi + that.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He said he _______ help us.",
+      "options": [
+        "will",
+        "would",
+        "can",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "reported speech would.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "By 2025, robots _______ more common.",
+      "options": [
+        "will become",
+        "will have become",
+        "became",
+        "become"
+      ],
+      "correct": 0,
+      "explanationTr": "simple future prediction.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The more you practise, _______ you get.",
+      "options": [
+        "confident",
+        "more confident",
+        "the more confident",
+        "most confident"
+      ],
+      "correct": 2,
+      "explanationTr": "the more confident.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Neither the teacher nor the students _______ ready.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "nor + plural.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I’d prefer _______ at home tonight.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying",
+        "stayed"
+      ],
+      "correct": 1,
+      "explanationTr": "prefer to.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She accused him of _______ her idea.",
+      "options": [
+        "steal",
+        "stealing",
+        "to steal",
+        "stole"
+      ],
+      "correct": 1,
+      "explanationTr": "accuse of + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The project _______ on time if we work together.",
+      "options": [
+        "will finish",
+        "will be finished",
+        "finishes",
+        "is finishing"
+      ],
+      "correct": 1,
+      "explanationTr": "passive future.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I _______ rather you didn’t smoke here.",
+      "options": [
+        "would",
+        "had",
+        "could",
+        "should"
+      ],
+      "correct": 0,
+      "explanationTr": "would rather you + past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Despite _______ hard, he failed.",
+      "options": [
+        "try",
+        "trying",
+        "to try",
+        "tried"
+      ],
+      "correct": 1,
+      "explanationTr": "Despite + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "As soon as I _______, I’ll call you.",
+      "options": [
+        "arrive",
+        "will arrive",
+        "arrived",
+        "am arriving"
+      ],
+      "correct": 0,
+      "explanationTr": "as soon as + Present.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Until you _______ sorry, I won’t talk.",
+      "options": [
+        "say",
+        "will say",
+        "said",
+        "saying"
+      ],
+      "correct": 0,
+      "explanationTr": "until + Present.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "This is the _______ interesting book I’ve read.",
+      "options": [
+        "more",
+        "most",
+        "much",
+        "very"
+      ],
+      "correct": 1,
+      "explanationTr": "the most interesting.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She is _______ taller than her brother.",
+      "options": [
+        "much",
+        "many",
+        "more",
+        "most"
+      ],
+      "correct": 0,
+      "explanationTr": "much taller.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I’m looking forward to _______ you.",
+      "options": [
+        "see",
+        "seeing",
+        "saw",
+        "seen"
+      ],
+      "correct": 1,
+      "explanationTr": "to + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He’s capable _______ solving it.",
+      "options": [
+        "of",
+        "for",
+        "in",
+        "at"
+      ],
+      "correct": 0,
+      "explanationTr": "capable of.",
+      "tags": [
+        "weekly_extra"
+      ]
+    }
+  ],
+  "8": [
+    {
+      "question": "I _______ working here for five years by June.",
+      "options": [
+        "will have been",
+        "have been",
+        "am",
+        "was"
+      ],
+      "correct": 0,
+      "explanationTr": "Future Perfect Cont.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The report _______ by Friday.",
+      "options": [
+        "must finish",
+        "must be finished",
+        "must finishing",
+        "must finished"
+      ],
+      "correct": 1,
+      "explanationTr": "passive modal.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She denied _______ the letter.",
+      "options": [
+        "open",
+        "opening",
+        "to open",
+        "opened"
+      ],
+      "correct": 1,
+      "explanationTr": "deny + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He is said _______ a millionaire.",
+      "options": [
+        "be",
+        "to be",
+        "being",
+        "been"
+      ],
+      "correct": 1,
+      "explanationTr": "said to be.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It is believed that the story _______ true.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "reporting.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Had I known, I _______ helped.",
+      "options": [
+        "will",
+        "would",
+        "would have",
+        "had"
+      ],
+      "correct": 2,
+      "explanationTr": "third mixed.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "No sooner _______ left _______ it started.",
+      "options": [
+        "had I / than",
+        "I had / when",
+        "did I / than",
+        "I have / when"
+      ],
+      "correct": 0,
+      "explanationTr": "No sooner had I… than.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "So loudly _______ that everyone turned.",
+      "options": [
+        "he spoke",
+        "did he speak",
+        "he speaks",
+        "spoke he"
+      ],
+      "correct": 1,
+      "explanationTr": "inversion.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Under no circumstances _______ smoke here.",
+      "options": [
+        "you must",
+        "must you",
+        "you should",
+        "should you"
+      ],
+      "correct": 1,
+      "explanationTr": "inversion.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Little _______ that she had won.",
+      "options": [
+        "she knew",
+        "did she know",
+        "she knows",
+        "knew she"
+      ],
+      "correct": 1,
+      "explanationTr": "Little did she know.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Not until yesterday _______ the truth.",
+      "options": [
+        "I knew",
+        "did I know",
+        "I know",
+        "knew I"
+      ],
+      "correct": 1,
+      "explanationTr": "Not until… did I.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The committee _______ divided on the issue.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "collective plural verb.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The data _______ analysed carefully.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "data plural in science.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The phenomenon _______ studied for years.",
+      "options": [
+        "has been",
+        "have been",
+        "is",
+        "are"
+      ],
+      "correct": 0,
+      "explanationTr": "tekil phenomenon.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He insisted on _______ immediately.",
+      "options": [
+        "pay",
+        "paying",
+        "to pay",
+        "paid"
+      ],
+      "correct": 1,
+      "explanationTr": "insist on + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'd sooner _______ home than argue.",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "went"
+      ],
+      "correct": 0,
+      "explanationTr": "sooner + V1.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Were I you, I _______ accept.",
+      "options": [
+        "will",
+        "would",
+        "would have",
+        "had"
+      ],
+      "correct": 1,
+      "explanationTr": "Were I you.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "______ had the speech ended _______ applause began.",
+      "options": [
+        "No sooner / than",
+        "Hardly / when",
+        "Scarcely / than",
+        "Not only / but"
+      ],
+      "correct": 1,
+      "explanationTr": "Hardly… when.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Such _______ noise that we couldn't sleep.",
+      "options": [
+        "was",
+        "was there",
+        "there was",
+        "there were"
+      ],
+      "correct": 2,
+      "explanationTr": "Such + there was.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "So _______ was the storm that flights stopped.",
+      "options": [
+        "severe",
+        "severely",
+        "severity",
+        "severer"
+      ],
+      "correct": 0,
+      "explanationTr": "So + adjective.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The proposal _______ rejected.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "correct": 0,
+      "explanationTr": "proposal passive.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Little progress _______ made.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "progress uncount → has.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ rather not discuss it.",
+      "options": [
+        "would",
+        "had",
+        "could",
+        "should"
+      ],
+      "correct": 0,
+      "explanationTr": "would rather not.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It's high time we _______ action.",
+      "options": [
+        "take",
+        "took",
+        "taken",
+        "taking"
+      ],
+      "correct": 1,
+      "explanationTr": "high time + past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "I'd rather you _______ not smoke here.",
+      "options": [
+        "do",
+        "did",
+        "don't",
+        "doesn't"
+      ],
+      "correct": 1,
+      "explanationTr": "rather you + past.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The building _______ demolished next year.",
+      "options": [
+        "will",
+        "will be",
+        "is",
+        "was"
+      ],
+      "correct": 1,
+      "explanationTr": "will be demolished.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ have left her keys at home.",
+      "options": [
+        "must",
+        "might",
+        "must",
+        "should"
+      ],
+      "correct": 1,
+      "explanationTr": "might have (tahmin).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ have told me earlier!",
+      "options": [
+        "could",
+        "should",
+        "must",
+        "may"
+      ],
+      "correct": 1,
+      "explanationTr": "should have.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The project _______ have been finished by now.",
+      "options": [
+        "should",
+        "must",
+        "might",
+        "can"
+      ],
+      "correct": 0,
+      "explanationTr": "should have been.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Rarely _______ such honesty.",
+      "options": [
+        "I see",
+        "do I see",
+        "I saw",
+        "saw I"
+      ],
+      "correct": 1,
+      "explanationTr": "Rarely do I…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Only after reading _______ I understand.",
+      "options": [
+        "did",
+        "I did",
+        "I do",
+        "do I"
+      ],
+      "correct": 0,
+      "explanationTr": "Only after… did I.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Not only _______ late, but he also lied.",
+      "options": [
+        "was he",
+        "he was",
+        "is he",
+        "he is"
+      ],
+      "correct": 0,
+      "explanationTr": "Not only was he…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The findings _______ published in May.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "is"
+      ],
+      "correct": 0,
+      "explanationTr": "findings plural.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The research _______ ongoing.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "research often singular.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ to have been ill.",
+      "options": [
+        "claims",
+        "is claimed",
+        "claimed",
+        "claiming"
+      ],
+      "correct": 0,
+      "explanationTr": "claims to have.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The report is worth _______.",
+      "options": [
+        "read",
+        "reading",
+        "to read",
+        "reads"
+      ],
+      "correct": 1,
+      "explanationTr": "worth + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Little _______ known about the cause.",
+      "options": [
+        "is",
+        "it is",
+        "is it",
+        "does"
+      ],
+      "correct": 0,
+      "explanationTr": "Little is known.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Hardly _______ the door opened.",
+      "options": [
+        "had I touched",
+        "I had touched",
+        "did I touch",
+        "I touched"
+      ],
+      "correct": 0,
+      "explanationTr": "Hardly had I…",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The report suggests _______ the budget.",
+      "options": [
+        "increase",
+        "increasing",
+        "to increase",
+        "increased"
+      ],
+      "correct": 1,
+      "explanationTr": "suggest + -ing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ have stolen the money — I don’t believe it.",
+      "options": [
+        "must",
+        "can’t",
+        "should",
+        "might"
+      ],
+      "correct": 1,
+      "explanationTr": "can’t have (imkânsız tahmin).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "You _______ have warned me!",
+      "options": [
+        "could",
+        "should",
+        "must",
+        "may"
+      ],
+      "correct": 1,
+      "explanationTr": "should have warned.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The evidence _______ carefully examined.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "evidence + has been.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Were it not for her help, we _______.",
+      "options": [
+        "fail",
+        "would fail",
+        "would have failed",
+        "failed"
+      ],
+      "correct": 2,
+      "explanationTr": "Were it not… would have.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Scarcely _______ spoken _______ the alarm rang.",
+      "options": [
+        "had I / when",
+        "I had / than",
+        "did I / when",
+        "I spoke / than"
+      ],
+      "correct": 0,
+      "explanationTr": "Scarcely had I… when.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "At no time _______ the rules.",
+      "options": [
+        "we broke",
+        "did we break",
+        "we did break",
+        "broke we"
+      ],
+      "correct": 1,
+      "explanationTr": "inversion.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Only with practice _______ improve.",
+      "options": [
+        "you can",
+        "can you",
+        "you will",
+        "will you"
+      ],
+      "correct": 1,
+      "explanationTr": "Only with… can you.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The results _______ misleading.",
+      "options": [
+        "may be",
+        "maybe",
+        "may",
+        "are maybe"
+      ],
+      "correct": 0,
+      "explanationTr": "may be + sıfat.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The media _______ the story widely.",
+      "options": [
+        "cover",
+        "covers",
+        "have covered",
+        "has covered"
+      ],
+      "correct": 2,
+      "explanationTr": "Present Perfect emphasis.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ to have resigned.",
+      "options": [
+        "is said",
+        "said",
+        "says",
+        "is saying"
+      ],
+      "correct": 0,
+      "explanationTr": "is said to have.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The contract _______ signed by both parties.",
+      "options": [
+        "must",
+        "must be",
+        "must to be",
+        "must be being"
+      ],
+      "correct": 1,
+      "explanationTr": "must be signed.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "Little _______ that it would rain.",
+      "options": [
+        "did we expect",
+        "we expected",
+        "we did expect",
+        "expected we"
+      ],
+      "correct": 0,
+      "explanationTr": "Little did we expect.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "She _______ rather die than give up.",
+      "options": [
+        "would",
+        "had",
+        "could",
+        "should"
+      ],
+      "correct": 0,
+      "explanationTr": "would rather.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "It’s essential that he _______ on time.",
+      "options": [
+        "be",
+        "is",
+        "will be",
+        "being"
+      ],
+      "correct": 0,
+      "explanationTr": "subjunctive (AmE/BrE).",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The data _______ consistent with theory.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "data singular in formal writing.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The criteria _______ updated.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "criteria plural.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The phenomenon _______ rare.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "correct": 0,
+      "explanationTr": "phenomenon singular.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "He _______ no intention of leaving.",
+      "options": [
+        "has",
+        "have",
+        "is having",
+        "has had"
+      ],
+      "correct": 0,
+      "explanationTr": "has no intention.",
+      "tags": [
+        "weekly_extra"
+      ]
+    },
+    {
+      "question": "The proposal _______ rejected.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "correct": 0,
+      "explanationTr": "proposal passive.",
+      "tags": [
+        "weekly_extra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cards": [
+    { "word": "library", "forbidden": ["book", "read", "quiet", "study", "borrow"] },
+    { "word": "basketball", "forbidden": ["ball", "sport", "hoop", "team", "play"] },
+    { "word": "weather", "forbidden": ["rain", "sun", "hot", "cold", "forecast"] },
+    { "word": "breakfast", "forbidden": ["morning", "eat", "food", "milk", "bread"] },
+    { "word": "teacher", "forbidden": ["school", "student", "lesson", "class", "learn"] },
+    { "word": "hospital", "forbidden": ["doctor", "nurse", "sick", "medicine", "health"] },
+    { "word": "computer", "forbidden": ["screen", "keyboard", "internet", "type", "digital"] },
+    { "word": "airport", "forbidden": ["plane", "travel", "flight", "passenger", "ticket"] }
+  ]
+}

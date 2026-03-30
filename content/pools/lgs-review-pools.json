@@ -1,0 +1,1611 @@
+{
+  "6": [
+    {
+      "sceneEmoji": "🏫",
+      "sceneDescriptionTr": "Okul bahçesinde iki öğrenci duruyor; biri çantasını gösteriyor. Saat okul çıkışına yakın.",
+      "question": "Look at the scene. They _______ home soon.",
+      "options": ["go", "goes", "are going", "went"],
+      "correct": 2,
+      "explanationTr": "Şu anda konuşulan plan / yakın gelecek → are going.",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "sceneEmoji": "🚌",
+      "sceneDescriptionTr": "Durakta otobüs bekleyen çocuklar var; tabelada 'SCHOOL BUS' yazıyor.",
+      "question": "According to the scene, the students _______ the bus every morning.",
+      "options": ["catch", "catches", "is catching", "caught"],
+      "correct": 0,
+      "explanationTr": "They + Present Simple (alışkanlık).",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "question": "She _______ to school by bus every day.",
+      "options": [
+        "go",
+        "goes",
+        "is going",
+        "went"
+      ],
+      "correct": 1,
+      "explanationTr": "Present Simple / üçüncü tekil.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I _______ my homework before dinner.",
+      "options": [
+        "don't finish",
+        "doesn't finish",
+        "not finish",
+        "am not finish"
+      ],
+      "correct": 0,
+      "explanationTr": "I + don't + V1.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ there any milk in the fridge?",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "correct": 0,
+      "explanationTr": "Is there + sayılamayan.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "How often _______ you play basketball?",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "correct": 0,
+      "explanationTr": "How often + do you.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "They _______ watching TV now.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "They + are + -ing.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He don't like tea.",
+        "He doesn't like tea.",
+        "He not like tea.",
+        "He doesn't likes tea."
+      ],
+      "correct": 1,
+      "explanationTr": "Doesn't + V1.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ late for school yesterday.",
+      "options": [
+        "are",
+        "were",
+        "was",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "Yesterday → were.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you ever visited that museum?",
+      "options": [
+        "Did",
+        "Have",
+        "Do",
+        "Were"
+      ],
+      "correct": 1,
+      "explanationTr": "Have you ever... (deneyim).",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The book _______ by many students.",
+      "options": [
+        "reads",
+        "is read",
+        "read",
+        "reading"
+      ],
+      "correct": 1,
+      "explanationTr": "Passive: is read.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You _______ run in the corridor.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "can"
+      ],
+      "correct": 1,
+      "explanationTr": "Okul kuralı → mustn't.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The café is _______ the bank and the cinema.",
+      "options": [
+        "next",
+        "between",
+        "opposite",
+        "straight"
+      ],
+      "correct": 1,
+      "explanationTr": "between A and B.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Would you like _______ water?",
+      "options": [
+        "any",
+        "some",
+        "many",
+        "a few"
+      ],
+      "correct": 1,
+      "explanationTr": "Nazik teklif → some.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I have known her _______ 2018.",
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "correct": 1,
+      "explanationTr": "since + başlangıç yılı.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "This problem _______ solved easily.",
+      "options": [
+        "can",
+        "can be",
+        "is can",
+        "can to be"
+      ],
+      "correct": 1,
+      "explanationTr": "can be + V3.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She is _______ than her sister.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correct": 1,
+      "explanationTr": "Karşılaştırma → taller.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Listen! Someone _______ the door.",
+      "options": [
+        "knocks",
+        "is knocking",
+        "knock",
+        "knocked"
+      ],
+      "correct": 1,
+      "explanationTr": "Listen! → şu an.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ I use your dictionary?",
+      "options": [
+        "Must",
+        "May",
+        "Shouldn't",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "May I / Can I izin.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "There _______ two libraries in our town.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "has"
+      ],
+      "correct": 1,
+      "explanationTr": "There are + çoğul.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "He _______ play the guitar when he was five.",
+      "options": [
+        "can",
+        "could",
+        "must",
+        "should"
+      ],
+      "correct": 1,
+      "explanationTr": "Geçmiş yetenek → could.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Choose the best translation for 'neighbour'.",
+      "options": [
+        "komşu",
+        "akraba",
+        "misafir",
+        "öğretmen"
+      ],
+      "correct": 0,
+      "explanationTr": "Neighbour = komşu.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Which word is uncountable?",
+      "options": [
+        "apple",
+        "book",
+        "information",
+        "chair"
+      ],
+      "correct": 2,
+      "explanationTr": "Information sayılamaz.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Turn _______ at the traffic lights.",
+      "options": [
+        "left",
+        "to left",
+        "the left",
+        "on left"
+      ],
+      "correct": 0,
+      "explanationTr": "Turn left.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I _______ to İzmir twice.",
+      "options": [
+        "go",
+        "went",
+        "have been",
+        "was"
+      ],
+      "correct": 2,
+      "explanationTr": "have been = deneyim.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Students _______ use mobile phones during the exam.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "sınav kuralı → mustn't.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The weather is _______ today than yesterday.",
+      "options": [
+        "good",
+        "better",
+        "best",
+        "more good"
+      ],
+      "correct": 1,
+      "explanationTr": "than → better.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you help me carry this bag?",
+      "options": [
+        "Must",
+        "Could",
+        "Shouldn't",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "Could you... rica.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She _______ her keys. She can't open the door.",
+      "options": [
+        "lose",
+        "lost",
+        "has lost",
+        "is losing"
+      ],
+      "correct": 2,
+      "explanationTr": "Sonuç → has lost.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "English _______ in over fifty countries.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "speak",
+        "spoke"
+      ],
+      "correct": 1,
+      "explanationTr": "Passive.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ football every weekend when we were children.",
+      "options": [
+        "play",
+        "played",
+        "were playing",
+        "have played"
+      ],
+      "correct": 1,
+      "explanationTr": "when we were children → Past Simple.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Excuse me, _______ is the nearest hospital?",
+      "options": [
+        "what",
+        "where",
+        "who",
+        "how"
+      ],
+      "correct": 1,
+      "explanationTr": "Yer sorusu → where.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I'm sorry, I _______ hear you. It's very noisy.",
+      "options": [
+        "mustn't",
+        "can't",
+        "shouldn't",
+        "must"
+      ],
+      "correct": 1,
+      "explanationTr": "can't = unable.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you like some more tea?",
+      "options": [
+        "Do",
+        "Would",
+        "Are",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "Would you like... teklif.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The children _______ quietly in the library now.",
+      "options": [
+        "sit",
+        "are sitting",
+        "sits",
+        "sat"
+      ],
+      "correct": 1,
+      "explanationTr": "now → Present Continuous.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "If it rains, we _______ at home.",
+      "options": [
+        "stay",
+        "will stay",
+        "stayed",
+        "staying"
+      ],
+      "correct": 1,
+      "explanationTr": "1st conditional → will.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Choose the sentence with a spelling mistake.",
+      "options": [
+        "I recieved your email.",
+        "I received your email.",
+        "I read your email.",
+        "I wrote back."
+      ],
+      "correct": 0,
+      "explanationTr": "received doğru yazım.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Which is a polite request?",
+      "options": [
+        "Give me that!",
+        "Could you pass the salt, please?",
+        "You pass salt!",
+        "Salt me give!"
+      ],
+      "correct": 1,
+      "explanationTr": "Could you... please.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The teacher told us _______ for the quiz.",
+      "options": [
+        "study",
+        "to study",
+        "studying",
+        "studied"
+      ],
+      "correct": 1,
+      "explanationTr": "tell + to + V1.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ do you usually get up?",
+      "options": [
+        "What time",
+        "How long",
+        "How often",
+        "How much"
+      ],
+      "correct": 0,
+      "explanationTr": "Saat → What time.",
+      "tags": [
+        "lgs_review"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "sceneEmoji": "📺",
+      "sceneDescriptionTr": "Oturma odasında aile TV izliyor; ekranda haber bandı var, altyazı İngilizce.",
+      "question": "Look at the scene. They _______ the news now.",
+      "options": ["watch", "watches", "are watching", "watched"],
+      "correct": 2,
+      "explanationTr": "now → Present Continuous.",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "sceneEmoji": "🦁",
+      "sceneDescriptionTr": "Hayvanat bahçesinde kafes önünde tabela: 'Do not feed the animals'.",
+      "question": "According to the sign, visitors _______ feed the animals.",
+      "options": ["must", "mustn't", "should", "can"],
+      "correct": 1,
+      "explanationTr": "Yasak uyarısı → mustn't.",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "question": "Look! The dog _______ in the garden.",
+      "options": [
+        "runs",
+        "is running",
+        "run",
+        "ran"
+      ],
+      "correct": 1,
+      "explanationTr": "Look! → şu an.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I usually _______ TV but today I _______ a book.",
+      "options": [
+        "watch / read",
+        "watch / am reading",
+        "am watching / read",
+        "watched / read"
+      ],
+      "correct": 1,
+      "explanationTr": "alışkanlık + bugün şu an.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you listening to the teacher?",
+      "options": [
+        "Do",
+        "Are",
+        "Is",
+        "Does"
+      ],
+      "correct": 1,
+      "explanationTr": "Are you listening.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "This river is _______ than that one.",
+      "options": [
+        "wide",
+        "wider",
+        "widest",
+        "more wide"
+      ],
+      "correct": 1,
+      "explanationTr": "wider than.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You _______ feed the animals in the zoo.",
+      "options": [
+        "must",
+        "mustn't",
+        "can",
+        "should"
+      ],
+      "correct": 1,
+      "explanationTr": "Yasak → mustn't.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "They _______ the match 2-1 last Saturday.",
+      "options": [
+        "win",
+        "won",
+        "wins",
+        "winning"
+      ],
+      "correct": 1,
+      "explanationTr": "Past Simple.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ she go to the concert last night?",
+      "options": [
+        "Did",
+        "Does",
+        "Was",
+        "Has"
+      ],
+      "correct": 0,
+      "explanationTr": "Did + V1.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Elephants are _______ land animals in many texts.",
+      "options": [
+        "heavy",
+        "heavier",
+        "the heaviest",
+        "most heaviest"
+      ],
+      "correct": 2,
+      "explanationTr": "the heaviest.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ tired after the long walk.",
+      "options": [
+        "are",
+        "were",
+        "was",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "Past → were.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you ever _______ a live concert?",
+      "options": [
+        "Have / seen",
+        "Did / see",
+        "Are / seen",
+        "Do / saw"
+      ],
+      "correct": 0,
+      "explanationTr": "Have you ever seen.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The film _______ by a famous director.",
+      "options": [
+        "directed",
+        "was directed",
+        "directs",
+        "is directing"
+      ],
+      "correct": 1,
+      "explanationTr": "was directed.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She _______ play tennis very well.",
+      "options": [
+        "must",
+        "can",
+        "shouldn't",
+        "might not"
+      ],
+      "correct": 1,
+      "explanationTr": "yetenek → can.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "How _______ bottles do we need?",
+      "options": [
+        "much",
+        "many",
+        "long",
+        "often"
+      ],
+      "correct": 1,
+      "explanationTr": "bottles → many.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I _______ my leg during PE yesterday.",
+      "options": [
+        "hurt",
+        "hurts",
+        "hurted",
+        "hurting"
+      ],
+      "correct": 0,
+      "explanationTr": "hurt → hurt.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Visitors _______ stay on the path.",
+      "options": [
+        "must",
+        "mustn't",
+        "shouldn't",
+        "can't"
+      ],
+      "correct": 0,
+      "explanationTr": "Kural → must.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "This exercise is _______ than the last one.",
+      "options": [
+        "easy",
+        "easier",
+        "easiest",
+        "more easy"
+      ],
+      "correct": 1,
+      "explanationTr": "easier than.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you tell me the way to the station?",
+      "options": [
+        "Must",
+        "Could",
+        "Should",
+        "Would to"
+      ],
+      "correct": 1,
+      "explanationTr": "Could you... yol.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "They _______ to London three times.",
+      "options": [
+        "go",
+        "went",
+        "have been",
+        "were"
+      ],
+      "correct": 2,
+      "explanationTr": "have been (deneyim).",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The sun _______ when we started the picnic.",
+      "options": [
+        "shines",
+        "was shining",
+        "shined",
+        "is shining"
+      ],
+      "correct": 1,
+      "explanationTr": "Past background → was shining.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You _______ run near the pool. It's dangerous.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "can"
+      ],
+      "correct": 1,
+      "explanationTr": "mustn't.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ there any cheese left?",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "correct": 0,
+      "explanationTr": "cheese uncountable → Is there.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "He _______ TV when I called him.",
+      "options": [
+        "watches",
+        "was watching",
+        "watched",
+        "is watching"
+      ],
+      "correct": 1,
+      "explanationTr": "when I called → arka plan.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Which is correct?",
+      "options": [
+        "She is more taller than me.",
+        "She is taller than me.",
+        "She is tall than me.",
+        "She more tall than me."
+      ],
+      "correct": 1,
+      "explanationTr": "taller than.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ finish the project by Friday.",
+      "options": [
+        "must",
+        "mustn't",
+        "can",
+        "might"
+      ],
+      "correct": 0,
+      "explanationTr": "Zorunluluk → must.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I didn't _______ the answer.",
+      "options": [
+        "know",
+        "knew",
+        "known",
+        "knowing"
+      ],
+      "correct": 0,
+      "explanationTr": "didn't + V1.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The guide said wild animals _______ more dangerous than they look.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "animals are.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you at home yesterday evening?",
+      "options": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "correct": 1,
+      "explanationTr": "Were you.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She has _______ in this team since 2021.",
+      "options": [
+        "played",
+        "been playing",
+        "play",
+        "playing"
+      ],
+      "correct": 1,
+      "explanationTr": "since → have been -ing / been.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Choose the best meaning of 'endangered'.",
+      "options": [
+        "nesli tehlikede",
+        "evcil",
+        "hızlı",
+        "korkak"
+      ],
+      "correct": 0,
+      "explanationTr": "endangered.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The score was 3-2. Our team _______.",
+      "options": [
+        "lose",
+        "lost",
+        "loses",
+        "losing"
+      ],
+      "correct": 1,
+      "explanationTr": "Past Simple.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you like to join us?",
+      "options": [
+        "Do",
+        "Would",
+        "Are",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "Would you like.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "There _______ a lot of traffic this morning.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "are"
+      ],
+      "correct": 1,
+      "explanationTr": "this morning geçmiş → was.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "A cheetah is _______ a turtle.",
+      "options": [
+        "slower than",
+        "faster than",
+        "the slowest",
+        "more slow"
+      ],
+      "correct": 1,
+      "explanationTr": "faster than.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "sceneEmoji": "🚫📷",
+      "sceneDescriptionTr": "Koridorda duvarda uyarı tabelası: \"NO PHOTOS\".",
+      "question": "You _______ take photos here. Look at the sign.",
+      "options": [
+        "can",
+        "can't",
+        "must",
+        "should"
+      ],
+      "correct": 1,
+      "explanationTr": "Yasak işaret → can't.",
+      "tags": [
+        "lgs_review",
+        "scene_text"
+      ]
+    },
+    {
+      "question": "We _______ the museum two years ago.",
+      "options": [
+        "visit",
+        "visited",
+        "have visited",
+        "are visiting"
+      ],
+      "correct": 1,
+      "explanationTr": "ago → Past Simple.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ is the sports centre from here?",
+      "options": [
+        "How long",
+        "How far",
+        "How often",
+        "How many"
+      ],
+      "correct": 1,
+      "explanationTr": "mesafe → How far.",
+      "tags": [
+        "lgs_review"
+      ]
+    }
+  ],
+  "8": [
+    {
+      "sceneEmoji": "🔬",
+      "sceneDescriptionTr": "Laboratuvarda öğrenciler gözlüklü; masada deney tüpleri ve not defteri var.",
+      "question": "Look at the scene. The students _______ an experiment now.",
+      "options": ["do", "does", "are doing", "did"],
+      "correct": 2,
+      "explanationTr": "now + çoğul özne → are doing.",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "sceneEmoji": "🌍",
+      "sceneDescriptionTr": "Sınıfta dünya haritası asılı; öğretmen işaret çubuğuyla bir ülkeyi gösteriyor.",
+      "question": "According to the scene, English _______ in many countries.",
+      "options": ["speaks", "is spoken", "spoke", "speak"],
+      "correct": 1,
+      "explanationTr": "Dil konuşulur → passive: is spoken.",
+      "tags": ["lgs_review", "scene_text"]
+    },
+    {
+      "question": "I _______ this book before; it's interesting.",
+      "options": [
+        "read",
+        "have read",
+        "am reading",
+        "reads"
+      ],
+      "correct": 1,
+      "explanationTr": "before + deneyim → have read.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you ever _______ to a science camp?",
+      "options": [
+        "Have / been",
+        "Did / go",
+        "Are / been",
+        "Were / go"
+      ],
+      "correct": 0,
+      "explanationTr": "Have you ever been.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The experiment _______ carefully last week.",
+      "options": [
+        "conducts",
+        "was conducted",
+        "conducted",
+        "is conducting"
+      ],
+      "correct": 1,
+      "explanationTr": "was conducted.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "English _______ as a second language in many countries.",
+      "options": [
+        "speaks",
+        "is spoken",
+        "spoke",
+        "has spoken"
+      ],
+      "correct": 1,
+      "explanationTr": "is spoken.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You look tired. You _______ rest.",
+      "options": [
+        "mustn't",
+        "should",
+        "shouldn't",
+        "can't"
+      ],
+      "correct": 1,
+      "explanationTr": "tavsiye → should.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you show me your ticket, please?",
+      "options": [
+        "Must",
+        "Could",
+        "Should",
+        "Would to"
+      ],
+      "correct": 1,
+      "explanationTr": "Could you... nazik.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She _______ in Ankara since childhood.",
+      "options": [
+        "lives",
+        "has lived",
+        "lived",
+        "is living"
+      ],
+      "correct": 1,
+      "explanationTr": "since → Present Perfect.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The bridge _______ last year.",
+      "options": [
+        "repairs",
+        "was repaired",
+        "repaired",
+        "is repairing"
+      ],
+      "correct": 1,
+      "explanationTr": "was repaired.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "If I _______ time, I will help you.",
+      "options": [
+        "have",
+        "will have",
+        "had",
+        "having"
+      ],
+      "correct": 0,
+      "explanationTr": "1st conditional present.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Students _______ use phones during the exam.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "sınav kuralı.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The problem _______ solved if we work together.",
+      "options": [
+        "can be",
+        "can",
+        "is can",
+        "be"
+      ],
+      "correct": 0,
+      "explanationTr": "can be solved.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "He _______ his keys somewhere. He can't find them.",
+      "options": [
+        "lose",
+        "lost",
+        "has lost",
+        "is losing"
+      ],
+      "correct": 2,
+      "explanationTr": "has lost (sonuç).",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you mind closing the window?",
+      "options": [
+        "Must",
+        "Would",
+        "Should",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "Would you mind.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ each other for ten years.",
+      "options": [
+        "know",
+        "have known",
+        "knew",
+        "are knowing"
+      ],
+      "correct": 1,
+      "explanationTr": "for ten years.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The museum _______ at 9 a.m. every day except Mondays.",
+      "options": [
+        "opens",
+        "is opened",
+        "open",
+        "opening"
+      ],
+      "correct": 0,
+      "explanationTr": "Genel program → opens.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you tell me where the town hall is?",
+      "options": [
+        "Must",
+        "Could",
+        "Should",
+        "Would to"
+      ],
+      "correct": 1,
+      "explanationTr": "Could you... directions.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I _______ that film twice.",
+      "options": [
+        "see",
+        "saw",
+        "have seen",
+        "am seeing"
+      ],
+      "correct": 2,
+      "explanationTr": "twice → have seen.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "Plastic _______ in many recycling centres.",
+      "options": [
+        "recycles",
+        "can be recycled",
+        "is recycling",
+        "recycle"
+      ],
+      "correct": 1,
+      "explanationTr": "can be recycled.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You _______ smoke in hospitals.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "mustn't.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The letter _______ in English.",
+      "options": [
+        "writes",
+        "was written",
+        "wrote",
+        "is writing"
+      ],
+      "correct": 1,
+      "explanationTr": "was written.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you finished your application?",
+      "options": [
+        "Did",
+        "Have",
+        "Do",
+        "Are"
+      ],
+      "correct": 1,
+      "explanationTr": "Have you finished.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "She _______ to the UK last summer.",
+      "options": [
+        "goes",
+        "went",
+        "has gone",
+        "was going"
+      ],
+      "correct": 1,
+      "explanationTr": "last summer → went.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "sceneEmoji": "📷📝",
+      "sceneDescriptionTr": "Tabelada: \"Photography only with permission from staff\" (Fotoğraf yalnızca görevli izniyle). İzinsiz çekim yasak.",
+      "question": "Visitors _______ take photos without permission.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "mustn't.",
+      "tags": [
+        "lgs_review",
+        "scene_text"
+      ]
+    },
+    {
+      "question": "This task _______ completed by Friday.",
+      "options": [
+        "must",
+        "must be",
+        "is must",
+        "must to be"
+      ],
+      "correct": 1,
+      "explanationTr": "must be completed.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "I wish I _______ more time for reading.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "correct": 1,
+      "explanationTr": "wish + past (üzgünlük).",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you like me to explain the form?",
+      "options": [
+        "Do",
+        "Would",
+        "Are",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "Would you like.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The results _______ published next Monday.",
+      "options": [
+        "are",
+        "will be",
+        "were",
+        "be"
+      ],
+      "correct": 1,
+      "explanationTr": "will be published.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "He _______ never _______ such a beautiful place.",
+      "options": [
+        "has / seen",
+        "have / saw",
+        "did / see",
+        "is / seeing"
+      ],
+      "correct": 0,
+      "explanationTr": "has never seen.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "You _______ fill in all the boxes on the form.",
+      "options": [
+        "must",
+        "mustn't",
+        "shouldn't",
+        "can't"
+      ],
+      "correct": 0,
+      "explanationTr": "must fill in.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ I borrow your pen for a moment?",
+      "options": [
+        "Must",
+        "May",
+        "Shouldn't",
+        "Have"
+      ],
+      "correct": 1,
+      "explanationTr": "May I borrow.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "The project _______ by students from three schools.",
+      "options": [
+        "designs",
+        "was designed",
+        "designed",
+        "is designing"
+      ],
+      "correct": 1,
+      "explanationTr": "was designed.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "We _______ discuss this problem calmly.",
+      "options": [
+        "must",
+        "should",
+        "mustn't",
+        "can't"
+      ],
+      "correct": 1,
+      "explanationTr": "should (tavsiye).",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ you ever tried traditional Turkish food?",
+      "options": [
+        "Did",
+        "Have",
+        "Do",
+        "Were"
+      ],
+      "correct": 1,
+      "explanationTr": "Have you ever tried.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "sceneEmoji": "⬅️🚫",
+      "sceneDescriptionTr": "Kavşakta trafik tabelası: sola dönüş okunun üstü çizili ve altında \"NO LEFT TURN\" yazıyor.",
+      "question": "The sign says you _______ turn left here.",
+      "options": [
+        "must",
+        "mustn't",
+        "should",
+        "could"
+      ],
+      "correct": 1,
+      "explanationTr": "mustn't turn.",
+      "tags": [
+        "lgs_review",
+        "scene_text"
+      ]
+    },
+    {
+      "question": "I _______ my homework before I watched TV.",
+      "options": [
+        "finish",
+        "finished",
+        "have finished",
+        "was finishing"
+      ],
+      "correct": 1,
+      "explanationTr": "sıra → Past Simple.",
+      "tags": [
+        "lgs_review"
+      ]
+    },
+    {
+      "question": "______ is the library from the bus stop?",
+      "options": [
+        "How long",
+        "How far",
+        "How often",
+        "How much"
+      ],
+      "correct": 1,
+      "explanationTr": "How far.",
+      "tags": [
+        "lgs_review"
+      ]
+    }
+  ]
+}

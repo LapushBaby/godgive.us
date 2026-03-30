@@ -1,0 +1,46 @@
+{
+  "title": "LGS İngilizce Kelime Bankası",
+  "description": "Sık karşılaşılan LGS tipi kelime ve kalıplar (örnek liste — ders içinde genişletilebilir).",
+  "categories": [
+    {
+      "name": "Education & School",
+      "words": [
+        { "word": "attend", "type": "verb", "meaningTr": "katılmak, devam etmek", "example": "Students must attend school regularly." },
+        { "word": "assignment", "type": "noun", "meaningTr": "ödev, görev", "example": "Hand in your assignment on Friday." },
+        { "word": "curriculum", "type": "noun", "meaningTr": "müfredat", "example": "The curriculum includes science and arts." },
+        { "word": "graduate", "type": "verb", "meaningTr": "mezun olmak", "example": "She will graduate next year." },
+        { "word": "revision", "type": "noun", "meaningTr": "tekrar", "example": "Do revision before the exam." }
+      ]
+    },
+    {
+      "name": "Environment",
+      "words": [
+        { "word": "pollution", "type": "noun", "meaningTr": "kirlilik", "example": "Air pollution is a serious problem." },
+        { "word": "renewable", "type": "adj", "meaningTr": "yenilenebilir", "example": "Solar energy is renewable." },
+        { "word": "waste", "type": "noun", "meaningTr": "atık", "example": "Reduce plastic waste." },
+        { "word": "deforestation", "type": "noun", "meaningTr": "ormansızlaşma", "example": "Deforestation affects wildlife." },
+        { "word": "sustainable", "type": "adj", "meaningTr": "sürdürülebilir", "example": "We need sustainable cities." }
+      ]
+    },
+    {
+      "name": "Health & Body",
+      "words": [
+        { "word": "balanced", "type": "adj", "meaningTr": "dengeli", "example": "Eat a balanced diet." },
+        { "word": "disease", "type": "noun", "meaningTr": "hastalık", "example": "Exercise helps prevent disease." },
+        { "word": "treatment", "type": "noun", "meaningTr": "tedavi", "example": "The patient needs treatment." },
+        { "word": "anxiety", "type": "noun", "meaningTr": "kaygı", "example": "Talk to someone if you feel anxiety." },
+        { "word": "immune", "type": "adj", "meaningTr": "bağışıklık ... olan", "example": "Vitamins support the immune system." }
+      ]
+    },
+    {
+      "name": "Technology & Media",
+      "words": [
+        { "word": "device", "type": "noun", "meaningTr": "cihaz", "example": "Put your devices away during the test." },
+        { "word": "download", "type": "verb", "meaningTr": "indirmek", "example": "Don't download unknown files." },
+        { "word": "privacy", "type": "noun", "meaningTr": "gizlilik", "example": "Protect your online privacy." },
+        { "word": "cyberbullying", "type": "noun", "meaningTr": "siber zorbalık", "example": "Report cyberbullying to a teacher." },
+        { "word": "fake", "type": "adj", "meaningTr": "sahte", "example": "Check news for fake information." }
+      ]
+    }
+  ]
+}

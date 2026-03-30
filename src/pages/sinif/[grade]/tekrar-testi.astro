@@ -1,0 +1,32 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import ReviewTestPage from '../../../components/react/ReviewTestPage.tsx';
+import { getFullReviewQuestionPool, getAllGradePaths, getGrade } from '../../../lib/content';
+
+export function getStaticPaths() {
+  return getAllGradePaths();
+}
+
+const { grade } = Astro.params;
+const data = getGrade(grade!);
+const pool = getFullReviewQuestionPool(grade!);
+---
+
+<Layout title={`Tekrar testi · ${grade}. Sınıf`} description="LGS tipi 40 test — her biri 10 soru; ünite havuzları ve format soruları.">
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-indigo-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href={`/sinif/${grade}`} class="text-indigo-700 hover:underline">{grade}. Sınıf</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Tekrar testi</span>
+  </nav>
+
+  <h1 class="font-display text-3xl font-bold text-slate-900 md:text-4xl">LGS tipi tekrar testi</h1>
+  <p class="mt-3 max-w-2xl text-lg text-slate-600">
+    {data?.title} — gramer, kelime ve parça/format soruları birleşik havuzdan. Aşağıdan test numarasını seçin; her test 10 sorudur.
+  </p>
+
+  <div class="touch-pad mt-10 max-w-3xl">
+    <ReviewTestPage client:load grade={grade!} pool={pool} />
+  </div>
+</Layout>

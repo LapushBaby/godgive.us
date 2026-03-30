@@ -1,0 +1,39 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import UnitView from '../../../components/react/UnitView.tsx';
+import { getAllUnitPaths, getGrade, getUnit } from '../../../lib/content';
+
+export function getStaticPaths() {
+  return getAllUnitPaths();
+}
+
+const { grade, unit } = Astro.params;
+const u = getUnit(grade!, unit!);
+const g = getGrade(grade!);
+if (!u || !g) throw new Error('Unit not found');
+---
+
+<Layout title={`${u.title} · ${grade}. Sınıf`} description={u.summary}>
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-indigo-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href={`/sinif/${grade}`} class="text-indigo-700 hover:underline">{grade}. Sınıf</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">{u.title}</span>
+  </nav>
+
+  <header class="mb-8 rounded-3xl border-2 border-white/80 bg-gradient-to-r from-indigo-50/90 via-fuchsia-50/50 to-amber-50/80 p-6 shadow-lg md:p-10">
+    <p class="text-xs font-bold uppercase tracking-widest text-indigo-600">{g.title}</p>
+    <h1 class="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">{u.title}</h1>
+    <p class="mt-2 text-lg text-slate-600">{u.titleTr}</p>
+    {u.mebTheme && (
+      <p class="mt-3 inline-block rounded-full bg-teal-100 px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-teal-900">
+        MEB Tema {u.mebTheme}
+        {u.mebThemeTitle ? ` · ${u.mebThemeTitle}` : ''}
+      </p>
+    )}
+    <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">{u.summary}</p>
+  </header>
+
+  <UnitView client:load unit={u} grade={grade!} gradeTitle={g.title} />
+</Layout>

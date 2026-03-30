@@ -1,0 +1,52 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import LgsReading from '../../components/react/LgsReading.tsx';
+import ClozeLgs from '../../components/react/ClozeLgs.tsx';
+import practice from '../../../content/lgs/practiceQuestions.json';
+import links from '../../../content/lgs/officialLinks.json';
+
+const blocks = practice.questions;
+const cloze = practice.clozeSets[0];
+---
+
+<Layout title="LGS Format Soruları ve Kaynaklar" description="Özgün format soruları ve resmi sınav kaynaklarına bağlantılar.">
+  <nav class="mb-6 text-sm text-slate-500">
+    <a href="/" class="hover:text-indigo-600">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href="/lgs" class="hover:text-indigo-600">LGS</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Format & kaynaklar</span>
+  </nav>
+
+  <h1 class="font-display text-3xl font-bold text-slate-900">{practice.title}</h1>
+  <p class="mt-3 max-w-3xl text-slate-600">{practice.note}</p>
+
+  <section class="mt-12">
+    <h2 class="font-display text-2xl font-bold text-slate-900">Okuma parçaları (çoktan seçmeli)</h2>
+    <div class="mt-6">
+      <LgsReading client:load blocks={blocks} />
+    </div>
+  </section>
+
+  <section class="mt-16">
+    <ClozeLgs client:load set={cloze} />
+  </section>
+
+  <section class="mt-16 rounded-3xl border border-slate-200/80 bg-white/90 p-8">
+    <h2 class="font-display text-2xl font-bold text-slate-900">{links.title}</h2>
+    <p class="mt-2 text-slate-600">{links.description}</p>
+    <ul class="mt-6 space-y-4">
+      {
+        links.links.map((l) => (
+          <li>
+            <a href={l.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-700 hover:underline">
+              {l.title}
+            </a>
+            <p class="text-sm text-slate-600">{l.descriptionTr}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-8 text-sm text-slate-500">{links.disclaimerTr}</p>
+  </section>
+</Layout>

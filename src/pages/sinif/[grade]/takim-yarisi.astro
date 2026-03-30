@@ -1,0 +1,33 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import TeamQuizRace from '../../../components/react/TeamQuizRace.tsx';
+import { getAllGradePaths, getDenemeQuestionPool, getGrade } from '../../../lib/content';
+
+export function getStaticPaths() {
+  return getAllGradePaths();
+}
+
+const { grade } = Astro.params;
+const data = getGrade(grade!);
+const pool = getDenemeQuestionPool(grade!);
+if (!data) throw new Error('Invalid grade');
+---
+
+<Layout title={`Takım yarışı · ${grade}. Sınıf`} description="İki takım sırayla cevaplar; karışık sorular, doğru/yanlış gerekçesi.">
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-indigo-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href={`/sinif/${grade}`} class="text-indigo-700 hover:underline">{grade}. Sınıf</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Takım yarışı</span>
+  </nav>
+
+  <h1 class="font-display text-3xl font-bold text-slate-900 md:text-4xl">İki takım test yarışı</h1>
+  <p class="mt-3 max-w-2xl text-lg text-slate-600">
+    {data.title} — sorular karışık; tek tek sırayla <strong>Takım A</strong> ve <strong>Takım B</strong> cevaplar. Doğru şık puan getirir. Takım adlarını kutudan değiştirebilirsiniz.
+  </p>
+
+  <div class="touch-pad mt-10 max-w-3xl">
+    <TeamQuizRace client:load grade={grade!} pool={pool} pickCount={12} />
+  </div>
+</Layout>

@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="LGS Merkezi" description="LGS İngilizce kelimeler, format soruları ve resmi kaynak bağlantıları.">
+  <nav class="mb-6 text-sm text-slate-500">
+    <a href="/" class="hover:text-indigo-600">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">LGS Merkezi</span>
+  </nav>
+
+  <header class="mb-12 max-w-2xl">
+    <h1 class="font-display text-4xl font-bold text-slate-900">LGS Merkezi</h1>
+    <p class="mt-4 text-lg text-slate-600">
+      Kelime çalışması, okuma/dinleme tipi format soruları ve geçmiş yıllar için resmi kaynak bağlantıları — tam sınav kopyası yerine özgün örnek ve yönlendirme.
+    </p>
+  </header>
+
+  <div class="grid gap-6 md:grid-cols-2">
+    <a
+      href="/lgs/kelimeler"
+      class="rounded-2xl border border-slate-200/80 bg-white/90 p-8 shadow-[var(--shadow-soft)] transition hover:-translate-y-1 hover:border-indigo-200"
+    >
+      <h2 class="font-display text-2xl font-semibold text-slate-900">LGS kelimeleri</h2>
+      <p class="mt-3 text-slate-600">Kategori bazlı kelime kartları ve örnek cümleler.</p>
+      <span class="mt-6 inline-block text-sm font-semibold text-indigo-600">Aç →</span>
+    </a>
+    <a
+      href="/lgs/gecmis-sorular"
+      class="rounded-2xl border border-slate-200/80 bg-white/90 p-8 shadow-[var(--shadow-soft)] transition hover:-translate-y-1 hover:border-indigo-200"
+    >
+      <h2 class="font-display text-2xl font-semibold text-slate-900">Format soruları & kaynaklar</h2>
+      <p class="mt-3 text-slate-600">Özgün parça soruları, boşluk doldurma ve ÖSYM/MEB bağlantıları.</p>
+      <span class="mt-6 inline-block text-sm font-semibold text-indigo-600">Aç →</span>
+    </a>
+  </div>
+
+  <section class="mt-16 rounded-3xl border border-indigo-200/80 bg-indigo-50/60 p-8">
+    <h2 class="font-display text-xl font-bold text-indigo-950">Çalışma önerisi</h2>
+    <ol class="mt-4 list-decimal space-y-2 pl-5 text-slate-700">
+      <li>Her hafta 20–30 yeni kelimeyi kartlarla tekrarlayın.</li>
+      <li>Parça sorularında önce başlık ve ilk paragrafı okuyun (LGS stratejisi).</li>
+      <li>Resmi geçmiş yıl materyalleri için aşağıdaki bağlantıları kullanın.</li>
+    </ol>
+  </section>
+</Layout>

@@ -1,0 +1,3355 @@
+{
+  "biographies": {
+    "summaryOverride": "Biyografiler ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Biyografiler temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Biyografiler — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "Famous Lives",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. Many students enjoy reading biographies. A biography tells the true story of a persons life. You can learn how famous people faced challenges. Good readers look for dates, places and important events. Practise summarising each paragraph in one sentence.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Biyografiler — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "appearance-personality": {
+    "summaryOverride": "Görünüş ve kişilik ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Görünüş ve kişilik temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Görünüş ve kişilik — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "Describing People",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. When we describe people, we use adjectives for appearance and personality. We say tall, friendly, shy or outgoing. Remember: He is kind describes personality; He has blue eyes describes appearance. Use linking words like and, but, because in your sentences.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Görünüş ve kişilik — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "planets": {
+    "summaryOverride": "Gezegenler ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Gezegenler temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Gezegenler — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "The Solar System",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. The solar system has the Sun and eight planets. Scientists use telescopes to study space. Some planets are very hot and some are very cold. Reading science texts, look for numbers and comparisons. Never believe everything you read online without checking reliable sources.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Gezegenler — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "environment": {
+    "summaryOverride": "Çevre ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Çevre temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Çevre — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "Protect Our Earth",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. Our environment needs protection. We should reduce waste and save energy. Many schools organise recycling projects. In exams, you may see texts about climate, animals or clean cities. Always find the writers main message before you choose an answer.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Çevre — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "public-buildings-7": {
+    "summaryOverride": "Kamu binaları ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Kamu binaları temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Kamu binaları — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "City Services",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. Cities have many public buildings such as hospitals, libraries and town halls. You may need to ask for directions politely. Could you tell me where the post office is? is a good sentence. Maps and signs help visitors find places quickly.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Kamu binaları — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "dreams": {
+    "summaryOverride": "Rüyalar ve hedefler ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Rüyalar ve hedefler temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Rüyalar ve hedefler — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "Dreams and Goals",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. Teenagers often talk about dreams for the future. Some want to be engineers or doctors. Others dream of travelling abroad. Use going to and will for plans, but remember time words like next year or soon. Small steps help big dreams come true.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Rüyalar ve hedefler — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  },
+  "celebrations": {
+    "summaryOverride": "Kutlamalar ünitesi: MEB ortaokul İngilizce çerçevesinde kelime, yapı ve LGS tipi metin becerileri.",
+    "outcomesTr": [
+      "Kutlamalar temasıyla ilişkili dilbilgisi ve kelime öğrenir.",
+      "Metin içinde ana fikir ve detay ayırımı yapar.",
+      "Okul ve günlük hayat bağlamında iletişim kurar."
+    ],
+    "grammarTopics": [
+      "Tense review in context",
+      "Modal verbs",
+      "Word formation (introduction)",
+      "Reading strategies"
+    ],
+    "grammarNotes": [
+      {
+        "title": "Kutlamalar — dilbilgisi",
+        "body": "Bu ünitede cümle içinde zaman, modal ve bağlaçlar tekrar edilir; LGS sorularında parça bütünlüğüne dikkat edin.",
+        "bullets": [
+          "Örnek: should / must / Present Perfect"
+        ]
+      },
+      {
+        "title": "Okuma stratejisi",
+        "body": "Önce başlık ve ilk paragraf, sonra sorulara dönün.",
+        "bullets": [
+          "Underline key words.",
+          "Eliminate wrong options."
+        ]
+      }
+    ],
+    "vocabularyExtra": [
+      {
+        "word": "achievement",
+        "meaning": "başarı",
+        "example": "Hard work leads to achievement."
+      },
+      {
+        "word": "challenge",
+        "meaning": "zorluk, meydan okuma",
+        "example": "Learning English is a challenge."
+      },
+      {
+        "word": "opportunity",
+        "meaning": "fırsat",
+        "example": "School gives many opportunities."
+      },
+      {
+        "word": "responsible",
+        "meaning": "sorumlu",
+        "example": "Be responsible for your homework."
+      },
+      {
+        "word": "community",
+        "meaning": "toplum",
+        "example": "We help our community."
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık",
+        "example": "Teenagers want more independence."
+      }
+    ],
+    "listening": {
+      "title": "Festivals and Traditions",
+      "transcript": "In class, we connect this topic with MEB outcomes and exam strategies. We also practise finding the main idea and supporting details. Different cultures celebrate special days in different ways. People cook special food, wear traditional clothes and meet family. In Turkey, many families celebrate holidays together. When you read about celebrations, notice past and present verbs.",
+      "questions": [
+        {
+          "question": "What do we connect the topic with?",
+          "options": [
+            "Only games",
+            "MEB outcomes and exam strategies",
+            "Only music",
+            "Only history"
+          ],
+          "correct": 1,
+          "explanationTr": "ilk cümlede açık.",
+          "tags": []
+        },
+        {
+          "question": "What do we practise finding?",
+          "options": [
+            "Only jokes",
+            "The main idea and supporting details",
+            "Only pictures",
+            "Only titles"
+          ],
+          "correct": 1,
+          "explanationTr": "ikinci cümle.",
+          "tags": []
+        },
+        {
+          "question": "Who is this advice mainly for?",
+          "options": [
+            "Only parents",
+            "Students in school",
+            "Only tourists",
+            "Only doctors"
+          ],
+          "correct": 1,
+          "explanationTr": "class / school context.",
+          "tags": []
+        },
+        {
+          "question": "Which exam skill is mentioned?",
+          "options": [
+            "Drawing only",
+            "Finding supporting details in reading",
+            "Cooking",
+            "Driving"
+          ],
+          "correct": 1,
+          "explanationTr": "supporting details.",
+          "tags": []
+        }
+      ]
+    },
+    "roleplayScenarios": [
+      {
+        "title": "Kutlamalar — tartışma",
+        "contextTr": "Ünite konusunda iki görüş paylaşın.",
+        "roleA": "A: bir fikir söyleyin (I think ...). B: katılın veya nazikçe karşı çıkın.",
+        "roleB": [
+          "I think ... because ...",
+          "I see your point, but ..."
+        ],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "LGS formatı — kısa cevap",
+        "contextTr": "Öğretmen gibi bir soru sorun; arkadaşınız 2 cümleyle cevaplasın.",
+        "roleA": "Wh- veya Yes/No sorusu kullanın.",
+        "roleB": [
+          "What would you do if ...?",
+          "Could you explain ...?"
+        ],
+        "timeLimitSec": 120
+      }
+    ],
+    "grammarQuizzesExtra": [
+      {
+        "question": "Choose the sentence with NO mistake.",
+        "options": [
+          "He go to school.",
+          "He goes to school.",
+          "He going to school.",
+          "He is go to school."
+        ],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil + -s.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "The weather was terrible yesterday. I did not know the word \"terrible\", so I looked it up in the dictionary.",
+        "question": "I _______ understand this word in the text.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "correct": 0,
+        "explanationTr": "I don't understand.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "______ there any mistakes in your homework?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct": 1,
+        "explanationTr": "Are there + çoğul.",
+        "tags": []
+      },
+      {
+        "question": "She _______ her room every Saturday.",
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "is clean"
+        ],
+        "correct": 1,
+        "explanationTr": "She + cleans.",
+        "tags": []
+      },
+      {
+        "question": "We _______ late because of the traffic yesterday.",
+        "options": [
+          "are",
+          "were",
+          "was",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "Yesterday → were.",
+        "tags": []
+      },
+      {
+        "question": "______ you like to tell us your opinion?",
+        "options": [
+          "Do",
+          "Would",
+          "Are",
+          "Have"
+        ],
+        "correct": 1,
+        "explanationTr": "Would you like...",
+        "tags": []
+      },
+      {
+        "sceneEmoji": "🚫📷",
+        "sceneDescriptionTr": "Müze girişinde duvarda uyarı tabelası: büyük harflerle \"NO PHOTOS\" yazıyor.",
+        "question": "The sign says you _______ take photos here.",
+        "options": [
+          "must",
+          "mustn't",
+          "should",
+          "could"
+        ],
+        "correct": 1,
+        "explanationTr": "mustn't.",
+        "tags": ["scene_text"]
+      },
+      {
+        "question": "This place is _______ than it was five years ago.",
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
+        "correct": 1,
+        "explanationTr": "cleaner than.",
+        "tags": []
+      },
+      {
+        "question": "I have _______ this topic in class before.",
+        "options": [
+          "study",
+          "studied",
+          "studies",
+          "studying"
+        ],
+        "correct": 1,
+        "explanationTr": "have studied.",
+        "tags": []
+      },
+      {
+        "question": "Choose the correct question word: ______ do you usually practise English?",
+        "options": [
+          "What",
+          "How often",
+          "Where",
+          "Who"
+        ],
+        "correct": 1,
+        "explanationTr": "How often.",
+        "tags": []
+      },
+      {
+        "question": "They _______ watching a documentary at the moment.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct": 1,
+        "explanationTr": "They are watching.",
+        "tags": []
+      },
+      {
+        "question": "You _______ be polite when you ask for help.",
+        "options": [
+          "mustn't",
+          "should",
+          "can't",
+          "might not"
+        ],
+        "correct": 1,
+        "explanationTr": "should.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Our school has a new club this year. Students can join the reading club and share books. The teacher says reading helps us learn new words and ideas. Every Friday, we meet for thirty minutes and talk about what we read.",
+        "question": "The text is mainly about _______.",
+        "options": [
+          "grammar rules only",
+          "a school reading club and why reading helps",
+          "only numbers",
+          "only names"
+        ],
+        "correct": 1,
+        "explanationTr": "Ana fikir: yeni okuma kulübü ve okumanın faydası.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is a polite request?",
+        "options": [
+          "Help me now!",
+          "Could you help me, please?",
+          "You help!",
+          "Give me!"
+        ],
+        "correct": 1,
+        "explanationTr": "Could you... please.",
+        "tags": []
+      }
+    ],
+    "vocabQuizzes": [
+      {
+        "question": "'Season' means _______.",
+        "options": [
+          "mevsim",
+          "hava durumu ekipmanı",
+          "tatil",
+          "rüzgâr"
+        ],
+        "correct": 0,
+        "explanationTr": "Season = mevsim.",
+        "tags": []
+      },
+      {
+        "question": "Choose the closest meaning for 'probably'.",
+        "options": [
+          "kesinlikle",
+          "muhtemelen",
+          "asla",
+          "hemen"
+        ],
+        "correct": 1,
+        "explanationTr": "probably = muhtemelen.",
+        "tags": []
+      },
+      {
+        "question": "Which word is a noun?",
+        "options": [
+          "quickly",
+          "happy",
+          "happiness",
+          "happily"
+        ],
+        "correct": 2,
+        "explanationTr": "happiness isim.",
+        "tags": []
+      },
+      {
+        "question": "'Environment' = _______.",
+        "options": [
+          "eğlence",
+          "çevre",
+          "hükümet",
+          "spor"
+        ],
+        "correct": 1,
+        "explanationTr": "Environment = çevre.",
+        "tags": []
+      },
+      {
+        "question": "'Journey' often means _______.",
+        "options": [
+          "yemek",
+          "yolculuk",
+          "ders",
+          "sınav"
+        ],
+        "correct": 1,
+        "explanationTr": "Journey = yolculuk.",
+        "tags": []
+      },
+      {
+        "question": "'Communication' = _______.",
+        "options": [
+          "ulaşım",
+          "iletişim",
+          "tatil",
+          "bilim"
+        ],
+        "correct": 1,
+        "explanationTr": "Communication = iletişim.",
+        "tags": []
+      },
+      {
+        "question": "Which is an adjective?",
+        "options": [
+          "quickly",
+          "beauty",
+          "beautiful",
+          "beautify"
+        ],
+        "correct": 2,
+        "explanationTr": "beautiful sıfat.",
+        "tags": []
+      },
+      {
+        "question": "'Rights' in 'human rights' means _______.",
+        "options": [
+          "sağ taraf",
+          "haklar",
+          "kurallar",
+          "cezalar"
+        ],
+        "correct": 1,
+        "explanationTr": "rights = haklar.",
+        "tags": []
+      }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence gives advice?",
+        "options": [
+          "You must smoke here.",
+          "You should read the instructions first.",
+          "You are stupid.",
+          "Shut up!"
+        ],
+        "correct": 1,
+        "explanationTr": "You should... tavsiye.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the example.",
+        "readingPassage": "Writers often use order words to show steps in a process or story. For example: \"First, we prepare materials. Then, we follow instructions. Finally, we check our work.\"",
+        "question": "Which option completes the text logically? \"First, ... Then, ... Finally, ...\"",
+        "options": [
+          "First we discuss. Then we vote. Finally we decide.",
+          "Finally we start. Then we sleep.",
+          "Then we first.",
+          "First finally then."
+        ],
+        "correct": 0,
+        "explanationTr": "Sıralama bağlaçları.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "What is the purpose of a topic sentence in a paragraph?",
+        "options": [
+          "To list random words",
+          "To introduce the main idea",
+          "To say goodbye",
+          "To write the title only"
+        ],
+        "correct": 1,
+        "explanationTr": "Topic sentence = ana fikir.",
+        "tags": []
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Last week, our class visited a museum. The guide said the oldest building was 200 years old.",
+        "question": "In LGS reading, \"according to the text\" means you should _______.",
+        "options": [
+          "use your imagination only",
+          "find evidence in the passage",
+          "translate every word",
+          "ignore the passage"
+        ],
+        "correct": 1,
+        "explanationTr": "Metne dayalı cevap.",
+        "tags": ["reading"]
+      },
+      {
+        "question": "Which is NOT appropriate in formal writing?",
+        "options": [
+          "Hey guys!!!",
+          "First, we should analyse the data.",
+          "In conclusion, ...",
+          "Furthermore, ..."
+        ],
+        "correct": 0,
+        "explanationTr": "Resmi yazıda informal hey.",
+        "tags": []
+      }
+    ]
+  }
+}

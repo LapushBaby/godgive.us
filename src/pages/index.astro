@@ -1,0 +1,88 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Simply Learn English" description="6, 7, 8. sınıf İngilizce — sınıfını seç.">
+  <section
+    class="relative overflow-hidden rounded-[2rem] border border-white/20 bg-gradient-to-br from-indigo-600 via-violet-600 to-teal-600 px-6 py-20 text-white shadow-2xl shadow-indigo-900/20 dark:border-indigo-500/20 dark:from-indigo-950 dark:via-violet-950 dark:to-teal-950 dark:shadow-black/40 md:py-28"
+  >
+    <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-white/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-teal-300/20 blur-3xl dark:bg-teal-500/10"></div>
+    <div
+      class="pointer-events-none absolute right-8 top-12 flex gap-2 opacity-60 md:right-16"
+      aria-hidden="true"
+    >
+      <span class="h-2 w-2 rounded-full bg-white/90"></span>
+      <span class="h-2 w-2 rounded-full bg-white/50"></span>
+      <span class="h-2 w-2 rounded-full bg-white/30"></span>
+    </div>
+    <div class="relative mx-auto max-w-3xl text-center">
+      <p class="text-xs font-bold uppercase tracking-[0.35em] text-indigo-100/95 dark:text-indigo-300/90">
+        MEB ortaokul · 2025–2026
+      </p>
+      <h1 class="mt-5 font-display text-4xl font-black tracking-tight md:text-6xl">Simply Learn English</h1>
+      <p class="mt-6 text-lg text-indigo-100/95 dark:text-indigo-200/90 md:text-xl">
+        Sınıfını seç; ünite bazlı konu anlatımı, kelimeler, oyunlar, roleplay ve testler aynı çatı altında.
+      </p>
+      <p class="mt-4 text-sm text-indigo-200/85 dark:text-indigo-300/70">
+        Akıllı tahta ve dokunmatik ekran için büyük dokunma alanları.
+      </p>
+
+      <div class="mt-14 grid max-w-2xl gap-4 sm:mx-auto">
+        <a
+          href="/sinif/6"
+          class="group flex min-h-[72px] items-center gap-4 rounded-2xl bg-white px-8 py-5 text-xl font-black text-indigo-900 shadow-xl transition hover:scale-[1.01] dark:bg-slate-100 dark:text-indigo-950 touch-manipulation"
+        >
+          <span
+            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-100 font-display text-lg font-black text-indigo-700 dark:bg-indigo-200"
+            >6</span
+          >
+          <span>6. Sınıf</span>
+        </a>
+        <a
+          href="/sinif/7"
+          class="group flex min-h-[72px] items-center gap-4 rounded-2xl border-2 border-white/35 bg-white/10 px-8 py-5 text-xl font-black text-white backdrop-blur transition hover:bg-white/20 dark:border-white/20 dark:bg-white/5"
+        >
+          <span
+            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/25 font-display text-lg font-black text-white ring-1 ring-white/30"
+            >7</span
+          >
+          <span>7. Sınıf</span>
+        </a>
+        <a
+          href="/sinif/8"
+          class="group flex min-h-[72px] items-center gap-4 rounded-2xl border-2 border-white/35 bg-white/10 px-8 py-5 text-xl font-black text-white backdrop-blur transition hover:bg-white/20 dark:border-white/20 dark:bg-white/5"
+        >
+          <span
+            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/25 font-display text-lg font-black text-white ring-1 ring-white/30"
+            >8</span
+          >
+          <span>8. Sınıf</span>
+        </a>
+      </div>
+
+      <div class="mt-12 flex flex-wrap justify-center gap-3 text-sm">
+        <a
+          href="/sinavlar"
+          class="rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 font-semibold text-white backdrop-blur transition hover:bg-white/20 touch-manipulation"
+          >Sınavlar &amp; denemeler</a
+        >
+        <a
+          href="/lgs"
+          class="rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 font-semibold text-white backdrop-blur transition hover:bg-white/20 touch-manipulation"
+          >LGS Merkezi</a
+        >
+        <a
+          href="/konusma"
+          class="rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 font-semibold text-white backdrop-blur transition hover:bg-white/20 touch-manipulation"
+          >Konuşma pratiği</a
+        >
+        <a
+          href="/oyunlar"
+          class="rounded-xl border border-white/25 bg-white/10 px-5 py-2.5 font-semibold text-white backdrop-blur transition hover:bg-white/20 touch-manipulation"
+          >Oyun alanı</a
+        >
+      </div>
+    </div>
+  </section>
+</Layout>

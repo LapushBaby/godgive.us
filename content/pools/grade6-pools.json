@@ -1,0 +1,491 @@
+{
+  "life": {
+    "outcomesTr": [
+      "Günlük rutinleri ve alışkanlıkları sözlü ve yazılı anlatır.",
+      "Present Simple ile olumlu/olumsuz/soru cümleleri kurar.",
+      "Sıklık zarflarını (always, usually, often, sometimes, never) bağlama uygun kullanır."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Present Simple: zaman ve kullanım",
+        "body": "Present Simple; alışkanlıklar, genel doğrular ve düzenli tekrarlanan eylemler için kullanılır. Türkçede geniş zamanın karşılığıdır; fiilin üçüncü tekil şahısta -s/-es eki kritiktir.",
+        "bullets": [
+          "Olumlu: I play / She plays",
+          "Olumsuz: I don't play / She doesn't play",
+          "Soru: Do you play? / Does she play?"
+        ]
+      },
+      {
+        "title": "Sıklık zarfları (frequency adverbs)",
+        "body": "Genelde sıklık zarfları asıl fiilden önce, 'to be' fiilinden sonra gelir: I usually walk. She is always kind.",
+        "bullets": ["always → en sık", "usually / often / sometimes", "never → hiç (olumsuz anlam güçlenir)"]
+      },
+      {
+        "title": "Wh- soruları",
+        "body": "What time, Where, Why, How often gibi soru kelimeleri + do/does + özne + fiil yalın sırası ile kurulur.",
+        "bullets": ["What time do you start?", "Where does your family live?"]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "brush", "meaning": "fırçalamak", "example": "I brush my teeth twice a day." },
+      { "word": "homework", "meaning": "ödev", "example": "I do my homework after dinner." },
+      { "word": "online", "meaning": "çevrimiçi", "example": "We sometimes study online." },
+      { "word": "parents", "meaning": "ebeveynler", "example": "My parents work in Balıkesir." },
+      { "word": "subject", "meaning": "ders", "example": "English is my favourite subject." },
+      { "word": "timetable", "meaning": "ders programı", "example": "Check the timetable for Friday." },
+      { "word": "uniform", "meaning": "üniforma", "example": "We wear a uniform at school." },
+      { "word": "neighbour", "meaning": "komşu", "example": "Our neighbour is very friendly." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "My brother _______ football every Sunday.", "options": ["play", "plays", "playing", "is play"], "correct": 1, "explanationTr": "He + plays.", "tags": ["present_simple"] },
+      { "question": "They _______ TV after dinner.", "options": ["doesn't watch", "don't watch", "not watch", "isn't watch"], "correct": 1, "explanationTr": "They + don't + V1.", "tags": ["negative"] },
+      { "question": "______ your sister like music?", "options": ["Do", "Does", "Is", "Are"], "correct": 1, "explanationTr": "Üçüncü tekil soruda Does.", "tags": ["questions"] },
+      { "question": "We _______ to the cinema very often.", "options": ["go", "goes", "going", "gos"], "correct": 0, "explanationTr": "We + V1.", "tags": ["present_simple"] },
+      { "question": "She _______ her room on Saturdays.", "options": ["cleans", "clean", "cleaning", "are cleaning"], "correct": 0, "explanationTr": "She + V+s.", "tags": ["present_simple"] },
+      { "question": "I _______ understand this exercise.", "options": ["don't", "doesn't", "not", "isn't"], "correct": 0, "explanationTr": "I + don't.", "tags": ["negative"] },
+      { "question": "What _______ you do in your free time?", "options": ["do", "does", "are", "is"], "correct": 0, "explanationTr": "What do you...", "tags": ["questions"] },
+      { "question": "He _______ plays computer games. (0% sıklık)", "options": ["always", "usually", "never", "often"], "correct": 2, "explanationTr": "never = hiç.", "tags": ["frequency"] },
+      { "question": "The lesson _______ at nine o'clock.", "options": ["start", "starts", "starting", "are starting"], "correct": 1, "explanationTr": "The lesson + starts.", "tags": ["present_simple"] },
+      { "question": "______ we meet at the bus stop?", "options": ["Do", "Does", "Are", "Is"], "correct": 0, "explanationTr": "We + Do.", "tags": ["questions"] },
+      { "question": "My friends _______ live in this city.", "options": ["don't", "doesn't", "isn't", "aren't"], "correct": 0, "explanationTr": "Friends (çoğul) + don't.", "tags": ["negative"] },
+      { "question": "How often _______ you visit your grandparents?", "options": ["do", "does", "are", "is"], "correct": 0, "explanationTr": "How often + do you...", "tags": ["questions"] },
+      { "question": "My dad _______ the newspaper every morning.", "options": ["read", "reads", "reading", "is read"], "correct": 1, "explanationTr": "Üçüncü tekil + reads.", "tags": ["present_simple"] },
+      { "question": "______ they live in this neighbourhood?", "options": ["Do", "Does", "Are", "Is"], "correct": 0, "explanationTr": "They + Do.", "tags": ["questions"] },
+      { "question": "The bus _______ at eight o'clock.", "options": ["leave", "leaves", "leaving", "is leave"], "correct": 1, "explanationTr": "The bus + leaves.", "tags": ["present_simple"] },
+      { "question": "I _______ tired on Fridays because I have PE.", "options": ["am", "is", "are", "be"], "correct": 0, "explanationTr": "I + am.", "tags": ["be"] },
+      { "question": "We _______ go swimming in winter. It's too cold.", "options": ["always", "often", "usually", "never"], "correct": 3, "explanationTr": "Kışın yüzmüyoruz → never.", "tags": ["frequency"] },
+      { "question": "______ does your English lesson start?", "options": ["How often", "What time", "How long", "How many"], "correct": 1, "explanationTr": "Saat sorusu → What time.", "tags": ["wh"] },
+      { "question": "He _______ not like noisy places.", "options": ["do", "does", "is", "are"], "correct": 1, "explanationTr": "He doesn't.", "tags": ["negative"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Routine' kelimesinin anlamı en yakın olarak hangisidir?", "options": ["rastgele", "günlük düzen", "tatil", "ders"], "correct": 1, "explanationTr": "Routine = rutin, program." },
+      { "question": "Choose the best Turkish meaning for 'weekend'.", "options": ["hafta içi", "hafta sonu", "tatil günü", "mesai"], "correct": 1, "explanationTr": "Weekend = hafta sonu." },
+      { "question": "'Hobby' means _______.", "options": ["meslek", "hobi", "ders", "sınav"], "correct": 1, "explanationTr": "Hobby = hobi." },
+      { "question": "Which word fits: I eat _______ at 7:30 every day.", "options": ["lunch", "breakfast", "midnight snack", "dinner"], "correct": 1, "explanationTr": "Sabah 7:30 = breakfast." },
+      { "question": "'Early' zıt anlamlısı bağlamda genelde _______.", "options": ["fast", "late", "quick", "soon"], "correct": 1, "explanationTr": "Early ↔ late." },
+      { "question": "'Subject' okul bağlamında ne demektir?", "options": ["konu / ders", "sınav", "not", "ödev"], "correct": 0, "explanationTr": "Subject = ders." },
+      { "question": "Choose: She is _______ for school. (not late)", "options": ["late", "early", "slow", "lazy"], "correct": 1, "explanationTr": "Erken = early." },
+      { "question": "'Parents' = _______.", "options": ["öğretmenler", "ebeveynler", "komşular", "kardeşler"], "correct": 1, "explanationTr": "Parents = anne-baba." },
+      { "question": "'Alarm clock' genelde ne için kullanılır?", "options": ["kitap okumak", "uyanmak için saat", "spor yapmak", "yemek pişirmek"], "correct": 1, "explanationTr": "Alarm clock = çalar saat." },
+      { "question": "'Neighbour' = _______.", "options": ["akraba", "komşu", "misafir", "öğretmen"], "correct": 1, "explanationTr": "Neighbour = komşu." },
+      { "question": "Choose the best meaning for 'timetable'.", "options": ["sıra", "ders programı", "sınav notu", "tatil"], "correct": 1, "explanationTr": "Timetable = ders programı." },
+      { "question": "'Uniform' okul bağlamında _______.", "options": ["sıra", "üniforma", "forma (spor)", "önlük"], "correct": 1, "explanationTr": "School uniform = okul üniforması." },
+      { "question": "'Online' = _______.", "options": ["yüz yüze", "çevrimiçi", "yavaş", "sessiz"], "correct": 1, "explanationTr": "Online = çevrimiçi." }
+    ],
+    "examQuestions": [
+      {
+        "question": "According to typical school life texts, which activity is most common in the morning routine?",
+        "options": ["Going to bed", "Having breakfast", "Watching a film at midnight", "Shopping for clothes"],
+        "correct": 1,
+        "explanationTr": "Sabah rutininde kahvaltı tipik örnektir."
+      },
+      {
+        "question": "Which sentence uses a frequency adverb correctly?",
+        "options": ["I always am tired.", "I am always tired.", "Always I am tired.", "I tired always am."],
+        "correct": 1,
+        "explanationTr": "Always genelde be fiilinden sonra gelir."
+      },
+      {
+        "question": "What is the best question to ask about someone's habit?",
+        "options": ["What time is it?", "How often do you read books?", "Where is the library?", "Who is your teacher?"],
+        "correct": 1,
+        "explanationTr": "Alışkanlık için How often uygundur."
+      },
+      {
+        "question": "Choose the correct negative sentence.",
+        "options": ["She don't like tea.", "She doesn't like tea.", "She doesn't likes tea.", "She not like tea."],
+        "correct": 1,
+        "explanationTr": "Doesn't + V1."
+      },
+      {
+        "question": "In Present Simple, third person singular verbs usually take _______.",
+        "options": ["-ing", "-s / -es", "-ed", "to + V1"],
+        "correct": 1,
+        "explanationTr": "Üçüncü tekil -s/-es."
+      },
+      {
+        "question": "Which sentence talks about a habit?",
+        "options": ["I am eating now.", "I eat breakfast at 7 every day.", "I ate breakfast yesterday.", "I will eat breakfast tomorrow."],
+        "correct": 1,
+        "explanationTr": "Her gün = alışkanlık, Present Simple."
+      },
+      {
+        "question": "Choose the correct word order for a frequency adverb with 'be'.",
+        "options": ["She always is kind.", "She is always kind.", "Always she is kind.", "She kind is always."],
+        "correct": 1,
+        "explanationTr": "always, be fiilinden sonra gelir."
+      },
+      {
+        "question": "What is the opposite of 'early' in a school context?",
+        "options": ["fast", "late", "quick", "soon"],
+        "correct": 1,
+        "explanationTr": "Early ↔ late."
+      },
+      {
+        "question": "Which question asks about frequency?",
+        "options": ["What time is it?", "How often do you practise English?", "Where is your school?", "Who is your friend?"],
+        "correct": 1,
+        "explanationTr": "How often = sıklık."
+      },
+      {
+        "question": "He _______ his teeth every morning and evening.",
+        "options": ["brush", "brushes", "brushing", "is brush"],
+        "correct": 1,
+        "explanationTr": "He + brushes."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "Who does Ayşe walk to school with?",
+        "options": ["Her cousin", "Her brother", "Her teacher", "Alone"],
+        "correct": 1,
+        "explanationTr": "Metinde 'with my brother' denir."
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "What does Ayşe usually do after school?",
+        "options": ["She plays football.", "She does her homework.", "She goes shopping.", "She watches TV all evening."],
+        "correct": 1,
+        "explanationTr": "Metinde 'usually do my homework'."
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "On school nights, Ayşe _______.",
+        "options": ["always goes to bed late", "never goes to bed late", "sometimes goes to bed late", "doesn't sleep"],
+        "correct": 1,
+        "explanationTr": "'I never go to bed late on school nights.'"
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "What does Ayşe do first in her morning routine (before school)?",
+        "options": ["She chats online.", "She brushes her teeth and has breakfast.", "She does homework.", "She goes to the cinema."],
+        "correct": 1,
+        "explanationTr": "Metinde önce brush teeth ve breakfast."
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "In the evening, Ayşe sometimes _______.",
+        "options": ["only sleeps", "reads a book or chats with friends online", "plays basketball", "cooks dinner for her parents"],
+        "correct": 1,
+        "explanationTr": "Metinde 'read a book or chat with friends online'."
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "The text is mainly about _______.",
+        "options": ["Ayşe's favourite film", "Ayşe's daily routine", "Ayşe's holiday plans", "Ayşe's school subjects only"],
+        "correct": 1,
+        "explanationTr": "Günlük rutin anlatılıyor."
+      },
+      {
+        "readingPassageTitle": "Read the text.",
+        "readingPassage": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "question": "Which activity is NOT mentioned?",
+        "options": ["Walking to school", "Brushing teeth", "Playing the piano", "Doing homework"],
+        "correct": 2,
+        "explanationTr": "Piyano metinde yok."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "School Day Interview",
+        "contextTr": "Bir arkadaşınızın gününü öğrenin; Present Simple soruları sorun.",
+        "roleA": "You are a reporter for the school blog. Ask three questions about your friend's routine (wake up time, lunch, free time).",
+        "roleB": "Answer with full sentences. Use always/usually/sometimes/never once.",
+        "usefulPhrases": ["What time do you...?", "How often do you...?", "I usually ...", "I never ..."],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Family Rules",
+        "contextTr": "Ev kuralları hakkında konuşun (Present Simple).",
+        "roleA": "Tell your partner two rules in your home (use We must / We don't...).",
+        "roleB": "Respond and compare: say one similar and one different rule.",
+        "usefulPhrases": ["We must ...", "We don't ...", "My parents always ...", "That's the same in my house."],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "After-school Clubs",
+        "contextTr": "Hangi günlerde hangi kulüplere gittiğinizi konuşun.",
+        "roleA": "Invite your friend to join an English club. Ask what they do on Tuesdays and Thursdays.",
+        "roleB": "Accept or explain you are busy. Talk about your weekly plan in two sentences.",
+        "usefulPhrases": ["Would you like to join...?", "On Tuesdays I ...", "I'm sorry, I can't because ..."],
+        "timeLimitSec": 120
+      }
+    ]
+  },
+  "yummy-breakfast": {
+    "outcomesTr": [
+      "Yiyecek-içecek kelimelerini bağlamda kullanır.",
+      "Sayılabilen ve sayılamayan isimlerle some/any ayrımına dikkat eder.",
+      "Basit talimat cümleleri (imperative) üretir."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Some / any / a / an",
+        "body": "Olumlu cümlelerde çoğunlukla some; soru ve olumsuzlarda any kullanımı yaygındır. a/an tekil sayılabilen isimlerle kullanılır.",
+        "bullets": ["Would you like some water?", "We don't have any bread.", "an egg / a sandwich"]
+      },
+      {
+        "title": "How much / How many",
+        "body": "How many + çoğul sayılabilen; How much + sayılamayan isim veya miktar.",
+        "bullets": ["How many apples?", "How much milk?"]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "slice", "meaning": "dilim", "example": "A slice of bread, please." },
+      { "word": "butter", "meaning": "tereyağı", "example": "I don't like butter on toast." },
+      { "word": "jam", "meaning": "reçel", "example": "Strawberry jam is sweet." },
+      { "word": "olive", "meaning": "zeytin", "example": "We have olives for breakfast." },
+      { "word": "boiled", "meaning": "haşlanmış", "example": "I eat boiled eggs." },
+      { "word": "pancake", "meaning": "krep / pankek", "example": "We sometimes have pancakes on Sunday." },
+      { "word": "spread", "meaning": "sürmek (tereyağı vb.)", "example": "Spread a little butter on the bread." },
+      { "word": "healthy", "meaning": "sağlıklı", "example": "A healthy breakfast is important." },
+      { "word": "typical", "meaning": "tipik, olağan", "example": "A typical Turkish breakfast includes olives." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "There aren't _______ oranges in the basket.", "options": ["some", "any", "a", "an"], "correct": 1, "explanationTr": "Olumsuz + any.", "tags": ["some_any"] },
+      { "question": "Would you like _______ tea?", "options": ["any", "some", "many", "much"], "correct": 1, "explanationTr": "Nazik teklifte some.", "tags": ["some"] },
+      { "question": "How _______ bottles of water do we need?", "options": ["much", "many", "long", "often"], "correct": 1, "explanationTr": "Bottles sayılabilir → many.", "tags": ["how_many"] },
+      { "question": "Pass me _______ butter, please.", "options": ["a", "an", "some", "any"], "correct": 2, "explanationTr": "Butter sayılamaz → some.", "tags": ["some"] },
+      { "question": "We have _______ egg and two tomatoes.", "options": ["a", "an", "some", "any"], "correct": 1, "explanationTr": "Egg sesli → an.", "tags": ["a_an"] },
+      { "question": "I don't want _______ sugar in my tea.", "options": ["some", "any", "many", "a lot"], "correct": 1, "explanationTr": "Olumsuz + any.", "tags": ["any"] },
+      { "question": "______ there any milk in the fridge?", "options": ["Is", "Are", "Do", "Does"], "correct": 0, "explanationTr": "Milk tekil sayılamayan + Is there.", "tags": ["there_is"] },
+      { "question": "How much _______ do you drink every day?", "options": ["waters", "water", "glass", "bottles"], "correct": 1, "explanationTr": "Water sayılamaz tekil.", "tags": ["how_much"] },
+      { "question": "______ you like a glass of orange juice?", "options": ["Do", "Would", "Are", "Have"], "correct": 1, "explanationTr": "Would you like... nazik teklif.", "tags": ["polite"] },
+      { "question": "We need _______ bananas for the fruit salad.", "options": ["much", "many", "any", "a little"], "correct": 1, "explanationTr": "Bananas çoğul → many.", "tags": ["how_many"] },
+      { "question": "Don't _______ too much salt!", "options": ["put", "puts", "putting", "to putting"], "correct": 0, "explanationTr": "Imperative: V1.", "tags": ["imperative"] },
+      { "question": "Is there _______ yoghurt in the fridge?", "options": ["some", "any", "many", "a few"], "correct": 1, "explanationTr": "Soruda any.", "tags": ["some_any"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Toast' genelde ne anlama gelir?", "options": ["çorba", "kızarmış ekmek", "pilav", "salata"], "correct": 1, "explanationTr": "Toast = kızarmış ekmek." },
+      { "question": "'Cereal' hangi kahvaltı öğesidir?", "options": ["çay", "mısır gevreği", "peynir", "zeytin"], "correct": 1, "explanationTr": "Cereal = gevrek." },
+      { "question": "Choose the Turkish for 'honey'.", "options": ["süt", "bal", "reçel", "tereyağı"], "correct": 1, "explanationTr": "Honey = bal." },
+      { "question": "'Juice' means _______.", "options": ["su", "meyve suyu", "kahve", "çay"], "correct": 1, "explanationTr": "Juice = meyve suyu." },
+      { "question": "Which is uncountable?", "options": ["apple", "egg", "milk", "sandwich"], "correct": 2, "explanationTr": "Milk sayılamaz." },
+      { "question": "'Yoghurt' in English is usually _______.", "options": ["countable only", "uncountable in many contexts", "always plural", "never used in sentences"], "correct": 1, "explanationTr": "Genelde some yoghurt gibi kullanılır." },
+      { "question": "'Slice' = _______.", "options": ["şişe", "dilim", "bardak", "kaşık"], "correct": 1, "explanationTr": "A slice of bread = bir dilim ekmek." },
+      { "question": "Choose the best translation for 'olive'.", "options": ["peynir", "zeytin", "domates", "salatalık"], "correct": 1, "explanationTr": "Olive = zeytin." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence is appropriate in a polite offer?",
+        "options": ["Give me water!", "Would you like some water?", "You drink water.", "Water you want?"],
+        "correct": 1,
+        "explanationTr": "Would you like... nazik teklif."
+      },
+      {
+        "question": "You should use 'many' with _______.",
+        "options": ["water", "rice", "apples", "cheese"],
+        "correct": 2,
+        "explanationTr": "Many + çoğul sayılabilen."
+      },
+      {
+        "question": "Which sentence uses 'some' correctly?",
+        "options": ["I don't have some bread.", "I have some bread.", "Do you have some bread? (informal offer in a test context)", "There isn't some milk."],
+        "correct": 1,
+        "explanationTr": "Olumlu cümlede some uygun."
+      },
+      {
+        "question": "How _______ sugar do you take in your coffee?",
+        "options": ["many", "much", "often", "long"],
+        "correct": 1,
+        "explanationTr": "Sugar sayılamaz → much."
+      },
+      {
+        "question": "Pass me _______, please. (one sandwich)",
+        "options": ["sandwich", "a sandwich", "some sandwich", "many sandwich"],
+        "correct": 1,
+        "explanationTr": "Tekil sayılabilen → a sandwich."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "A typical breakfast in the UK can include _______.",
+        "options": ["only rice", "eggs, bacon and toast", "only salad", "miso soup"],
+        "correct": 1,
+        "explanationTr": "Metinde İngiltere örneği."
+      },
+      {
+        "question": "The speaker says we should also drink _______.",
+        "options": ["only coffee", "water or juice", "cola", "milk only"],
+        "correct": 1,
+        "explanationTr": "Metinde water or juice."
+      },
+      {
+        "question": "Which country is NOT mentioned in the listening text?",
+        "options": ["Turkey", "Brazil", "The UK", "Japan"],
+        "correct": 1,
+        "explanationTr": "Brezilya yok."
+      },
+      {
+        "question": "How many countries' breakfasts are described in detail?",
+        "options": ["One", "Two", "Three", "Four"],
+        "correct": 2,
+        "explanationTr": "Turkey, UK, Japan → üç ülke."
+      },
+      {
+        "question": "The word 'healthy' in 'A healthy breakfast' means _______.",
+        "options": ["sweet", "good for your body", "expensive", "fast"],
+        "correct": 1,
+        "explanationTr": "Healthy = sağlıklı."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "At the School Canteen",
+        "contextTr": "Kantinde yiyecek-içecek isteyin; some/any kullanın.",
+        "roleA": "You are the student. Order a drink and a snack politely (use Can I have... / I'd like...).",
+        "roleB": "You are the assistant. Offer two choices and ask 'Anything else?'",
+        "usefulPhrases": ["Can I have ...?", "I'd like some ...", "Anything else?", "Here you are."],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "Shopping for Breakfast",
+        "contextTr": "Marketten kahvaltılık alışverişi yapıyorsunuz.",
+        "roleA": "You have a shopping list (bread, milk, eggs). Ask if there is any / some.",
+        "roleB": "Answer with There is / There are and offer help.",
+        "usefulPhrases": ["Is there any ...?", "There are some ...", "How much is ...?", "We need some ..."],
+        "timeLimitSec": 120
+      }
+    ]
+  },
+  "downtown": {
+    "outcomesTr": [
+      "Şehirde yön sorar ve basit yol tarifi verir.",
+      "Yer edatlarını (next to, opposite, between) kullanır.",
+      "Can ile izin ve yetenek anlatımını ayırt eder."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Yer edatları",
+        "body": "next to, between, opposite, in front of, behind gibi yapılar harita ve yol tarifinde sık kullanılır.",
+        "bullets": ["The bank is opposite the park.", "The café is between the school and the library."]
+      },
+      {
+        "title": "Can / can't",
+        "body": "Yetenek ve izin için can kullanılır; olumsuz can't ile kural ve yasaklar anlatılabilir.",
+        "bullets": ["You can turn left here.", "You can't park here."]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "crossing", "meaning": "geçit, geçiş", "example": "Use the pedestrian crossing." },
+      { "word": "traffic", "meaning": "trafik", "example": "There is heavy traffic today." },
+      { "word": "map", "meaning": "harita", "example": "Look at the map on your phone." },
+      { "word": "tourist", "meaning": "turist", "example": "Many tourists visit the museum." },
+      { "word": "square", "meaning": "meydan", "example": "Meet me at the main square." },
+      { "word": "pedestrian", "meaning": "yaya", "example": "Use the pedestrian zone." },
+      { "word": "block", "meaning": "blok (sokak arası)", "example": "It's two blocks from here." },
+      { "word": "lift", "meaning": "asansör (BrE)", "example": "Where is the lift?" }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "The cinema is _______ the restaurant and the bank.", "options": ["behind", "between", "on", "at"], "correct": 1, "explanationTr": "İki yerin arasında → between.", "tags": ["prepositions"] },
+      { "question": "______ I use your phone to call my mum?", "options": ["Must", "Can", "Should", "Have"], "correct": 1, "explanationTr": "Nazik izin → Can I...?", "tags": ["can"] },
+      { "question": "Turn _______ at the traffic lights.", "options": ["right", "to right", "the right", "on right"], "correct": 0, "explanationTr": "Turn right.", "tags": ["directions"] },
+      { "sceneEmoji": "🏊‍♂️🚫", "sceneDescriptionTr": "Göl kıyısında tabela: \"NO SWIMMING\" (Yüzmek yasak).", "question": "We _______ swim here. Look at the sign!", "options": ["can", "can't", "should", "must"], "correct": 1, "explanationTr": "Yasak işareti → can't.", "tags": ["can_cant", "scene_text"] },
+      { "question": "Excuse me, _______ is the nearest toilet?", "options": ["what", "where", "who", "how"], "correct": 1, "explanationTr": "Yer sorusu → where.", "tags": ["questions"] },
+      { "question": "The hotel is _______ the station.", "options": ["between", "opposite", "in", "at"], "correct": 1, "explanationTr": "Karşısında → opposite.", "tags": ["prepositions"] },
+      { "question": "You _______ be quiet in the library.", "options": ["can", "should", "can't", "is"], "correct": 1, "explanationTr": "Kural/tavsiye → should.", "tags": ["should"] },
+      { "question": "Go _______ this street until you see the bridge.", "options": ["along", "between", "opposite", "behind"], "correct": 0, "explanationTr": "Along = boyunca.", "tags": ["prepositions"] },
+      { "question": "The museum is _______ the river. (on the other side)", "options": ["across", "between", "behind", "next"], "correct": 0, "explanationTr": "across the river.", "tags": ["prep"] },
+      { "question": "______ me, how do I get to the bus stop?", "options": ["Tell", "Excuse", "Sorry", "Listen"], "correct": 1, "explanationTr": "Excuse me = özür dilerim, dikkat." },
+      { "sceneEmoji": "🚫📷", "sceneDescriptionTr": "Müze salonunda tabela: \"Photography is not permitted\" (Fotoğraf çekmek yasaktır).", "question": "You _______ take photos here. It is not allowed.", "options": ["can", "can't", "should", "must"], "correct": 1, "explanationTr": "Yasak → can't.", "tags": ["can", "scene_text"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Library' means _______.", "options": ["okul", "kütüphane", "hastane", "istasyon"], "correct": 1, "explanationTr": "Library = kütüphane." },
+      { "question": "Choose the meaning of 'straight' in directions.", "options": ["ters", "düz", "yavaş", "hızlı"], "correct": 1, "explanationTr": "Go straight = düz git." },
+      { "question": "'Bridge' kelimesi:", "options": ["cadde", "köprü", "park", "şehir"], "correct": 1, "explanationTr": "Bridge = köprü." },
+      { "question": "'Station' okul metinlerinde genelde _______.", "options": ["hastane", "istasyon", "otel", "market"], "correct": 1, "explanationTr": "Station = istasyon." },
+      { "question": "'Turn left' = _______.", "options": ["düz git", "sağa dön", "sola dön", "dur"], "correct": 2, "explanationTr": "Turn left = sola dön." },
+      { "question": "'Traffic' means _______.", "options": ["yol çalışması", "trafik", "köprü", "park"], "correct": 1, "explanationTr": "Traffic = trafik." },
+      { "question": "'Tourist' = _______.", "options": ["rehber", "turist", "vatandaş", "polis"], "correct": 1, "explanationTr": "Tourist = turist." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which question asks for directions politely?",
+        "options": ["You tell me way!", "How can I get to the museum?", "Where museum?", "Go museum!"],
+        "correct": 1,
+        "explanationTr": "How can I get to... nazik yol sorusu."
+      },
+      {
+        "question": "In a text about city places, 'opposite' usually means _______.",
+        "options": ["behind", "next to", "across from", "under"],
+        "correct": 2,
+        "explanationTr": "Opposite ≈ karşısında."
+      },
+      {
+        "question": "Which sentence gives permission?",
+        "options": ["You can't park here.", "You can use this entrance.", "You shouldn't speak.", "You mustn't help."],
+        "correct": 1,
+        "explanationTr": "You can = izin."
+      },
+      {
+        "question": "The bank is _______ the school and the hospital.",
+        "options": ["opposite", "between", "straight", "turn"],
+        "correct": 1,
+        "explanationTr": "between + A and B."
+      },
+      {
+        "question": "If you are lost, you can say _______.",
+        "options": ["I am lost. Can you help me?", "Go away!", "I don't know English.", "Where is you?"],
+        "correct": 0,
+        "explanationTr": "Nazik yardım isteği."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "The bookshop is next to _______.",
+        "options": ["the bank", "a small café", "the park", "the station"],
+        "correct": 1,
+        "explanationTr": "Metinde 'next to a small café'."
+      },
+      {
+        "question": "Who says 'Thank you very much'?",
+        "options": ["Person B", "Person A", "A tourist", "The shopkeeper"],
+        "correct": 1,
+        "explanationTr": "A teşekkür ediyor."
+      },
+      {
+        "question": "What does person B say after giving directions?",
+        "options": ["Goodbye!", "You're welcome.", "See you tomorrow.", "Hurry up!"],
+        "correct": 1,
+        "explanationTr": "You're welcome."
+      },
+      {
+        "question": "What is the bookshop opposite?",
+        "options": ["the bank", "the café", "the park", "the school"],
+        "correct": 2,
+        "explanationTr": "opposite the park."
+      },
+      {
+        "question": "The first instruction is to go _______.",
+        "options": ["back", "straight along the street", "left immediately", "by bus"],
+        "correct": 1,
+        "explanationTr": "Go straight along this street."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "Tourist Information",
+        "contextTr": "Bilgi ofisinde bir turiste yol tarifi verin.",
+        "roleA": "You are a tourist. Ask where the museum is and how to get there.",
+        "roleB": "You work at the desk. Give directions using 'go straight', 'turn' and a place word.",
+        "usefulPhrases": ["How can I get to ...?", "It's opposite ...", "Turn right at ..."],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Following a Map",
+        "contextTr": "Haritada iki işareti birbirine bağlayın.",
+        "roleA": "Describe the route from the station to the park in three steps.",
+        "roleB": "Listen and repeat the route. Ask one clarifying question.",
+        "usefulPhrases": ["First, ...", "Then ...", "Finally ...", "Is it near ...?"],
+        "timeLimitSec": 120
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "friendship": {
+    "outcomesTr": [
+      "İlişkileri ve duyguları ifade eder.",
+      "Present Perfect ile deneyim anlatır.",
+      "Zaman ifadeleriyle (for/since) uyumlu cümle kurar."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Present Perfect (experience)",
+        "body": "Ever/never veya since/for ile deneyim ve süre anlatımında yardımcı fiil have/has + V3 kullanılır.",
+        "bullets": ["I have known her since 2020.", "Have you ever visited İzmir?"]
+      },
+      {
+        "title": "Present Perfect vs Past Simple",
+        "body": "Belirli geçmiş zaman (yesterday, last week) ile Past Simple; süre veya deneyim (since, for, ever) ile Present Perfect sık kullanılır.",
+        "bullets": ["I saw her yesterday.", "I have known her since 2019."]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "trust", "meaning": "güven", "example": "Trust is important." },
+      { "word": "support", "meaning": "desteklemek", "example": "Friends support each other." },
+      { "word": "empathy", "meaning": "empati", "example": "Empathy helps friendships." },
+      { "word": "apologise", "meaning": "özür dilemek", "example": "It is hard to apologise." },
+      { "word": "keep a secret", "meaning": "sır tutmak", "example": "Good friends keep secrets." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "I _______ this city since I was born.", "options": ["know", "knew", "have known", "am knowing"], "correct": 2, "explanationTr": "since → Present Perfect.", "tags": ["present_perfect"] },
+      { "question": "______ you ever _______ to a concert abroad?", "options": ["Have / been", "Did / be", "Are / been", "Do / go"], "correct": 0, "explanationTr": "Have you ever been...", "tags": ["present_perfect"] },
+      { "question": "She _______ her friend yesterday.", "options": ["has met", "met", "meets", "meeting"], "correct": 1, "explanationTr": "Yesterday → Past Simple.", "tags": ["past"] },
+      { "question": "We _______ each other for five years.", "options": ["know", "have known", "knew", "are knowing"], "correct": 1, "explanationTr": "for + süre → have known.", "tags": ["for_since"] },
+      { "question": "Which is correct?", "options": ["I have seen him yesterday.", "I saw him yesterday.", "I see him yesterday.", "I seeing him yesterday."], "correct": 1, "explanationTr": "yesterday → Past Simple.", "tags": ["time"] },
+      { "question": "They _______ many projects together so far.", "options": ["finish", "have finished", "finished", "finishing"], "correct": 1, "explanationTr": "so far → Present Perfect.", "tags": ["present_perfect"] },
+      { "question": "______ you finished your homework yet?", "options": ["Did", "Have", "Do", "Are"], "correct": 1, "explanationTr": "yet → Present Perfect.", "tags": ["present_perfect"] },
+      { "question": "I _______ my keys. I can't find them. (recent result)", "options": ["lost", "have lost", "lose", "am losing"], "correct": 1, "explanationTr": "have lost (sonuç).", "tags": ["present_perfect"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Loyal' = _______.", "options": ["kızgın", "sadık", "yorgun", "genç"], "correct": 1, "explanationTr": "Loyal = sadık." },
+      { "question": "'Forgive' = _______.", "options": ["unutmak", "affetmek", "kızmak", "kaçmak"], "correct": 1, "explanationTr": "Forgive = affetmek." },
+      { "question": "'Get along' = _______.", "options": ["kavga etmek", "iyi geçinmek", "ayrılmak", "saklamak"], "correct": 1, "explanationTr": "Get along = anlaşmak, geçinmek." },
+      { "question": "'Support' = _______.", "options": ["eleştirmek", "desteklemek", "reddetmek", "unutmak"], "correct": 1, "explanationTr": "Support = desteklemek." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence uses Present Perfect for life experience?",
+        "options": ["I went to Paris last year.", "I have been to Paris twice.", "I am in Paris.", "I will go to Paris."],
+        "correct": 1,
+        "explanationTr": "Have been = deneyim."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": ["I have seen him yesterday.", "I saw him yesterday.", "I see him yesterday.", "I have saw him yesterday."],
+        "correct": 1,
+        "explanationTr": "yesterday → Past Simple."
+      },
+      {
+        "question": "We _______ each other since 2019.",
+        "options": ["know", "have known", "knew", "are knowing"],
+        "correct": 1,
+        "explanationTr": "since → have known."
+      },
+      {
+        "question": "______ you ever _______ to a science museum?",
+        "options": ["Did / go", "Have / been", "Do / went", "Are / go"],
+        "correct": 1,
+        "explanationTr": "Have you ever been..."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "The speaker and Zeynep have shared moments since _______.",
+        "options": ["last month", "Year 5", "yesterday", "last week"],
+        "correct": 1,
+        "explanationTr": "since Year 5."
+      },
+      {
+        "question": "When the speaker failed a test, Zeynep _______.",
+        "options": ["laughed at the speaker", "didn't judge and helped make a study plan", "left the speaker alone", "did the test for the speaker"],
+        "correct": 1,
+        "explanationTr": "didn't judge; helped study plan."
+      },
+      {
+        "question": "People say a true friend accepts you _______.",
+        "options": ["only if you are perfect", "as you are", "if you win prizes", "when you are sad only"],
+        "correct": 1,
+        "explanationTr": "accepts you as you are."
+      },
+      {
+        "question": "What kind of moments have they shared?",
+        "options": ["Only happy moments", "Happy and difficult moments", "Only school trips", "Only online chats"],
+        "correct": 1,
+        "explanationTr": "happy and difficult moments."
+      },
+      {
+        "question": "Which example shows a 'difficult moment' in the text?",
+        "options": ["Getting a high mark", "Failing a test", "Winning a match", "Buying a new bag"],
+        "correct": 1,
+        "explanationTr": "failed a test — zor an."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "Thanking a Friend",
+        "contextTr": "Size yardım eden bir arkadaşa teşekkür edin.",
+        "roleA": "Thank your friend for supporting you last week. Use a sentence in Present Perfect.",
+        "roleB": "Respond kindly. Say what you have done to help before.",
+        "usefulPhrases": ["Thank you for ...", "I have always ...", "I'm glad I could help."],
+        "timeLimitSec": 120
+      },
+      {
+        "title": "Making Up After an Argument",
+        "contextTr": "Küçük bir tartışmadan sonra barışın.",
+        "roleA": "Apologise and explain your feelings using Past Simple for what happened.",
+        "roleB": "Accept the apology. Suggest doing something together.",
+        "usefulPhrases": ["I'm sorry for ...", "I didn't mean to ...", "Let's ..."],
+        "timeLimitSec": 150
+      }
+    ]
+  },
+  "science": {
+    "outcomesTr": [
+      "Bilimsel metinlerde Passive yapıları tanır.",
+      "Deney ve sonuç cümleleri kurar.",
+      "Modal passive kullanımına dikkat eder."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Passive (introduction)",
+        "body": "İşlemin kendisine odaklanmak için is/are/was/were + V3 yapısı kullanılır.",
+        "bullets": ["English is spoken in many countries.", "The project was tested last week."]
+      },
+      {
+        "title": "can be + V3",
+        "body": "Yapılabilirlik veya olasılık için modal + be + V3 sık görülür.",
+        "bullets": ["It can be recycled.", "The problem can be solved."]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "experiment", "meaning": "deney", "example": "We did an experiment." },
+      { "word": "result", "meaning": "sonuç", "example": "The results were clear." },
+      { "word": "hypothesis", "meaning": "hipotez", "example": "We tested our hypothesis." },
+      { "word": "evidence", "meaning": "kanıt", "example": "There is strong evidence." },
+      { "word": "solar", "meaning": "güneşle ilgili", "example": "A solar panel." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "This problem _______ solved easily.", "options": ["can", "can be", "is can", "can being"], "correct": 1, "explanationTr": "can be + V3.", "tags": ["passive"] },
+      { "question": "The phone _______ by Bell.", "options": ["invented", "was invented", "invents", "is inventing"], "correct": 1, "explanationTr": "was invented.", "tags": ["passive"] },
+      { "question": "English _______ in many schools.", "options": ["teach", "is taught", "teaches", "teaching"], "correct": 1, "explanationTr": "is taught.", "tags": ["passive"] },
+      { "question": "Students must _______ the safety rules.", "options": ["follow", "be followed", "following", "followed"], "correct": 0, "explanationTr": "Öğrenci kuralları uygular → active.", "tags": ["must"] },
+      { "question": "Water _______ at 100°C.", "options": ["boils", "is boiled", "boil", "boiling"], "correct": 0, "explanationTr": "Genel bilimsel ifade.", "tags": ["register"] },
+      { "question": "The experiment _______ last Monday.", "options": ["conducted", "was conducted", "is conducting", "conducts"], "correct": 1, "explanationTr": "was conducted.", "tags": ["passive"] },
+      { "question": "Plastic _______ in many ways today.", "options": ["recycles", "can be recycled", "is recycling", "recycle"], "correct": 1, "explanationTr": "can be recycled.", "tags": ["passive"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Laboratory' = _______.", "options": ["kütüphane", "laboratuvar", "ofis", "sınıf"], "correct": 1, "explanationTr": "Laboratory = laboratuvar." },
+      { "question": "'Research' = _______.", "options": ["sonuç", "araştırma", "hipotez", "deney"], "correct": 1, "explanationTr": "Research = araştırma." },
+      { "question": "'Hypothesis' = _______.", "options": ["sonuç", "hipotez", "deney", "teori (her zaman)"], "correct": 1, "explanationTr": "Hypothesis = hipotez." },
+      { "question": "'Evidence' = _______.", "options": ["şüphe", "kanıt", "varsayım", "hata"], "correct": 1, "explanationTr": "Evidence = kanıt." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence is passive?",
+        "options": ["Scientists discovered a new star.", "A new star was discovered.", "They discover stars.", "We are discovering stars."],
+        "correct": 1,
+        "explanationTr": "was discovered = passive."
+      },
+      {
+        "question": "New rules _______ next year.",
+        "options": ["will introduce", "will be introduced", "introduce", "are introducing"],
+        "correct": 1,
+        "explanationTr": "will be introduced."
+      },
+      {
+        "question": "The cake _______ by my mum.",
+        "options": ["made", "was made", "is make", "makes"],
+        "correct": 1,
+        "explanationTr": "was made."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "Project A is _______.",
+        "options": ["a solar-powered phone charger", "a simple water filter made from sand and cloth", "a robot", "a chemistry book"],
+        "correct": 1,
+        "explanationTr": "water filter sand and cloth."
+      },
+      {
+        "question": "Project B was tested _______.",
+        "options": ["in the lab only", "outside for two weeks", "for one day", "never"],
+        "correct": 1,
+        "explanationTr": "tested outside for two weeks."
+      },
+      {
+        "question": "Who designed the projects?",
+        "options": ["Teachers only", "Grade 8 students", "Visitors", "Parents"],
+        "correct": 1,
+        "explanationTr": "designed by Grade 8 students."
+      },
+      {
+        "question": "Project A can be useful for _______.",
+        "options": ["only cities", "camping", "only scientists", "winter sports"],
+        "correct": 1,
+        "explanationTr": "used in camping."
+      },
+      {
+        "question": "What is the speaker's final message?",
+        "options": ["Science is only for experts.", "Science is for everyone.", "Don't do projects.", "Science is boring."],
+        "correct": 1,
+        "explanationTr": "science is for everyone."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "School Science Fair",
+        "contextTr": "Bilim fuarında projenizi tanıtın.",
+        "roleA": "Describe your project in three sentences. Use passive once (is made / was tested).",
+        "roleB": "Ask two questions about materials and results.",
+        "usefulPhrases": ["Our project is ...", "It was tested ...", "The results show ..."],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Lab Safety Discussion",
+        "contextTr": "Laboratuvar güvenliği konuşun.",
+        "roleA": "List two things students must do and one thing they mustn't do.",
+        "roleB": "Add a rule. Use passive: 'Glasses must be worn...'",
+        "usefulPhrases": ["You must ...", "You mustn't ...", "... must be ..."],
+        "timeLimitSec": 120
+      }
+    ]
+  },
+  "public-buildings": {
+    "outcomesTr": [
+      "Kamu binalarını tanımlar.",
+      "Should/could ile tavsiye ve nazik rica kurar.",
+      "Yer-yön ifadelerini pekiştirir."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Should / shouldn't",
+        "body": "Tavsiye ve uyarılar için should kullanılır; olumsuz shouldn't ile yapılmaması gerekenler söylenir.",
+        "bullets": ["You should fill in the form first.", "You shouldn't use flash photos."]
+      },
+      {
+        "title": "Could / Can (polite requests)",
+        "body": "Could you...? ile nazik rica; Can I...? ile izin veya hizmet isteği kurulur.",
+        "bullets": ["Could you help me?", "Can I sit here?"]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "queue", "meaning": "sıra", "example": "Wait in the queue." },
+      { "word": "register", "meaning": "kaydolmak", "example": "Register online." },
+      { "word": "counter", "meaning": "görevli tezgâhı", "example": "Go to the counter." },
+      { "word": "application", "meaning": "başvuru", "example": "Fill in the application form." },
+      { "word": "ID card", "meaning": "kimlik kartı", "example": "Bring your ID card." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "You look ill. You _______ see a doctor.", "options": ["should", "shouldn't", "mustn't", "can"], "correct": 0, "explanationTr": "Tavsiye → should.", "tags": ["should"] },
+      { "question": "______ you tell me where the lift is?", "options": ["Should", "Could", "Must", "Would to"], "correct": 1, "explanationTr": "Could you... nazik rica.", "tags": ["polite"] },
+      { "question": "Visitors _______ smoke here.", "options": ["should", "shouldn't", "could", "might"], "correct": 1, "explanationTr": "Yasak/tavsiye değil → shouldn't.", "tags": ["rules"] },
+      { "question": "Walk _______ the bridge carefully.", "options": ["over", "across", "between", "under"], "correct": 1, "explanationTr": "across the bridge.", "tags": ["prep"] },
+      { "question": "If you are lost, you _______ ask for help.", "options": ["should", "shouldn't", "mustn't", "are"], "correct": 0, "explanationTr": "İyi tavsiye.", "tags": ["advice"] },
+      { "question": "______ I open the window?", "options": ["Should", "Could", "Mustn't", "Would"], "correct": 1, "explanationTr": "Could I... nazik izin.", "tags": ["polite"] },
+      { "question": "You _______ be quiet in a hospital. People are resting.", "options": ["should", "shouldn't", "could", "might"], "correct": 0, "explanationTr": "should be quiet.", "tags": ["should"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Municipality' genelde neyi ifade eder?", "options": ["üniversite", "belediye", "hastane", "kütüphane"], "correct": 1, "explanationTr": "Municipality = belediye." },
+      { "question": "'Citizen' = _______.", "options": ["turist", "vatandaş", "görevli", "öğrenci"], "correct": 1, "explanationTr": "Citizen = vatandaş." },
+      { "question": "'Queue' = _______.", "options": ["bilet", "sıra", "güvenlik", "danışma"], "correct": 1, "explanationTr": "Queue = sıra." },
+      { "question": "'Application form' = _______.", "options": ["kimlik", "başvuru formu", "fotoğraf", "pasaport"], "correct": 1, "explanationTr": "Application form." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which is a polite request?",
+        "options": ["Give me the form!", "Could you help me with the form?", "You help me now!", "Form me give!"],
+        "correct": 1,
+        "explanationTr": "Could you... nazik."
+      },
+      {
+        "question": "You _______ touch the paintings in the museum.",
+        "options": ["should", "shouldn't", "must", "can"],
+        "correct": 1,
+        "explanationTr": "shouldn't touch."
+      },
+      {
+        "question": "______ you pass me the salt, please?",
+        "options": ["Should", "Could", "Must", "Would to"],
+        "correct": 1,
+        "explanationTr": "Could you...?"
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "What is the first thing the student should do?",
+        "options": ["Wait in the queue", "Fill in the form", "Take a photo", "Pay money"],
+        "correct": 1,
+        "explanationTr": "First, fill in this form."
+      },
+      {
+        "question": "The student should bring _______.",
+        "options": ["only money", "ID card and a photo", "a friend", "a book"],
+        "correct": 1,
+        "explanationTr": "ID card and a photo."
+      },
+      {
+        "question": "The student shouldn't use _______.",
+        "options": ["a new photo", "an old photo", "a student card", "a pen"],
+        "correct": 1,
+        "explanationTr": "shouldn't use an old photo."
+      },
+      {
+        "question": "Where should the student wait?",
+        "options": ["At desk one", "In the queue at desk three", "Outside", "At home"],
+        "correct": 1,
+        "explanationTr": "queue at desk three."
+      },
+      {
+        "question": "How long does it usually take?",
+        "options": ["One hour", "About ten minutes", "All day", "Two seconds"],
+        "correct": 1,
+        "explanationTr": "ten minutes."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "At the Municipality Desk",
+        "contextTr": "Belediyede bir işlem yaptırıyorsunuz.",
+        "roleA": "You are the officer. Ask for ID and tell the visitor to fill in the form first.",
+        "roleB": "You are the visitor. Ask politely what you should do next.",
+        "usefulPhrases": ["You should ...", "You shouldn't ...", "Could you tell me ...?"],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Library Rules",
+        "contextTr": "Kütüphane kurallarını konuşun.",
+        "roleA": "Explain two rules: should / shouldn't.",
+        "roleB": "Ask if you can eat or use your phone. Respond with rules.",
+        "usefulPhrases": ["You should ...", "You shouldn't ...", "Could I ...?"],
+        "timeLimitSec": 120
+      }
+    ]
+  }
+}

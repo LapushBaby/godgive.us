@@ -1,0 +1,22 @@
+{
+  "title": "Resmi Kaynaklar ve Geçmiş Yıllar",
+  "description": "Sınav sorularına doğrudan erişim için ÖSYM ve MEB kaynaklarını kullanın. Aşağıdaki bağlantılar eğitim amaçlıdır; güncel adresler değişebilir.",
+  "links": [
+    {
+      "title": "ÖSYM — Resmi Site",
+      "url": "https://www.osym.gov.tr",
+      "descriptionTr": "Sınav duyuruları ve yayımlanan materyaller için resmi adres."
+    },
+    {
+      "title": "MEB — Millî Eğitim Bakanlığı",
+      "url": "https://www.meb.gov.tr",
+      "descriptionTr": "Müfredat, duyurular ve eğitim politikaları."
+    },
+    {
+      "title": "MEB İçerik — Ortaöğretim",
+      "url": "https://www.meb.gov.tr/egitim/ortaogretim",
+      "descriptionTr": "Ortaöğretim ile ilgili genel bilgilere ulaşmak için (sayfa yapısı güncellenebilir)."
+    }
+  ],
+  "disclaimerTr": "Geçmiş yıl sorularını tam metin olarak burada yayınlamıyoruz. Çalışma için ÖSYM’nin yayımladığı materyallere başvurun veya bu sitedeki özgün format sorularını kullanın."
+}

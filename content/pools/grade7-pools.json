@@ -1,0 +1,391 @@
+{
+  "television": {
+    "outcomesTr": [
+      "TV programlarını tanımlar.",
+      "Şu anda yapılan eylemleri Present Continuous ile anlatır.",
+      "Present Simple ve Present Continuous ayrımı yapar."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Present Continuous",
+        "body": "Şu anda veya geçici durumlar için am/is/are + -ing kullanılır.",
+        "bullets": ["I am watching TV now.", "They are playing football at the moment."]
+      },
+      {
+        "title": "Present Simple vs Present Continuous",
+        "body": "Alışkanlık, program ve genel gerçekler için Present Simple; şu an olan veya geçici durum için Present Continuous tercih edilir.",
+        "bullets": ["I watch the news every day. (alışkanlık)", "I am watching the news now. (şu an)"]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "broadcast", "meaning": "yayın", "example": "The broadcast starts at eight." },
+      { "word": "cartoon", "meaning": "çizgi film", "example": "Children love cartoons." },
+      { "word": "subtitles", "meaning": "altyazı", "example": "Turn on the English subtitles." },
+      { "word": "reality show", "meaning": "gerçeklik programı", "example": "I don't enjoy reality shows." },
+      { "word": "viewer", "meaning": "izleyici", "example": "Millions of viewers watch the final." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "Shh! The baby _______.", "options": ["sleeps", "is sleeping", "sleep", "sleeping"], "correct": 1, "explanationTr": "Şu anda uyuyor.", "tags": ["present_continuous"] },
+      { "question": "Listen! Someone _______ the piano.", "options": ["plays", "is playing", "play", "played"], "correct": 1, "explanationTr": "Şu an çalıyor.", "tags": ["present_continuous"] },
+      { "question": "I usually watch the news but today I _______ a film.", "options": ["watch", "watched", "am watching", "watches"], "correct": 2, "explanationTr": "Bugün şu an film.", "tags": ["present_continuous"] },
+      { "question": "Are you _______ TV right now?", "options": ["watch", "watches", "watching", "watched"], "correct": 2, "explanationTr": "Are + watching.", "tags": ["present_continuous"] },
+      { "question": "They _______ a documentary every Tuesday. (habit)", "options": ["are watching", "watch", "watching", "watched"], "correct": 1, "explanationTr": "Alışkanlık → Present Simple.", "tags": ["present_simple"] },
+      { "sceneEmoji": "🌧️", "sceneDescriptionTr": "Camdan dışarıya bakıyorsunuz: gökyüzü koyu bulutlu ve yağmur yağıyor.", "question": "Look at the sky! It _______.", "options": ["rains", "is raining", "rain", "rained"], "correct": 1, "explanationTr": "Look! → şu an.", "tags": ["present_continuous", "scene_text"] },
+      { "question": "We can't talk now. We _______ dinner.", "options": ["have", "are having", "has", "having"], "correct": 1, "explanationTr": "Şu an yemek yiyoruz.", "tags": ["present_continuous"] },
+      { "question": "______ you listening to me?", "options": ["Do", "Are", "Is", "Does"], "correct": 1, "explanationTr": "Are you listening...", "tags": ["questions"] },
+      { "question": "She _______ English lessons twice a week.", "options": ["is taking", "takes", "take", "taking"], "correct": 1, "explanationTr": "Sıklık → Present Simple.", "tags": ["present_simple"] },
+      { "question": "Hurry! The programme _______ in two minutes.", "options": ["start", "starts", "is starting", "starting"], "correct": 1, "explanationTr": "Yakın gelecek / plan → often Present Simple.", "tags": ["present_simple"] },
+      { "question": "Why _______ you _______ that silly programme?", "options": ["do / watch", "are / watching", "is / watch", "does / watching"], "correct": 1, "explanationTr": "Şu an eleştiri → are watching.", "tags": ["present_continuous"] },
+      { "question": "I _______ to music while I do my homework. (usually)", "options": ["listen", "am listening", "listens", "listening"], "correct": 0, "explanationTr": "Genel alışkanlık → listen.", "tags": ["present_simple"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Series' kelimesi TV bağlamında ne demektir?", "options": ["haber", "dizi", "reklam", "kanal"], "correct": 1, "explanationTr": "Series = dizi." },
+      { "question": "'Episode' = _______.", "options": ["sezon", "bölüm", "kanal", "program"], "correct": 1, "explanationTr": "Episode = bölüm." },
+      { "question": "'Documentary' = _______.", "options": ["reality şov", "belgesel", "çizgi film", "haber"], "correct": 1, "explanationTr": "Documentary = belgesel." },
+      { "question": "'Advertisement' kısaca genelde _______.", "options": ["show", "ad", "news", "series"], "correct": 1, "explanationTr": "Advertisement = reklam." },
+      { "question": "'Remote' TV bağlamında _______.", "options": ["uzak şehir", "kumanda", "ekran", "hoparlör"], "correct": 1, "explanationTr": "Remote control = kumanda." },
+      { "question": "'Channel' = _______.", "options": ["dizi", "kanal", "reklam", "film"], "correct": 1, "explanationTr": "Channel = kanal." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence describes an action happening now?",
+        "options": ["I watch TV every day.", "I am watching TV now.", "I watched TV yesterday.", "I will watch TV tomorrow."],
+        "correct": 1,
+        "explanationTr": "Now → Present Continuous."
+      },
+      {
+        "question": "Which time expression often goes with Present Continuous?",
+        "options": ["every year", "at the moment", "usually", "always"],
+        "correct": 1,
+        "explanationTr": "at the moment = şu anda."
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": ["She watch TV now.", "She is watching TV now.", "She watching TV now.", "She watches TV now always."],
+        "correct": 1,
+        "explanationTr": "Now → is watching."
+      },
+      {
+        "question": "Present Simple is best for _______.",
+        "options": ["an action happening exactly now", "habits and routines", "temporary situations only", "actions at this second"],
+        "correct": 1,
+        "explanationTr": "Alışkanlık → Present Simple."
+      },
+      {
+        "question": "They _______ a quiz show at the moment.",
+        "options": ["watch", "watches", "are watching", "watched"],
+        "correct": 2,
+        "explanationTr": "at the moment → Present Continuous."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "readingPassageTitle": "Listen / read the dialogue.",
+        "readingPassage": "Teacher: Class, let's talk about TV. Emre, how often do you watch TV? Emre: I watch TV three or four times a week, usually in the evening. Teacher: What are you watching these days? Emre: I'm watching a sports programme about basketball. My sister isn't interested. She prefers cooking shows.",
+        "question": "Emre usually watches TV _______.",
+        "options": ["in the morning", "in the evening", "at noon only", "before school"],
+        "correct": 1,
+        "explanationTr": "usually in the evening."
+      },
+      {
+        "readingPassageTitle": "Listen / read the dialogue.",
+        "readingPassage": "Teacher: Class, let's talk about TV. Emre, how often do you watch TV? Emre: I watch TV three or four times a week, usually in the evening. Teacher: What are you watching these days? Emre: I'm watching a sports programme about basketball. My sister isn't interested. She prefers cooking shows.",
+        "question": "Emre's sister isn't interested in _______.",
+        "options": ["cooking shows", "the sports programme Emre is watching", "the teacher", "homework"],
+        "correct": 1,
+        "explanationTr": "Sports programme about basketball — sister prefers cooking."
+      },
+      {
+        "readingPassageTitle": "Listen / read the dialogue.",
+        "readingPassage": "Teacher: Class, let's talk about TV. Emre, how often do you watch TV? Emre: I watch TV three or four times a week, usually in the evening. Teacher: What are you watching these days? Emre: I'm watching a sports programme about basketball. My sister isn't interested. She prefers cooking shows.",
+        "question": "Who asks the first question in the dialogue?",
+        "options": ["Emre", "The teacher", "Emre's sister", "A classmate"],
+        "correct": 1,
+        "explanationTr": "Teacher begins."
+      },
+      {
+        "readingPassageTitle": "Listen / read the dialogue.",
+        "readingPassage": "Teacher: Class, let's talk about TV. Emre, how often do you watch TV? Emre: I watch TV three or four times a week, usually in the evening. Teacher: What are you watching these days? Emre: I'm watching a sports programme about basketball. My sister isn't interested. She prefers cooking shows.",
+        "question": "The sports programme is about _______.",
+        "options": ["football only", "basketball", "swimming", "tennis"],
+        "correct": 1,
+        "explanationTr": "about basketball."
+      },
+      {
+        "readingPassageTitle": "Listen / read the dialogue.",
+        "readingPassage": "Teacher: Class, let's talk about TV. Emre, how often do you watch TV? Emre: I watch TV three or four times a week, usually in the evening. Teacher: What are you watching these days? Emre: I'm watching a sports programme about basketball. My sister isn't interested. She prefers cooking shows.",
+        "question": "How many people are mainly speaking in the text?",
+        "options": ["One", "Two", "Three", "Four"],
+        "correct": 1,
+        "explanationTr": "Teacher ve Emre."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "TV Guide Interview",
+        "contextTr": "Bu akşam hangi programları izleyeceğinizi planlayın.",
+        "roleA": "You are a TV presenter. Ask what your partner is watching this week and why.",
+        "roleB": "Answer with Present Continuous for 'these days' and Present Simple for habits.",
+        "usefulPhrases": ["What are you watching these days?", "I usually ...", "I'm watching ..."],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Complaining About Too Many Ads",
+        "contextTr": "Çok fazla reklam olduğundan şikâyet edin.",
+        "roleA": "Say you are watching a film but there are too many advertisements.",
+        "roleB": "Agree and suggest watching a documentary instead.",
+        "usefulPhrases": ["There are too many ...", "Let's switch to ...", "I prefer ..."],
+        "timeLimitSec": 120
+      }
+    ]
+  },
+  "wild-animals": {
+    "outcomesTr": [
+      "Hayvanları ve doğayı tanımlar.",
+      "Karşılaştırma sıfatlarını kullanır.",
+      "Kuralları must/mustn't ile ifade eder."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Comparatives",
+        "body": "Kısa sıfatlar -er; uzun sıfatlar more ... than ile karşılaştırılır.",
+        "bullets": ["bigger than", "more dangerous than"]
+      },
+      {
+        "title": "Must / mustn't",
+        "body": "Kurallar ve güvenlik uyarıları için must (yapmalı) ve mustn't (yapmamalı) kullanılır.",
+        "bullets": ["You must stay on the path.", "You mustn't feed the animals."]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "cage", "meaning": "kafes", "example": "Animals in cages." },
+      { "word": "wild", "meaning": "vahşi", "example": "Wild animals." },
+      { "word": "species", "meaning": "tür", "example": "Many species live here." },
+      { "word": "protect", "meaning": "korumak", "example": "We must protect wildlife." },
+      { "word": "fence", "meaning": "çit", "example": "Don't climb the fence." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "A whale is _______ than a dolphin in size (general).", "options": ["big", "bigger", "biggest", "more big"], "correct": 1, "explanationTr": "Karşılaştırma → bigger.", "tags": ["comparative"] },
+      { "question": "Visitors _______ feed the animals.", "options": ["must", "mustn't", "can", "should"], "correct": 1, "explanationTr": "Yasak → mustn't.", "tags": ["must"] },
+      { "question": "This path is _______ than that one.", "options": ["narrow", "narrower", "narrowest", "more narrow"], "correct": 1, "explanationTr": "narrower.", "tags": ["comparative"] },
+      { "question": "Elephants are _______ animals in many children's books.", "options": ["intelligent", "more intelligent", "the most intelligent", "most intelligent"], "correct": 2, "explanationTr": "the most + adj.", "tags": ["superlative"] },
+      { "question": "You _______ run in the museum.", "options": ["must", "mustn't", "can", "should"], "correct": 1, "explanationTr": "Yasak.", "tags": ["must"] },
+      { "question": "A cheetah is _______ a tortoise.", "options": ["slower than", "faster than", "the slowest", "slow than"], "correct": 1, "explanationTr": "faster than.", "tags": ["comparative"] },
+      { "question": "The giraffe's neck is _______ than a mouse's.", "options": ["longer", "more long", "longest", "most long"], "correct": 0, "explanationTr": "longer than.", "tags": ["comparative"] },
+      { "question": "You _______ listen to the guide in the park.", "options": ["mustn't", "must", "can", "might"], "correct": 1, "explanationTr": "Kural → must.", "tags": ["must"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Endangered' ne anlama gelir?", "options": ["evcil", "nesli tehlikede", "hızlı", "yavaş"], "correct": 1, "explanationTr": "Endangered = nesli tehlikede." },
+      { "question": "'Habitat' = _______.", "options": ["hayvanat bahçesi", "doğal yaşam alanı", "orman yangını", "nesne"], "correct": 1, "explanationTr": "Habitat = yaşam alanı." },
+      { "question": "'Fence' = _______.", "options": ["orman", "çit", "nehir", "kaya"], "correct": 1, "explanationTr": "Fence = çit." },
+      { "question": "'Protect' = _______.", "options": ["satmak", "korumak", "yemek", "kaçmak"], "correct": 1, "explanationTr": "Protect = korumak." }
+    ],
+    "examQuestions": [
+      {
+        "sceneEmoji": "🦁",
+        "sceneDescriptionTr": "Hayvanat bahçesi girişinde dört örnek uyarı metni düşünülüyor; güvenli ve doğru kural hangisi?",
+        "question": "Which sign is correct in a zoo?",
+        "options": ["Feed all animals!", "You mustn't feed the animals.", "Run near the lions!", "Touch every snake!"],
+        "correct": 1,
+        "explanationTr": "Güvenlik kuralı."
+      },
+      {
+        "question": "Which is a comparative sentence?",
+        "options": ["The lion is fast.", "The lion is faster than the tortoise.", "The lion is the fast.", "The lion is more faster."],
+        "correct": 1,
+        "explanationTr": "faster than."
+      },
+      {
+        "question": "You _______ touch wild animals in national parks without permission.",
+        "options": ["must", "mustn't", "should", "can"],
+        "correct": 1,
+        "explanationTr": "İzinsiz dokunma yasak → mustn't."
+      },
+      {
+        "question": "An elephant is _______ than a mouse.",
+        "options": ["smaller", "bigger", "more small", "biger"],
+        "correct": 1,
+        "explanationTr": "bigger than."
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "readingPassageTitle": "Listen / read the guide's talk.",
+        "readingPassage": "Guide: Welcome to Green Hills Wildlife Park. Please stay on the paths. You mustn't run near the fences. Today you will see wolves, deer and many birds. Our park is safer for animals than small city zoos because they have bigger areas. Remember: wild animals are more dangerous than they look.",
+        "question": "Which animals are mentioned in the guide's talk?",
+        "options": ["Only birds", "Wolves, deer and many birds", "Only lions", "Dolphins and sharks"],
+        "correct": 1,
+        "explanationTr": "Metinde wolves, deer, birds."
+      },
+      {
+        "readingPassageTitle": "Listen / read the guide's talk.",
+        "readingPassage": "Guide: Welcome to Green Hills Wildlife Park. Please stay on the paths. You mustn't run near the fences. Today you will see wolves, deer and many birds. Our park is safer for animals than small city zoos because they have bigger areas. Remember: wild animals are more dangerous than they look.",
+        "question": "Visitors must stay _______.",
+        "options": ["on the grass anywhere", "on the paths", "in their cars", "behind the fences inside enclosures"],
+        "correct": 1,
+        "explanationTr": "stay on the paths."
+      },
+      {
+        "readingPassageTitle": "Listen / read the guide's talk.",
+        "readingPassage": "Guide: Welcome to Green Hills Wildlife Park. Please stay on the paths. You mustn't run near the fences. Today you will see wolves, deer and many birds. Our park is safer for animals than small city zoos because they have bigger areas. Remember: wild animals are more dangerous than they look.",
+        "question": "The guide says the park is safer for animals because _______.",
+        "options": ["it is free", "they have bigger areas than small city zoos", "there are no wolves", "there are more tourists"],
+        "correct": 1,
+        "explanationTr": "bigger areas."
+      },
+      {
+        "readingPassageTitle": "Listen / read the guide's talk.",
+        "readingPassage": "Guide: Welcome to Green Hills Wildlife Park. Please stay on the paths. You mustn't run near the fences. Today you will see wolves, deer and many birds. Our park is safer for animals than small city zoos because they have bigger areas. Remember: wild animals are more dangerous than they look.",
+        "question": "What should visitors remember about wild animals?",
+        "options": ["They are always friendly.", "They are more dangerous than they look.", "They are smaller than deer.", "They never move."],
+        "correct": 1,
+        "explanationTr": "more dangerous than they look."
+      },
+      {
+        "readingPassageTitle": "Listen / read the guide's talk.",
+        "readingPassage": "Guide: Welcome to Green Hills Wildlife Park. Please stay on the paths. You mustn't run near the fences. Today you will see wolves, deer and many birds. Our park is safer for animals than small city zoos because they have bigger areas. Remember: wild animals are more dangerous than they look.",
+        "question": "Visitors mustn't _______.",
+        "options": ["listen to the guide", "run near the fences", "walk on the paths", "look at the animals"],
+        "correct": 1,
+        "explanationTr": "mustn't run near the fences."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "Zoo Rules Poster",
+        "contextTr": "Hayvanat bahçesi için kuralları konuşun.",
+        "roleA": "Suggest three rules using You must / You mustn't.",
+        "roleB": "Add two rules and ask one question about feeding animals.",
+        "usefulPhrases": ["You must ...", "You mustn't ...", "Is it OK to ...?"],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Comparing Two Animals",
+        "contextTr": "İki hayvanı karşılaştırın.",
+        "roleA": "Say one animal is faster/heavier than another and give a reason.",
+        "roleB": "Agree or disagree politely. Use a superlative once.",
+        "usefulPhrases": ["... is bigger than ...", "In my opinion ...", "the most ..."],
+        "timeLimitSec": 120
+      }
+    ]
+  },
+  "sports": {
+    "outcomesTr": [
+      "Spor ve etkinlikleri anlatır.",
+      "Past Simple ile geçmiş olayları ifade eder.",
+      "Düzensiz fiilleri bağlamda kullanır."
+    ],
+    "grammarNotes": [
+      {
+        "title": "Past Simple",
+        "body": "Geçmişte bitmiş eylemler için V2 kullanılır; sorularda Did + V1.",
+        "bullets": ["We won the match.", "Did you train yesterday?"]
+      },
+      {
+        "title": "Düzensiz fiiller (örnekler)",
+        "body": "win → won, go → went, feel → felt gibi fiilleri cümlede ezber bağlamla pekiştirin.",
+        "bullets": ["They won the cup.", "We went to the stadium."]
+      }
+    ],
+    "vocabularyExtra": [
+      { "word": "score", "meaning": "skor", "example": "The score was 2-1." },
+      { "word": "referee", "meaning": "hakem", "example": "The referee stopped the game." },
+      { "word": "stadium", "meaning": "stadyum", "example": "We met at the stadium." },
+      { "word": "coach", "meaning": "antrenör", "example": "Our coach is very strict." },
+      { "word": "training", "meaning": "antrenman", "example": "Training starts at five." }
+    ],
+    "grammarQuizzesExtra": [
+      { "question": "They _______ the match last night.", "options": ["win", "won", "winning", "wins"], "correct": 1, "explanationTr": "last night → Past Simple.", "tags": ["past"] },
+      { "question": "______ she play volleyball yesterday?", "options": ["Did", "Does", "Do", "Was"], "correct": 0, "explanationTr": "Did + V1.", "tags": ["past_questions"] },
+      { "question": "I didn't _______ the goal.", "options": ["score", "scored", "scoring", "scores"], "correct": 0, "explanationTr": "didn't + V1.", "tags": ["past_negative"] },
+      { "question": "We _______ tired after the training.", "options": ["are", "were", "was", "be"], "correct": 1, "explanationTr": "We were.", "tags": ["past"] },
+      { "question": "He _______ his leg last week.", "options": ["hurt", "hurts", "hurting", "hurtle"], "correct": 0, "explanationTr": "hurt → hurt (düzensiz).", "tags": ["irregular"] },
+      { "question": "The team _______ very well in the first half.", "options": ["play", "plays", "played", "playing"], "correct": 2, "explanationTr": "Geçmiş.", "tags": ["past"] },
+      { "question": "______ you enjoy the match?", "options": ["Did", "Do", "Were", "Have"], "correct": 0, "explanationTr": "Did you enjoy...", "tags": ["past_questions"] },
+      { "question": "I _______ nervous before the game started.", "options": ["feel", "felt", "was feel", "fall"], "correct": 1, "explanationTr": "feel → felt.", "tags": ["irregular"] }
+    ],
+    "vocabQuizzes": [
+      { "question": "'Tournament' = _______.", "options": ["antrenör", "turnuva", "forma", "kupa (içecek)"], "correct": 1, "explanationTr": "Tournament = turnuva." },
+      { "question": "'Teamwork' anlamı:", "options": ["bireysel oyun", "takım çalışması", "hakem", "seyirci"], "correct": 1, "explanationTr": "Teamwork = takım çalışması." },
+      { "question": "'Coach' = _______.", "options": ["hakem", "antrenör", "kaptan", "seyirci"], "correct": 1, "explanationTr": "Coach = antrenör." },
+      { "question": "'Set' (voleybol/tenis) = _______.", "options": ["takım", "set (oyunun bölümü)", "kupa", "saha"], "correct": 1, "explanationTr": "first set, second set." }
+    ],
+    "examQuestions": [
+      {
+        "question": "Which sentence is in Past Simple?",
+        "options": ["I play football every day.", "I played football yesterday.", "I am playing football.", "I will play football."],
+        "correct": 1,
+        "explanationTr": "Yesterday → past."
+      },
+      {
+        "question": "Which is the correct negative in Past Simple?",
+        "options": ["I didn't went.", "I didn't go.", "I don't went.", "I not go."],
+        "correct": 1,
+        "explanationTr": "didn't + V1."
+      },
+      {
+        "question": "They _______ the championship last year.",
+        "options": ["win", "won", "wins", "winning"],
+        "correct": 1,
+        "explanationTr": "last year → won."
+      },
+      {
+        "question": "______ you at the match on Saturday?",
+        "options": ["Was", "Were", "Did", "Are"],
+        "correct": 1,
+        "explanationTr": "Were you... (or Did you go - but Were fits 'at the match').",
+        "tags": ["past"]
+      }
+    ],
+    "listeningQuestionsExtra": [
+      {
+        "question": "Who went to the match with the speaker?",
+        "options": ["A friend", "A cousin", "A teacher", "Alone"],
+        "correct": 1,
+        "explanationTr": "My cousin and I."
+      },
+      {
+        "question": "What did they do before the match?",
+        "options": ["They slept.", "They arrived early and bought snacks.", "They trained.", "They went home."],
+        "correct": 1,
+        "explanationTr": "arrived early and bought snacks."
+      },
+      {
+        "question": "What was the result of the third set?",
+        "options": ["They lost", "They won", "They didn't play", "It was a draw"],
+        "correct": 1,
+        "explanationTr": "won the third set."
+      },
+      {
+        "question": "Where was the match?",
+        "options": ["At school", "In the city stadium", "On TV only", "At the beach"],
+        "correct": 1,
+        "explanationTr": "city stadium."
+      },
+      {
+        "question": "What does the speaker want to do next month?",
+        "options": ["Stop watching sports", "Go to a match again", "Play volleyball", "Move to another city"],
+        "correct": 1,
+        "explanationTr": "I want to go again next month."
+      }
+    ],
+    "roleplayScenarios": [
+      {
+        "title": "Post-match Interview",
+        "contextTr": "Maçtan sonra basit röportaj yapın.",
+        "roleA": "You are a reporter. Ask three Past Simple questions about last weekend's game.",
+        "roleB": "You are a player. Answer with full sentences (score, feelings).",
+        "usefulPhrases": ["How did you feel?", "Who won ...?", "We played well but ..."],
+        "timeLimitSec": 150
+      },
+      {
+        "title": "Inviting a Friend to Training",
+        "contextTr": "Arkadaşınızı antrenmana davet edin.",
+        "roleA": "Invite your friend to next week's training. Say when and where.",
+        "roleB": "Accept or refuse politely. Ask one question about equipment.",
+        "usefulPhrases": ["Would you like to come to ...?", "I can't because ...", "What do I need to bring?"],
+        "timeLimitSec": 120
+      }
+    ]
+  }
+}

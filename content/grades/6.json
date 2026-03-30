@@ -1,0 +1,322 @@
+{
+  "grade": 6,
+  "title": "6. Sınıf İngilizce",
+  "description": "MEB ortaokul müfredatı ile uyumlu üniteler: günlük hayat, yiyecek-içecek, şehir ve yönler, hava ve duygular.",
+  "units": [
+    {
+      "slug": "life",
+      "title": "Life",
+      "titleTr": "Hayat",
+      "summary": "Günlük rutinler, hobiler ve basit zaman (Present Simple) ile kendini tanıtma.",
+      "grammarTopics": ["Present Simple (affirmative/negative/question)", "Frequency adverbs: always, usually, often, sometimes, never", "Wh- questions"],
+      "vocabulary": [
+        { "word": "routine", "meaning": "rutin, günlük program", "example": "My morning routine starts at 7." },
+        { "word": "hobby", "meaning": "hobi", "example": "Reading is my favourite hobby." },
+        { "word": "breakfast", "meaning": "kahvaltı", "example": "I have breakfast at 8." },
+        { "word": "weekend", "meaning": "hafta sonu", "example": "I visit my grandparents at weekends." },
+        { "word": "early", "meaning": "erken", "example": "She wakes up early." },
+        { "word": "late", "meaning": "geç", "example": "Don't be late for school." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "Choose the correct sentence.",
+          "options": ["She go to school every day.", "She goes to school every day.", "She going to school every day.", "She is go to school every day."],
+          "correct": 1,
+          "tags": ["present_simple"],
+          "explanationTr": "Üçüncü tekil şahısta fiile -s takılır."
+        },
+        {
+          "question": "Which question is correct?",
+          "options": ["What time do you wakes up?", "What time does you wake up?", "What time do you wake up?", "What time are you wake up?"],
+          "correct": 2,
+          "tags": ["questions"],
+          "explanationTr": "Present Simple sorularda do/does + V1 kullanılır."
+        },
+        {
+          "question": "I _______ watch TV in the evening. (sometimes)",
+          "options": ["never", "sometimes", "always", "usually"],
+          "correct": 1,
+          "tags": ["frequency"],
+          "explanationTr": "Cümle olumlu; 'sometimes' sıklık bildirir."
+        },
+        {
+          "question": "He doesn't _______ coffee.",
+          "options": ["drink", "drinks", "drinking", "to drink"],
+          "correct": 0,
+          "tags": ["present_simple"],
+          "explanationTr": "Doesn't sonrası fiil yalın (V1) gelir."
+        },
+        {
+          "question": "______ do you play basketball?",
+          "options": ["Who", "What time", "Where", "Why"],
+          "correct": 1,
+          "tags": ["wh_questions"],
+          "explanationTr": "Saat sorulduğunda 'What time' kullanılır."
+        }
+      ],
+      "listening": {
+        "title": "A Day in My Life",
+        "transcript": "Hi, I'm Ayşe. I get up at half past six on weekdays. First, I brush my teeth and have a quick breakfast. Then I walk to school with my brother. After school, I usually do my homework. In the evening, I sometimes read a book or chat with my friends online. I never go to bed late on school nights.",
+        "questions": [
+          {
+            "question": "What time does Ayşe get up on weekdays?",
+            "options": ["At 6:15", "At 6:30", "At 7:00", "At 8:00"],
+            "correct": 1,
+            "explanationTr": "Metinde 'half past six' = 6:30."
+          },
+          {
+            "question": "How does she go to school?",
+            "options": ["By bus", "By car", "On foot", "By bike"],
+            "correct": 2,
+            "explanationTr": "'Walk' = yürüyerek."
+          },
+          {
+            "question": "What does she do in the evening?",
+            "options": ["She always plays football.", "She sometimes reads or chats online.", "She never studies.", "She goes to bed late."],
+            "correct": 1,
+            "explanationTr": "Metinde 'sometimes read... or chat' denir."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "Meeting a New Classmate",
+          "contextTr": "Yeni bir öğrenci sınıfa katıldı. Tanışın ve basit sorular sorun.",
+          "roleA": "You are the new student. Greet, say your name and ask one question about the school day.",
+          "roleB": "You are a classmate. Welcome the new student and talk about your morning routine in two sentences.",
+          "usefulPhrases": ["Nice to meet you!", "What time does school start?", "I usually ... in the morning."],
+          "timeLimitSec": 120
+        },
+        {
+          "title": "Weekend Plans",
+          "contextTr": "Hafta sonu planlarınızı konuşun.",
+          "roleA": "Invite your friend to do a hobby at the weekend. Ask about their free time.",
+          "roleB": "Accept or politely refuse. Say what you usually do at weekends.",
+          "usefulPhrases": ["Would you like to ...?", "I'm sorry, I can't.", "I often ... on Saturdays."],
+          "timeLimitSec": 120
+        }
+      ]
+    },
+    {
+      "slug": "yummy-breakfast",
+      "title": "Yummy Breakfast",
+      "titleTr": "Lezzetli Kahvaltı",
+      "summary": "Yiyecek-içecek kelimeleri, sayılabilen/sayılamayan isimler ve miktar ifadeleri.",
+      "grammarTopics": ["Countable / uncountable nouns (a/an/some)", "How much / How many", "Imperatives for simple recipes"],
+      "vocabulary": [
+        { "word": "cereal", "meaning": "mısır gevreği", "example": "I have cereal with milk." },
+        { "word": "toast", "meaning": "kızarmış ekmek", "example": "Would you like some toast?" },
+        { "word": "honey", "meaning": "bal", "example": "I like honey on my bread." },
+        { "word": "cheese", "meaning": "peynir", "example": "There is some cheese on the plate." },
+        { "word": "juice", "meaning": "meyve suyu", "example": "Orange juice is healthy." },
+        { "word": "yoghurt", "meaning": "yoğurt", "example": "We need some yoghurt for the recipe." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "We need _______ apples for the salad.",
+          "options": ["a", "an", "some", "any"],
+          "correct": 2,
+          "tags": ["countable"],
+          "explanationTr": "Çoğul sayılabilen isimden önce 'some' kullanılabilir."
+        },
+        {
+          "question": "How _______ sugar do you want in your tea?",
+          "options": ["many", "much", "long", "often"],
+          "correct": 1,
+          "tags": ["how_much"],
+          "explanationTr": "Sugar sayılamaz → How much."
+        },
+        {
+          "question": "There isn't _______ milk in the fridge.",
+          "options": ["some", "any", "a", "an"],
+          "correct": 1,
+          "tags": ["some_any"],
+          "explanationTr": "Olumsuz cümlede 'any' kullanılır."
+        },
+        {
+          "question": "Pass me _______ egg, please.",
+          "options": ["a", "an", "some", "any"],
+          "correct": 1,
+          "tags": ["a_an"],
+          "explanationTr": "Egg sesli ile başlar → an."
+        },
+        {
+          "question": "_______ a slice of bread on the table.",
+          "options": ["There is", "There are", "They are", "It has"],
+          "correct": 0,
+          "tags": ["there_is"],
+          "explanationTr": "Tekil isim → There is."
+        }
+      ],
+      "listening": {
+        "title": "Breakfast Around the World",
+        "transcript": "In Turkey, many people have olives, cheese and tea for breakfast. In the UK, a typical breakfast can be eggs, bacon and toast. In Japan, some families eat rice, miso soup and fish in the morning. A healthy breakfast gives you energy for the day. Remember to drink water or juice, too.",
+        "questions": [
+          {
+            "question": "What do many people have for breakfast in Turkey?",
+            "options": ["Only cereal", "Olives, cheese and tea", "Rice and fish", "Pancakes"],
+            "correct": 1,
+            "explanationTr": "Metinde Türkiye örneği açıkça verilmiş."
+          },
+          {
+            "question": "In Japan, some families eat _______ in the morning.",
+            "options": ["only bread", "rice, miso soup and fish", "pizza", "fast food"],
+            "correct": 1,
+            "explanationTr": "Metinde Japonya kahvaltısı anlatılıyor."
+          },
+          {
+            "question": "Why is breakfast important?",
+            "options": ["It is always sweet.", "It gives energy.", "It is only for adults.", "It is not important."],
+            "correct": 1,
+            "explanationTr": "Metinde 'gives you energy' denir."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "At the Breakfast Table",
+          "contextTr": "Kahvaltıda ne istediğinizi söyleyin ve nazikçe rica edin.",
+          "roleA": "You are hungry. Ask for some food or drink politely.",
+          "roleB": "Offer food. Use 'Would you like...?' and respond.",
+          "usefulPhrases": ["Would you like some ...?", "Yes, please. / No, thanks.", "Can I have ...?"],
+          "timeLimitSec": 90
+        }
+      ]
+    },
+    {
+      "slug": "downtown",
+      "title": "Downtown",
+      "titleTr": "Şehir Merkezi",
+      "summary": "Şehir yerleri, yön sorma ve basit modal 'can' ile izin/istek.",
+      "grammarTopics": ["Prepositions of place: next to, opposite, between", "Can for ability and permission", "Asking for and giving directions"],
+      "vocabulary": [
+        { "word": "library", "meaning": "kütüphane", "example": "The library is next to the park." },
+        { "word": "station", "meaning": "istasyon", "example": "Where is the bus station?" },
+        { "word": "bridge", "meaning": "köprü", "example": "Cross the bridge and turn left." },
+        { "word": "corner", "meaning": "köşe", "example": "The café is on the corner." },
+        { "word": "straight", "meaning": "düz", "example": "Go straight ahead." },
+        { "word": "turn", "meaning": "dönmek", "example": "Turn right at the traffic lights." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "The bank is _______ the post office and the cinema.",
+          "options": ["behind", "between", "under", "on"],
+          "correct": 1,
+          "tags": ["prepositions"],
+          "explanationTr": "İki yerin arasında → between."
+        },
+        {
+          "question": "_______ I borrow your map, please?",
+          "options": ["Must", "Should", "Can", "Have"],
+          "correct": 2,
+          "tags": ["can"],
+          "explanationTr": "Nazik izin/istek için 'Can I...?'"
+        },
+        {
+          "question": "Excuse me, how _______ I get to the museum?",
+          "options": ["can", "do", "is", "are"],
+          "correct": 0,
+          "tags": ["directions"],
+          "explanationTr": "Yol sorma kalıbı: How can I get to...?"
+        },
+        {
+          "question": "You _______ swim in the library. It isn't allowed.",
+          "options": ["can", "can't", "must", "should"],
+          "correct": 1,
+          "tags": ["can_cant"],
+          "explanationTr": "İzin yok → can't."
+        },
+        {
+          "question": "The supermarket is _______ the hotel.",
+          "options": ["in front of", "between", "straight", "turn"],
+          "correct": 0,
+          "tags": ["prepositions"],
+          "explanationTr": "Karşısında/önünde → in front of."
+        }
+      ],
+      "listening": {
+        "title": "Finding the Bookshop",
+        "transcript": "A: Excuse me, is there a bookshop near here? B: Yes, there is. Go straight along this street. Turn left at the bank. The bookshop is opposite the park, next to a small café. A: Thank you very much. B: You're welcome.",
+        "questions": [
+          {
+            "question": "What is the first instruction?",
+            "options": ["Turn right", "Go straight", "Take the bus", "Cross the bridge"],
+            "correct": 1,
+            "explanationTr": "Metinde önce 'Go straight' denir."
+          },
+          {
+            "question": "Where do they turn left?",
+            "options": ["At the café", "At the bank", "At the park", "At the station"],
+            "correct": 1,
+            "explanationTr": "'Turn left at the bank'."
+          },
+          {
+            "question": "The bookshop is _______.",
+            "options": ["behind the park", "opposite the park", "under the park", "in the park"],
+            "correct": 1,
+            "explanationTr": "Metinde 'opposite the park'."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "Asking for Directions",
+          "contextTr": "Harita üzerinde bir yabancıya yol tarifi verin.",
+          "roleA": "You are lost. Ask how to get to the library.",
+          "roleB": "Give directions using 'go straight', 'turn' and a place word.",
+          "usefulPhrases": ["Excuse me, how can I get to ...?", "It's next to ...", "Turn left at ..."],
+          "timeLimitSec": 120
+        }
+      ]
+    },
+    {
+      "slug": "weather-emotions",
+      "title": "Weather and Emotions",
+      "titleTr": "Hava ve Duygular",
+      "summary": "Yakında: hava durumu, mevsimler ve duyguları ifade etme.",
+      "stub": true
+    },
+    {
+      "slug": "at-the-fair",
+      "title": "At the Fair",
+      "titleTr": "Panayırda",
+      "summary": "Yakında: eğlence yerleri ve teklif sunma.",
+      "stub": true
+    },
+    {
+      "slug": "occupations",
+      "title": "Occupations",
+      "titleTr": "Meslekler",
+      "summary": "Yakında: meslek isimleri ve tanımlama.",
+      "stub": true
+    },
+    {
+      "slug": "holidays",
+      "title": "Holidays",
+      "titleTr": "Tatiller",
+      "summary": "Yakında: tatil aktiviteleri ve geçmiş deneyimler.",
+      "stub": true
+    },
+    {
+      "slug": "bookworms",
+      "title": "Bookworms",
+      "titleTr": "Kitap Kurdu",
+      "summary": "Yakında: kitap türleri ve okuma alışkanlıkları.",
+      "stub": true
+    },
+    {
+      "slug": "saving-the-planet",
+      "title": "Saving the Planet",
+      "titleTr": "Gezegeni Kurtarmak",
+      "summary": "Yakında: çevre ve geri dönüşüm.",
+      "stub": true
+    },
+    {
+      "slug": "democracy",
+      "title": "Democracy",
+      "titleTr": "Demokrasi",
+      "summary": "Yakında: demokrasi ve haklar üzerine temel kelimeler.",
+      "stub": true
+    }
+  ]
+}

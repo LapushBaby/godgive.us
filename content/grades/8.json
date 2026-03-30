@@ -1,0 +1,446 @@
+{
+  "grade": 8,
+  "title": "8. Sınıf İngilizce",
+  "description": "Dostluk, bilim, kamu yapıları ve çevre; Present Perfect, modals, conditionals ve LGS tipi okuma stratejileri.",
+  "units": [
+    {
+      "slug": "friendship",
+      "title": "Friendship",
+      "titleTr": "Dostluk",
+      "mebTheme": 3,
+      "mebThemeTitle": "PERSONAL LIFE & WELL-BEING",
+      "summary": "İlişkiler, empati ve Present Perfect ile deneyim.",
+      "grammarTopics": ["Present Perfect: experience (ever/never)", "Present Perfect vs Past Simple", "For / since (introduction)"],
+      "vocabulary": [
+        { "word": "trust", "meaning": "güven", "example": "Trust is important in friendship." },
+        { "word": "support", "meaning": "desteklemek", "example": "Friends support each other." },
+        { "word": "argue", "meaning": "tartışmak", "example": "Sometimes friends argue, but they make up." },
+        { "word": "forgive", "meaning": "affetmek", "example": "It is hard to forgive a lie." },
+        { "word": "loyal", "meaning": "sadık", "example": "A loyal friend stays with you." },
+        { "word": "get along", "meaning": "geçinmek", "example": "We get along very well." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "I _______ my best friend since primary school.",
+          "options": ["know", "knew", "have known", "am knowing"],
+          "correct": 2,
+          "tags": ["present_perfect"],
+          "explanationTr": "since + Present Perfect (başlangıçtan beri).",
+          "wrongExplanationTr": [
+            "'know' süreli deneyim için yeterli değil; since ile Present Perfect gerekir.",
+            "Past Simple (knew) burada başlangıçtan beri anlamını vermez.",
+            null,
+            "State fiilleriyle (know) genelde 'am knowing' kullanılmaz; süre → have known."
+          ]
+        },
+        {
+          "question": "______ you ever _______ to the UK?",
+          "options": ["Have / been", "Did / be", "Are / been", "Have / be"],
+          "correct": 0,
+          "tags": ["present_perfect"],
+          "explanationTr": "Deneyim sorusu: Have you ever been...?",
+          "wrongExplanationTr": [
+            null,
+            "Did you ever be yapısı doğal değil; deneyim için Have you ever been kullanılır.",
+            "Are + been gramatik olarak uyumsuz.",
+            "Have you be yerine Have you been (been = go için V3)."
+          ]
+        },
+        {
+          "question": "She _______ that film last night. (Past event with time)",
+          "options": ["has seen", "saw", "sees", "is seeing"],
+          "correct": 1,
+          "tags": ["past_simple"],
+          "explanationTr": "Belirli geçmiş zaman → Past Simple.",
+          "wrongExplanationTr": [
+            "last night belirli geçmiş zaman → Past Simple (saw); Present Perfect bu bağlamda uygun değil.",
+            null,
+            "Present Simple şu anki alışkanlık; last night geçmişte kaldı.",
+            "Şu anda izliyor anlamı verir; film dün gece bitti."
+          ]
+        },
+        {
+          "question": "We _______ each other for five years.",
+          "options": ["know", "have known", "knew", "are knowing"],
+          "correct": 1,
+          "tags": ["for_since"],
+          "explanationTr": "for + süre → genelde Present Perfect.",
+          "wrongExplanationTr": [
+            "for five years süre bildirir; know tek başına yeterli değil; have known gerekir.",
+            null,
+            "for + süre ile genelde Present Perfect; sadece Past Simple geçmişte kapanan bir anlamı verir.",
+            "are knowing yaygın kullanılmaz; süre → have known."
+          ]
+        },
+        {
+          "question": "Which sentence is correct?",
+          "options": ["I have seen him yesterday.", "I saw him yesterday.", "I see him yesterday.", "I seeing him yesterday."],
+          "correct": 1,
+          "tags": ["time"],
+          "explanationTr": "yesterday ile Past Simple.",
+          "wrongExplanationTr": [
+            "yesterday ile Present Perfect kullanılmaz; geçmiş zaman (saw) gerekir.",
+            null,
+            "Present Simple şu an; yesterday ile çakışır.",
+            "Özne + fiil eksik; cümle tam değil."
+          ]
+        }
+      ],
+      "listening": {
+        "title": "A True Friend",
+        "transcript": "People say a true friend accepts you as you are. My friend Zeynep has never laughed at my mistakes. We have shared happy and difficult moments since Year 5. Last month, I failed a test and felt upset. Zeynep didn't judge me; she helped me make a study plan. I think friendship means kindness and honesty.",
+        "questions": [
+          {
+            "question": "What has Zeynep never done?",
+            "options": ["Helped with homework", "Laughed at the speaker's mistakes", "Shared moments", "Studied for tests"],
+            "correct": 1,
+            "explanationTr": "Metinde 'has never laughed at my mistakes'."
+          },
+          {
+            "question": "When did the speaker feel upset?",
+            "options": ["Last year", "Last month after a test", "Yesterday morning", "Never"],
+            "correct": 1,
+            "explanationTr": "Failed a test last month."
+          },
+          {
+            "question": "What does the speaker think friendship means?",
+            "options": ["Only fun", "Kindness and honesty", "Winning competitions", "Being perfect"],
+            "correct": 1,
+            "explanationTr": "Son cümlede kindness and honesty."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "Solving a Misunderstanding",
+          "contextTr": "Arkadaşınızla küçük bir yanlış anlaşılmayı konuşun.",
+          "roleA": "Explain your feelings calmly. Use 'I feel ... because ...'",
+          "roleB": "Apologise or explain. Suggest a solution.",
+          "usefulPhrases": ["I'm sorry about ...", "I didn't mean to ...", "Let's ..."],
+          "timeLimitSec": 150
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "title": "Science",
+      "titleTr": "Bilim",
+      "mebTheme": 7,
+      "mebThemeTitle": "LIFE IN NATURE & GLOBAL PROBLEMS",
+      "summary": "Deneyler, icatlar; Passive Voice ve şu anda süren bilim süreçleri (Present Continuous).",
+      "outcomesTr": [
+        "Bilim ve teknoloji metinlerinde edilgen yapıları tanır ve kullanır.",
+        "Şu anda olan eylemleri (deney, gözlem) Present Continuous ile ifade eder.",
+        "Ünite kelimeleriyle kısa açıklama ve soru üretir."
+      ],
+      "grammarNotes": [
+        {
+          "title": "Passive Voice (kısa)",
+          "body": "Özne eylemi yapmıyorsa edilgen kullanılır: dil İngilizce konuşulur, telefon icat edildi. Modal ile: can be tested, must be followed.",
+          "bullets": ["Present: is/are + V3", "Past: was/were + V3", "Modal + be + V3"]
+        },
+        {
+          "title": "Present Continuous — bilimde nerede?",
+          "body": "Şu anda devam eden deney, gözlem veya yazma süreci: Researchers are testing the sample. The liquid is boiling now. Günlük hayatta haberlerde ve laboratuvarda 'şu an olup biten' için kullanılır.",
+          "bullets": ["am/is/are + -ing", "Geçici / şu anki süreç", "Bilim: measure, boil, record, observe"]
+        }
+      ],
+      "grammarTopics": [
+        "Passive Voice: is/are + V3 (present simple passive)",
+        "Modal passive: can be + V3",
+        "Present Continuous: process now (science context)",
+        "Science verbs: discover, invent, test, observe"
+      ],
+      "vocabulary": [
+        { "word": "experiment", "meaning": "deney", "example": "We did an experiment in the lab." },
+        { "word": "laboratory", "meaning": "laboratuvar", "example": "Wear goggles in the laboratory." },
+        { "word": "invention", "meaning": "icat", "example": "The telephone is a great invention." },
+        { "word": "research", "meaning": "araştırma", "example": "Scientists do research every day." },
+        { "word": "result", "meaning": "sonuç", "example": "The results were surprising." },
+        { "word": "evidence", "meaning": "kanıt", "example": "We need evidence for our hypothesis." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "English _______ in many countries today.",
+          "options": ["speaks", "is spoken", "spoke", "speaking"],
+          "correct": 1,
+          "tags": ["passive"],
+          "explanationTr": "Genel gerçek → is spoken.",
+          "wrongExplanationTr": [
+            "Dil kendisi konuşmaz; edilgen gerekir.",
+            null,
+            "Past tense; burada genel gerçek (is spoken) uygun.",
+            "-ing tek başına yüklemsel cümle kurmaz."
+          ]
+        },
+        {
+          "question": "This problem _______ solved easily.",
+          "options": ["can", "can be", "can being", "is can"],
+          "correct": 1,
+          "tags": ["modal_passive"],
+          "explanationTr": "can be + past participle.",
+          "wrongExplanationTr": [
+            "Modal + fiil yetersiz; passive için can be solved gerekir.",
+            null,
+            "can being yapısı yanlış.",
+            "is can sırası İngilizce’de yok."
+          ]
+        },
+        {
+          "question": "The phone _______ by Alexander Graham Bell.",
+          "options": ["invented", "was invented", "invents", "is inventing"],
+          "correct": 1,
+          "tags": ["passive_past"],
+          "explanationTr": "Geçmişte icat edildi → was invented.",
+          "wrongExplanationTr": [
+            "Özne phone eylemi yapmıyor; passive gerekir.",
+            null,
+            "Present active; icat geçmişte tamamlanan olay.",
+            "Şu anda icat ediliyor anlamı verir; tarihsel icat için uygun değil."
+          ]
+        },
+        {
+          "question": "Students must _______ the safety rules in the lab.",
+          "options": ["follow", "be followed", "following", "followed"],
+          "correct": 0,
+          "tags": ["must"],
+          "explanationTr": "Özneler kurallara uyar → active: must follow.",
+          "wrongExplanationTr": [
+            null,
+            "Kurallar öğrenciler tarafından izlenir; passive burada doğal değil.",
+            "must following yapısı yanlış.",
+            "must followed uyumsuz."
+          ]
+        },
+        {
+          "question": "Water _______ at 100°C at sea level.",
+          "options": ["boils", "is boiled", "boil", "boiling"],
+          "correct": 0,
+          "tags": ["science_register"],
+          "explanationTr": "Bilimsel genel ifade → Present Simple active.",
+          "wrongExplanationTr": [
+            null,
+            "Burada su aktif kaynar; edilgen genel bilimsel kuralda gerekli değil.",
+            "Öznesiz yüklemsel yapı eksik.",
+            "Sıfat-fiil tek başına yüklemsel cümle değil."
+          ]
+        },
+        {
+          "question": "Look! The researchers _______ the samples right now.",
+          "options": ["test", "are testing", "tested", "have tested"],
+          "correct": 1,
+          "tags": ["present_continuous"],
+          "explanationTr": "right now → şu anda devam eden eylem: are testing.",
+          "wrongExplanationTr": [
+            "Present Simple alışkanlık; right now sürekliliği vurgular.",
+            null,
+            "Past Simple; right now ile çakışır.",
+            "Present Perfect tamamlanmış sonuç; şu anki süreç değil."
+          ]
+        },
+        {
+          "question": "The chemicals _______ in a closed container at the moment.",
+          "options": ["mix", "are mixing", "mixed", "have mixed"],
+          "correct": 1,
+          "tags": ["present_continuous"],
+          "explanationTr": "at the moment → şu anda: are mixing.",
+          "wrongExplanationTr": [
+            "Genel zaman; at the moment şu anki süreç ister.",
+            null,
+            "Geçmiş; at the moment ile uyumsuz.",
+            "Yakın geçmiş/sonuç; şu anki karıştırma değil."
+          ]
+        },
+        {
+          "question": "She _______ her results in the notebook today — don’t disturb her.",
+          "options": ["writes", "is writing", "wrote", "has written"],
+          "correct": 1,
+          "tags": ["present_continuous"],
+          "explanationTr": "Şu anda yazıyor (don’t disturb) → is writing.",
+          "wrongExplanationTr": [
+            "Alışkanlık; bağlam şu anki odak.",
+            null,
+            "Tamamlanmış yazma; uyarı ile uyumsuz.",
+            "Bitmiş eylem vurgusu; rahatsız etme uyarısı şu anki sürece işaret eder."
+          ]
+        }
+      ],
+      "listening": {
+        "title": "Young Inventors Club",
+        "transcript": "Welcome to our school science fair. Project A is a simple water filter made from sand and cloth. It can be used in camping. Project B is a solar-powered phone charger. It was tested outside for two weeks. Both projects were designed by Grade 8 students. Remember: science is for everyone.",
+        "questions": [
+          {
+            "question": "What is Project A?",
+            "options": ["A solar charger", "A water filter", "A robot", "A game"],
+            "correct": 1,
+            "explanationTr": "water filter from sand and cloth."
+          },
+          {
+            "question": "How long was Project B tested?",
+            "options": ["Two days", "Two weeks", "Two months", "Two hours"],
+            "correct": 1,
+            "explanationTr": "Metinde two weeks."
+          },
+          {
+            "question": "Who designed the projects?",
+            "options": ["Teachers only", "Grade 8 students", "University professors", "Parents"],
+            "correct": 1,
+            "explanationTr": "Designed by Grade 8 students."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "Science Fair Presentation",
+          "contextTr": "Projelerinizi tanıtın.",
+          "roleA": "Ask two questions about how the invention works.",
+          "roleB": "Explain your project in three short sentences. Use passive if possible.",
+          "usefulPhrases": ["It is made of ...", "It can be used for ...", "It was tested ..."],
+          "timeLimitSec": 150
+        }
+      ]
+    },
+    {
+      "slug": "public-buildings",
+      "title": "Public Buildings",
+      "titleTr": "Kamu Binaları",
+      "mebTheme": 5,
+      "mebThemeTitle": "LIFE IN THE NEIGHBOURHOOD & CITY & SOCIAL LIFE",
+      "summary": "Şehir hizmetleri, yön tarifi ve modal verbs (should/could).",
+      "grammarTopics": ["Modal verbs for advice: should / shouldn't", "Polite requests: Could you ...?", "Prepositions of movement: across, through, past"],
+      "vocabulary": [
+        { "word": "municipality", "meaning": "belediye", "example": "The municipality cleans the streets." },
+        { "word": "citizen", "meaning": "vatandaş", "example": "Citizens pay taxes." },
+        { "word": "facility", "meaning": "tesis", "example": "The sports facility is new." },
+        { "word": "queue", "meaning": "sıra", "example": "Please wait in the queue." },
+        { "word": "register", "meaning": "kaydolmak", "example": "You should register online first." },
+        { "word": "information desk", "meaning": "bilgi masası", "example": "Ask at the information desk." }
+      ],
+      "grammarQuizzes": [
+        {
+          "question": "You look tired. You _______ go to bed early.",
+          "options": ["should", "shouldn't", "mustn't", "can"],
+          "correct": 0,
+          "tags": ["should"],
+          "explanationTr": "Tavsiye → should."
+        },
+        {
+          "question": "______ you help me carry this bag, please?",
+          "options": ["Should", "Could", "Must", "Would to"],
+          "correct": 1,
+          "tags": ["polite"],
+          "explanationTr": "Nazik rica: Could you ...?"
+        },
+        {
+          "question": "Walk _______ the bridge and you'll see the hospital.",
+          "options": ["over", "across", "between", "under"],
+          "correct": 1,
+          "tags": ["prepositions"],
+          "explanationTr": "Köprü üzerinden → across."
+        },
+        {
+          "question": "Visitors _______ smoke in public buildings.",
+          "options": ["should", "shouldn't", "could", "might"],
+          "correct": 1,
+          "tags": ["rules"],
+          "explanationTr": "Yasak/tavsiye değil → shouldn't."
+        },
+        {
+          "question": "If you are lost, you _______ ask a police officer.",
+          "options": ["should", "shouldn't", "mustn't", "are"],
+          "correct": 0,
+          "tags": ["advice"],
+          "explanationTr": "İyi tavsiye → should."
+        }
+      ],
+      "listening": {
+        "title": "At the City Hall",
+        "transcript": "Good morning. I need a student travel card. Officer: Certainly. First, you should fill in this form. Then you should bring your ID card and a photo. You shouldn't use an old photo. After that, you could wait in the queue at desk three. It usually takes ten minutes.",
+        "questions": [
+          {
+            "question": "What should the student do first?",
+            "options": ["Pay money", "Fill in a form", "Take a photo only", "Go to desk three"],
+            "correct": 1,
+            "explanationTr": "First, fill in the form."
+          },
+          {
+            "question": "What shouldn't the student use?",
+            "options": ["An ID card", "A new photo", "An old photo", "A pen"],
+            "correct": 2,
+            "explanationTr": "You shouldn't use an old photo."
+          },
+          {
+            "question": "Where could the student wait?",
+            "options": ["At desk one", "Outside only", "At desk three", "In the café"],
+            "correct": 2,
+            "explanationTr": "wait in the queue at desk three."
+          }
+        ]
+      },
+      "roleplayScenarios": [
+        {
+          "title": "At the Information Desk",
+          "contextTr": "Kütüphane veya hastanede bilgi isteyin.",
+          "roleA": "You need help. Ask where to go and what you should bring.",
+          "roleB": "You work at the desk. Give two instructions with should.",
+          "usefulPhrases": ["Could you tell me ...?", "You should ... first.", "You shouldn't ..."],
+          "timeLimitSec": 120
+        }
+      ]
+    },
+    {
+      "slug": "teen-life",
+      "title": "Teen Life",
+      "titleTr": "Gençlik Hayatı",
+      "mebTheme": 3,
+      "mebThemeTitle": "PERSONAL LIFE & WELL-BEING",
+      "summary": "Yakında: sosyal medya, zaman yönetimi ve öneriler.",
+      "stub": true
+    },
+    {
+      "slug": "human-rights",
+      "title": "Human Rights",
+      "titleTr": "İnsan Hakları",
+      "mebTheme": 6,
+      "mebThemeTitle": "LIFE IN THE WORLD AND CULTURE",
+      "summary": "Yakında: haklar ve sorumluluklar.",
+      "stub": true
+    },
+    {
+      "slug": "travel",
+      "title": "Travel",
+      "titleTr": "Seyahat",
+      "mebTheme": 6,
+      "mebThemeTitle": "LIFE IN THE WORLD AND CULTURE",
+      "summary": "Yakında: seyahat planları ve koşul cümleleri.",
+      "stub": true
+    },
+    {
+      "slug": "natural-forces",
+      "title": "Natural Forces",
+      "titleTr": "Doğal Güçler",
+      "mebTheme": 7,
+      "mebThemeTitle": "LIFE IN NATURE & GLOBAL PROBLEMS",
+      "summary": "Yakında: doğal afetler ve raporlama.",
+      "stub": true
+    },
+    {
+      "slug": "communication",
+      "title": "Communication",
+      "titleTr": "İletişim",
+      "mebTheme": 5,
+      "mebThemeTitle": "LIFE IN THE NEIGHBOURHOOD & CITY & SOCIAL LIFE",
+      "summary": "Yakında: iletişim teknolojileri ve e-posta tonu.",
+      "stub": true
+    },
+    {
+      "slug": "values-that-matter",
+      "title": "Values That Matter",
+      "titleTr": "Önemli Değerler",
+      "mebTheme": 3,
+      "mebThemeTitle": "PERSONAL LIFE & WELL-BEING",
+      "summary": "Yakında: değerler ve tartışma becerileri.",
+      "stub": true
+    }
+  ]
+}

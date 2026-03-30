@@ -1,0 +1,48 @@
+---
+import GamesLayout from '../../../layouts/GamesLayout.astro';
+import GamesHero from '../../../components/games/GamesHero.astro';
+import Hangman from '../../../components/react/Hangman.tsx';
+import { getUnitTitlesForGrade, getUnitWordPoolsForGrade, getVocabularyWordsForGames } from '../../../lib/content';
+
+export function getStaticPaths() {
+  return ['6', '7', '8'].map((grade) => ({ params: { grade } }));
+}
+
+const { grade } = Astro.params;
+const g = grade!;
+const words = getVocabularyWordsForGames(g);
+const unitPools = getUnitWordPoolsForGrade(g);
+const unitTitles = getUnitTitlesForGrade(g);
+const labels: Record<string, string> = { '6': '6. Sınıf', '7': '7. Sınıf', '8': '8. Sınıf' };
+const gradeLabel = labels[g] ?? `${g}. Sınıf`;
+---
+
+<GamesLayout title={`Adam asmaca · ${gradeLabel}`} description={`${gradeLabel} ünite kelimeleriyle kelime tahmin oyunu.`}>
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-cyan-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href="/oyunlar" class="text-cyan-700 hover:underline">Oyunlar</a>
+    <span class="mx-2">/</span>
+    <a href="/oyunlar/adam-asmaca" class="text-cyan-700 hover:underline">Adam asmaca</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">{gradeLabel}</span>
+  </nav>
+
+  <GamesHero
+    compact
+    eyebrow="Kelime avcısı"
+    title={`Adam asmaca — ${gradeLabel}`}
+    subtitle="Kelimeler yalnızca bu sınıfın ünitelerinden gelir. Aşağıdan ünite seçerek tek üniteye kilitleyebilir veya tüm üniteleri karışık kullanabilirsiniz."
+  />
+
+  <div class="mt-10 max-w-4xl">
+    <Hangman
+      client:load
+      grade={g}
+      gradeLabel={gradeLabel}
+      words={words}
+      unitPools={unitPools}
+      unitTitles={unitTitles}
+    />
+  </div>
+</GamesLayout>

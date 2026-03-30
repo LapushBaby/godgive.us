@@ -1,0 +1,10 @@
+/* Akıllı tahta ve dokunmatik kullanım */
+.touch-pad button,
+.touch-pad a[role='button'],
+.touch-pad summary {
+  touch-action: manipulation;
+}
+
+main {
+  touch-action: pan-x pan-y;
+}

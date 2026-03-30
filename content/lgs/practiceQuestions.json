@@ -1,0 +1,72 @@
+{
+  "title": "LGS Formatı Örnek Sorular",
+  "note": "Özgün örnek sorular — gerçek sınav sorularının yerine geçmez; format çalışması içindir.",
+  "questions": [
+    {
+      "passage": "Recycling is one of the easiest ways to reduce waste at home. First, separate paper, glass, and plastic. Second, clean the items before putting them in bins. Finally, encourage your family to follow the rules. Small actions can make a big difference for our planet.",
+      "items": [
+        {
+          "prompt": "What is the writer's main purpose?",
+          "options": ["To describe a factory", "To give simple steps for recycling", "To advertise a product", "To tell a joke"],
+          "correct": 1,
+          "explanationTr": "Metin evde geri dönüşüm için adımlar veriyor."
+        },
+        {
+          "prompt": "According to the text, what should you do BEFORE putting items in bins?",
+          "options": ["Buy new plastic", "Clean the items", "Throw everything together", "Hide glass"],
+          "correct": 1,
+          "explanationTr": "İkinci adımda clean the items denir."
+        },
+        {
+          "prompt": "The phrase 'make a big difference' is closest in meaning to _______.",
+          "options": ["cause problems", "have an important effect", "be boring", "cost a lot"],
+          "correct": 1,
+          "explanationTr": "Önemli etki yaratmak anlamında."
+        }
+      ]
+    },
+    {
+      "passage": "Teenagers often use social media to stay in touch with friends. However, spending too much time online may affect sleep and concentration. Experts suggest limiting screen time and taking breaks during study.",
+      "items": [
+        {
+          "prompt": "What may happen if teenagers spend too much time online?",
+          "options": ["They always sleep better", "It may affect sleep and concentration", "They never use phones", "They only study"],
+          "correct": 1,
+          "explanationTr": "Metinde sleep and concentration etkilenebilir denir."
+        },
+        {
+          "prompt": "What do experts suggest?",
+          "options": ["Using phones all night", "Limiting screen time", "Deleting all apps forever", "Ignoring homework"],
+          "correct": 1,
+          "explanationTr": "limiting screen time öneriliyor."
+        }
+      ]
+    }
+  ],
+  "clozeSets": [
+    {
+      "title": "Boşluk Doldurma (Örnek)",
+      "text": "Last summer, my cousin and I (1) _______ two weeks volunteering at a local library. We (2) _______ books on shelves and helped children choose stories. It (3) _______ tiring, but we learned a lot.",
+      "gaps": [
+        {
+          "id": 1,
+          "options": ["spent", "spend", "spending", "spends"],
+          "correct": 0,
+          "explanationTr": "Last summer → Past Simple: spent."
+        },
+        {
+          "id": 2,
+          "options": ["put", "puts", "putting", "was putting"],
+          "correct": 0,
+          "explanationTr": "Past Simple: put (düzensiz fiil, üçüncü şahıs aynı)."
+        },
+        {
+          "id": 3,
+          "options": ["was", "were", "is", "be"],
+          "correct": 0,
+          "explanationTr": "It + was + adj."
+        }
+      ]
+    }
+  ]
+}

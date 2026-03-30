@@ -1,0 +1,53 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Sınıf içi etkinlikler" description="Roleplay ve ünite görevleri için rehber.">
+  <nav class="mb-6 text-sm text-slate-500">
+    <a href="/" class="hover:text-indigo-600">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Sınıf içi</span>
+  </nav>
+
+  <h1 class="font-display text-4xl font-bold text-slate-900">Sınıf içi etkinlikler</h1>
+  <p class="mt-4 max-w-3xl text-lg text-slate-600">
+    Roleplay senaryoları her ünite sayfasında yer alır. Sınav ve denemeler için ayrıca{' '}
+    <a href="/sinavlar" class="font-semibold text-violet-700 underline hover:text-violet-900">Sınavlar &amp; denemeler</a> sayfasını kullanın.
+  </p>
+
+  <section class="mt-10 rounded-3xl border-2 border-violet-200 bg-violet-50/70 p-6 md:p-8">
+    <h2 class="font-display text-xl font-bold text-violet-950">Hızlı erişim: sınavlar</h2>
+    <p class="mt-2 text-sm text-violet-900/90">
+      Süreli deneme, 40’lık tekrar testleri ve takım yarışı tek menüde kategorize edildi.
+    </p>
+    <a
+      href="/sinavlar"
+      class="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-violet-700 px-6 py-3 text-sm font-bold text-white shadow-lg touch-manipulation hover:bg-violet-800"
+      >Sınavlar menüsüne git →</a
+    >
+  </section>
+
+  <section class="mt-12 grid gap-6 md:grid-cols-3">
+    <a href="/sinif/6" class="rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-[var(--shadow-soft)] hover:border-indigo-200">
+      <h2 class="font-display text-xl font-semibold text-slate-900">6. Sınıf</h2>
+      <p class="mt-2 text-sm text-slate-600">Life, Breakfast, Downtown ünitelerinde hazır roleplay kartları.</p>
+    </a>
+    <a href="/sinif/7" class="rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-[var(--shadow-soft)] hover:border-indigo-200">
+      <h2 class="font-display text-xl font-semibold text-slate-900">7. Sınıf</h2>
+      <p class="mt-2 text-sm text-slate-600">TV, hayvanlar ve spor temalarında diyaloglar.</p>
+    </a>
+    <a href="/sinif/8" class="rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-[var(--shadow-soft)] hover:border-indigo-200">
+      <h2 class="font-display text-xl font-semibold text-slate-900">8. Sınıf</h2>
+      <p class="mt-2 text-sm text-slate-600">Dostluk, bilim ve kamu binaları senaryoları.</p>
+    </a>
+  </section>
+
+  <section class="mt-16 rounded-3xl border border-teal-200/80 bg-teal-50/50 p-8">
+    <h2 class="font-display text-xl font-bold text-teal-950">Önerilen ders akışı (15–20 dk)</h2>
+    <ol class="mt-4 list-decimal space-y-2 pl-5 text-slate-700">
+      <li>Ünite kelime tablosunu 3 dakikada hızlı tekrar.</li>
+      <li>Roleplay rollerini A/B olarak dağıtın; süre koyun.</li>
+      <li>2 takım Taboo veya kelime eşleştirme ile bitirin.</li>
+    </ol>
+  </section>
+</Layout>

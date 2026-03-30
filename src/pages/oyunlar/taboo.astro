@@ -1,0 +1,27 @@
+---
+import GamesLayout from '../../layouts/GamesLayout.astro';
+import GamesHero from '../../components/games/GamesHero.astro';
+import TabooGame from '../../components/react/TabooGame.tsx';
+import taboo from '../../../content/games/taboo.json';
+---
+
+<GamesLayout title="İngilizce Taboo" description="Yasaklı kelimeleri söylemeden anlat — takım oyunu.">
+  <nav class="mb-6 text-sm font-medium text-slate-600">
+    <a href="/" class="text-fuchsia-700 hover:underline">Ana Sayfa</a>
+    <span class="mx-2">/</span>
+    <a href="/oyunlar" class="text-fuchsia-700 hover:underline">Oyunlar</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-800">Taboo</span>
+  </nav>
+
+  <GamesHero
+    compact
+    eyebrow="Takım yarışı"
+    title="İngilizce Taboo"
+    subtitle="Karttaki ana kelimeyi yasaklı kelimeleri kullanmadan anlat. Aslanlar ve ayılar yarışıyor — tahmin eden takım puan alır!"
+  />
+
+  <div class="mt-10 max-w-2xl">
+    <TabooGame client:load cards={taboo.cards} />
+  </div>
+</GamesLayout>
