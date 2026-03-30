@@ -20,7 +20,41 @@ npm run preview
 
 Çıktı klasörü: `dist/`
 
-## Cloudflare Pages + GitHub
+## Canlıya alma (Cloudflare Pages)
+
+Proje adı: **`simply-learn-english`** (`package.json` içindeki `deploy:cf` script’i ile aynı).
+
+### A) GitHub üzerinden (önerilen)
+
+1. GitHub’da yeni bir repo oluşturun, yerelde: `git remote add origin …` ve `git push -u origin main`.
+2. [Cloudflare Dashboard](https://dash.cloudflare.com) → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+3. Repo’yu seçin; ayarlar:
+   - **Build command:** `npm run build`
+   - **Build output directory:** `dist`
+   - **Root directory:** `/`
+   - **Environment variable (opsiyonel):** `NODE_VERSION` = `22` (veya `.nvmrc` ile uyumlu sürüm)
+4. İlk deploy’dan sonra **Custom domains** → `godgive.us` ekleyin; alan adı Cloudflare’de ise DNS otomatik tamamlanır.
+
+### B) Komut satırından (tek seferlik veya CI)
+
+1. [API token](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/) oluşturun: **Account** → **Cloudflare Pages** → **Edit** (ve gerekirse **Account Settings** → **Read**).
+2. Terminalde (token’ı paylaşmayın):
+
+   ```bash
+   export CLOUDFLARE_API_TOKEN="buraya_token"
+   npm run deploy:cf
+   ```
+
+   İlk kez proje yoksa Cloudflare arayüzünden bir **Pages** projesi oluşturup adını `simply-learn-english` yapın veya `wrangler pages project create simply-learn-english` ile oluşturun.
+
+### C) GitHub Actions (otomatik deploy)
+
+`.github/workflows/deploy-cloudflare-pages.yml` dosyası `main` / `master` push’unda deploy dener. Repo **Settings → Secrets and variables → Actions** içinde şunları ekleyin:
+
+- `CLOUDFLARE_API_TOKEN` — yukarıdaki token
+- `CLOUDFLARE_ACCOUNT_ID` — Cloudflare hesap özeti sayfasındaki **Account ID**
+
+## Cloudflare Pages + GitHub (İngilizce özet)
 
 1. Projeyi GitHub’a push edin.
 2. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
@@ -31,7 +65,7 @@ npm run preview
 4. Node sürümü: `package.json` içindeki `engines.node` ile uyumlu bir ortam seçin (ör. 22.x).
 5. Canlıya alındıktan sonra **Custom domains** üzerinden `godgive.us` ekleyin; DNS’i Cloudflare’e yönlendirin.
 
-İsteğe bağlı CLI: `npx wrangler pages deploy dist --project-name=simply-learn-english`
+İsteğe bağlı CLI: `npm run deploy:cf` veya `npx wrangler pages deploy dist --project-name=simply-learn-english`
 
 ## İçerik
 
